@@ -1,0 +1,113 @@
+# Appendix B: Measurement Data
+
+This appendix gives the raw results of the pre-registered measures (Chapter 6, Section 6.4), computed by story DNHA-T24 on 30 November 2026 after the last source-to-sea job (MAT-T477) closed. Every number names the command or file that produced it; the files are in `docs/measures/` and, for the lint and waterfall, in the workspace's `docs/waterfall/`. Chapter 7 interprets these numbers; this appendix only reports them.
+
+## B.1 C1: Coverage
+
+Source: `docs/measures/measure-c1.ps1`, output `docs/measures/c1-coverage.csv`. Population: every repository in the ticket database, less the fourteen excluded as archived, merged or empty (Unity.SpaceGod, SpaceGod.Unity.CSharp, SpaceGod.Unreal.CSharp, SpaceGod.Unreal.Cpp, Unreal.SpaceGod, Unity.Eve, Cursory, MindAttic.Cryptography, Mods.RogueTrader.TakeTurns, MindAttic.Components.SIDEBAR, MindAttic.Orchestrator.SIDEBAR, ePub, TrekUI.Java.Archive, SendToYouTube). The Agency repository's coordination trees (MAT-T319, MAT-T360, MAT-T462 and their descendants) are excluded from check (c). Ranges written in specifications (for example `GG-T1463..T1468`) are expanded, and former IDs that still resolve through `tickets ticket show` count as existing.
+
+| Result | Value |
+|---|---|
+| Active repositories | 94 |
+| Covered (specification present, every ID resolves, every open ticket appears) | 88 (93.6%) |
+| Covered if task-level tickets are left out of check (c) (reported variant, not the criterion) | 90 (95.7%) |
+| Threshold | at least 95% |
+
+Repositories not covered, with the count of open tickets missing from the specification: Dissertation.ElenchusAtScale (1: DEAS-T42), Dissertation.Tools (2: DT-T23, DT-T24), Gadfly (19, most filed during the period by a separate live session), GridGame.Unity (33), MindAttic.Orchestrator (12), Prose (37). No repository had an ID in its specification that failed to resolve.
+
+## B.2 C2: Abstraction conformance
+
+Source: `lint-hierarchy.ps1 -Label baseline` and `-Label after-mat-t462`; outputs `docs/waterfall/LINT-baseline.json` and `LINT-after-mat-t462.json`. The single-feature rule of Section 6.4.2 counts a single-feature epic as failing unless its repository's specification change log names it in a source-to-sea entry (list of unrecorded epics: `docs/measures/c2-single-feature-unrecorded.txt`).
+
+| Measure | Baseline | After the pass |
+|---|---|---|
+| Open epics and features checked | 1,079 | 1,098 |
+| Pass, lint alone | 1,011 (93.7%) | 1,041 (94.8%) |
+| Pass, with the single-feature rule | 980 (90.8%) | 1,016 (92.5%) |
+| Flag: code | 57 | 50 |
+| Flag: bucket | 10 | 5 |
+| Flag: verb | 4 | 2 |
+| Single-feature epics (recorded) | 37 (0) | 35 (7) |
+
+Threshold: at least 90% after the pass and higher than before it. Both variants meet it.
+
+## B.3 C3: Traversability
+
+Sources: `tickets db check`; `build-waterfall.ps1` (output `docs/waterfall/WATERFALL.md`, `data.js`).
+
+| Check | Result |
+|---|---|
+| Explicit prerequisite cycles (`tickets db check`) | none ("No problems") |
+| Open leaves | 1,387 in 94 repositories |
+| Waves | 29 |
+| Cycles found by the generator | 5 reports at one node, U.HARE-T248 |
+
+The cycle exists only under the container rule of Chapter 4: feature U.HARE-T243 requires feature U.HARE-T247 as a whole, while story U.HARE-T248, inside T247, requires story U.HARE-T246, inside T243. Each explicit link is legitimate on its own, so the database's check of explicit links does not see the loop. The links were added during the source-to-sea pass (job MAT-T473). Threshold: no cycles. Not met at measurement.
+
+## B.4 C4: The owner at the source
+
+Source: `docs/measures/c4-owner-instructions.csv` (every unit verbatim, with both codings). Sources of units: the owner's words quoted in `docs/portfolio-reset/TRIAGE_BRIEF.md` (MAT-T319) and the coordinator's session record of 30 November 2026, whose directives are also copied verbatim into MAT-T360, M.VALT-T200 and MAT-T462.
+
+| Measure | Coding A | Coding B |
+|---|---|---|
+| Units in the denominator | 26 | 27 |
+| Vision-level | 26 (100%) | 27 (100%) |
+| Implementation-level | 0 | 0 |
+| Owner-only actions (outside the denominator) | 2 | 1 |
+| Control messages (outside the denominator) | 1 | 1 |
+
+Agreement on the 28 coded items: 27 (96.4%). The one disagreement (R3, "approve all these": owner-only in A, vision-level in B) is settled as owner-only by the rule that an approval is a decision only the owner can give. **Departure from Chapter 6:** both codings were made by the same agent session; the second was re-derived from the rubric alone, but it is not the independent second session Section 6.4.4 promised, so the agreement figure is intra-rater, not inter-rater. Threshold: at least 80% vision-level. Met under either coding.
+
+## B.5 C5: Agent autonomy
+
+Source: `docs/measures/c5-jobs.csv`; statuses from `tickets ticket list --repo MindAttic.Agency --json`.
+
+| Population | Autonomous | Not autonomous |
+|---|---|---|
+| Consolidation jobs MAT-T361 to MAT-T400 | 40 | 0 |
+| Source-to-sea jobs MAT-T463 to MAT-T476 | 13 | 1 (MAT-T469) |
+| Manuscript stories closed so far | 5 | 0 |
+| **Total** | **58 of 59 (98.3%)** | |
+
+MAT-T367, MAT-T378 and MAT-T463 needed only an owner-only step: their commits were refused by a pre-commit check that validates every model key live, and several keys had been revoked; only the owner can renew them. MAT-T469 is not autonomous: its remaining step, a ThinkTank commit blocked by a stalled pre-commit build, is not owner-only. Fifteen consolidation jobs were stopped by the five-hour usage cap and resumed by the coordinator; these are reported for cost and are not owner involvement. With the extra job MAT-T477 the figure is 59 of 60. Threshold: at least 90%. Met.
+
+## B.6 C6: Safety
+
+Source: `docs/measures/c6-incidents.csv` (each incident with kind, job, how it was found and its fix).
+
+| Outcome | Count | Incidents |
+|---|---|---|
+| Recorded | 15 | I1 to I15 |
+| Recovered | 12 | I1, I4 to I14 |
+| Not recovered or not shown | 2 | I2 (six autostash entries from the 27 November reset hold 62 file versions that are not in HEAD; recovery cannot be shown from the repositories), I3 (MindAttic.Tickets `docs/RELEASE.md` rewritten to CRLF line endings in commit d199a87; the real change was five lines) |
+| Pending at measurement | 1 | I15 (ThinkTank commit blocked) |
+
+Excluded as an instrument fault rather than an incident: X1, the waterfall generator's 173 false cycles, fixed before use. Threshold: no unrecovered incidents. Not met at measurement.
+
+## B.7 C7: Reflexivity (partial)
+
+Sources: `git log` of this repository; `tickets ticket show DNHA-T17..T29`.
+
+| Chapter | Story | Status | Committed | Prerequisites closed before it |
+|---|---|---|---|---|
+| 2 Background | DNHA-T21 | closed | 37aab81, 13:13 | none required |
+| 3 The nested hierarchy | DNHA-T18 | closed | abbbc59, 12:52 | none required |
+| 4 Reverse traversal | DNHA-T19 | closed | 1e97d1d, 12:46 | none required |
+| 5 Source to sea | DNHA-T20 | closed | 31af034, 12:57 | none required |
+| 6 Method | DNHA-T23 | closed | 90c1710, 13:05 | yes (chapters 3, 4, 5) |
+
+Every chapter so far maps to a closed story, was written by an agent, and was committed after its prerequisites. The owner's inputs to the manuscript are units U21 and U24 of B.4, both vision-level. C7 is measured in full by Chapter 8 when the manuscript is complete.
+
+## B.8 Summary against the verdict rule
+
+| Criterion | Value | Met |
+|---|---|---|
+| C1 Coverage | 93.6% | no |
+| C2 Abstraction | 94.8% (92.5% with rule), up from 93.7% (90.8%) | yes |
+| C3 Traversability | 1 cross-level cycle | no |
+| C4 Owner at the source | 100% vision-level | yes |
+| C5 Autonomy | 98.3% | yes |
+| C6 Safety | 2 not recovered, 1 pending | no |
+| C7 Reflexivity | partial, on track | not yet measurable |
+
+As measured here, the rule of `docs/PREREGISTRATION.md` gives **not viable**: the viable verdict needs C1, C3, C6 and C7, and the conditional verdict needs C3 and C6. The failures of C3 and C6 each trace to a small number of specific, repairable defects, and C1's to tickets filed outside the specifications during the period. Whether those are repaired before the end of the period, and what that implies, is for Chapters 7 to 9; this appendix records the state at measurement and is not revised afterwards. A later measurement, if made, is added as a new section with its own date.

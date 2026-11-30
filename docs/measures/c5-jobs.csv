@@ -1,0 +1,18 @@
+job,pass,status at measurement,coding,owner involvement,usage-cap interruption (resumed by coordinator)
+MAT-T361..MAT-T366,MAT-T360,closed,autonomous,none,no
+MAT-T367,MAT-T360,closed,autonomous,owner-only: ran the docs commit with the live-key check skipped (revoked keys),no
+MAT-T368..MAT-T373,MAT-T360,closed,autonomous,none,no
+MAT-T374,MAT-T360,closed,autonomous,none,yes
+MAT-T375,MAT-T360,closed,autonomous,none,yes
+MAT-T376,MAT-T360,closed,autonomous,none,no
+MAT-T377,MAT-T360,closed,autonomous,none,no
+MAT-T378,MAT-T360,closed,autonomous,owner-only: ran the docs commit with the live-key check skipped (revoked keys),yes
+MAT-T379..MAT-T383,MAT-T360,closed,autonomous,none,yes
+MAT-T384..MAT-T390,MAT-T360,closed,autonomous,none,yes
+MAT-T391..MAT-T400,MAT-T360,closed,autonomous,none,no
+MAT-T463,MAT-T462,open (Vault and Legion docs uncommitted),autonomous,owner-only: commit refused by the live-key pre-commit check,no
+MAT-T464..MAT-T468,MAT-T462,closed,autonomous,none,no
+MAT-T469,MAT-T462,open (ThinkTank docs uncommitted),not autonomous,none; remaining step (a stalled pre-commit build) is not owner-only,no
+MAT-T470..MAT-T476,MAT-T462,closed,autonomous,none,no
+DNHA-T18 DNHA-T19 DNHA-T20 DNHA-T21 DNHA-T23,manuscript,closed,autonomous,none,no
+MAT-T477 (extended population),MAT-T462,closed,autonomous,none,no
