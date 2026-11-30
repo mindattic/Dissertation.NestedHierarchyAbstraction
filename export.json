@@ -1,0 +1,18 @@
+{
+  // MindAttic.Export bundle definition for the manuscript.
+  // Run: scripts\export.ps1   (or: mindattic-export --config export.json)
+  "title": "Source to Sea",
+  "subtitle": "Nested-Hierarchy Abstraction, Reverse Traversal and the Human Visionary in LLM-Agent Software Development",
+  "author": "MindAttic",
+  "description": "",
+  "keywords": [],
+  "sources": [ "chapters/*.md" ],
+  "outputDirectory": "exports",
+  "fileBaseName": "SOURCE-TO-SEA",
+  "formats": [ "txt", "md", "docx", "pdf", "epub" ],
+  "profile": "letter",
+  "toc": true,
+  "docxPageNumbers": true,
+  "headingStyle": "em-dash",
+  "math": true
+}

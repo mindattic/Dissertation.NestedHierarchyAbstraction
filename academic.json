@@ -1,0 +1,15 @@
+{
+  "export": "export.json",
+  "wordCount": {
+    "chapters": "chapters",
+    "body": [ "0[1-9]-*.md" ],
+    "exclude": [ "*-references.md" ],
+    "note": "Body is chapters 01 to 09; the total adds the front matter and appendices; neither includes the reference list."
+  },
+  "publish": {
+    "directory": "exports",
+    "name": "Source to Sea",
+    "formats": [ "pdf", "docx", "md" ],
+    "pages": "docs/source-to-sea.md"
+  }
+}
