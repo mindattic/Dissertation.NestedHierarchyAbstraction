@@ -76,7 +76,7 @@ The pre-registration's measurement note, committed after measurement 1 and befor
 
 **Primary verdict: not viable.** At measurement 1, C1, C3 and C6 were not met. Neither the "viable" branch (which needs C1, C3 and C6) nor the "viable with conditions" branch (which needs C3 and C6) applies. By its own rule, the paradigm as first applied to the MindAttic portfolio was not viable. That is the dissertation's primary result, and nothing below changes it.
 
-**Secondary verdict: viable with conditions, provisional on C7.** At measurement 2, C3 and C6 were met, and of the remaining five criteria C1, C2, C4 and C5 were met, four where the rule asks for three. The rule gives "viable with conditions", and the condition is the unmet remainder, C7.
+**Secondary verdict: viable with conditions, pending the owner's sign-off (C7; Section 9.2.3).** At measurement 2, C3 and C6 were met, and of the remaining five criteria C1, C2, C4 and C5 were met, four where the rule asks for three. The rule gives "viable with conditions", and the condition is the unmet remainder, C7.
 
 ### 9.2.2 C7, settled as far as it can be
 
@@ -91,6 +91,8 @@ That leaves three parts the criterion still depends on:
 3. **The owner's sign-off** (DNHA-T29). C7 requires that the owner act only at the source. A sign-off is an owner-only act the pre-registration's claim names explicitly ("vision, specs, milestone order, purchases, sign-offs"), so a sign-off that accepts or returns the manuscript on grounds of vision keeps C7 met.
 
 **C7's value at the time of writing:** met for eight of nine chapters, in wave order, with vision-level owner input; not yet met for the manuscript as a whole.
+
+*Note added in the polish pass (DNHA-T28, 30 November 2026):* since this chapter was written, Chapter 1 (DNHA-T17) and the verification ledger (DNHA-T22) each closed as a story claimed after its prerequisites, and the exports close with DNHA-T28. With no owner input to the manuscript in that time, the only part of C7 still open is the owner's sign-off, DNHA-T29.
 
 ### 9.2.3 The verdict, stated conditionally
 
@@ -110,7 +112,7 @@ The pre-registration says the conditions of a "viable with conditions" verdict a
 
 **R1. Specifications are rendered from the tree.** Coverage failed because a specification is written at a moment while the tree keeps growing, through other sessions and automations filing tickets as it is written (Section 7.2.1). A document that mirrors a database must be generated from it. Section 4 of every specification (epics, features, stories, with IDs and status) is to be rendered from the tickets the way the ticket log already is (M.TIX-T535). Prose acceptance lines stay hand-written beside the rendered IDs.
 
-**R2. Every new ticket is seated at filing time.** Automations filed tickets with no parent while the plan was being repaired (incident I17). The tree stays whole only if the filing path refuses an orphan, or seats it under a feature, at the moment of filing. That belongs with R1 in the plan's owner, MindAttic.Tickets.
+**R2. Every new ticket is seated at filing time.** Automations filed tickets with no parent while the plan was being repaired (incident I17). The tree stays whole only if the filing path refuses an orphan, or seats it under a feature, at the moment of filing. That belongs with R1 in the plan's owner, MindAttic.Tickets, and is filed as M.TIX-T538 ("Every ticket seated when filed", story M.TIX-T539).
 
 **R3. Commit hooks never block a commit that holds no code.** Three repositories' hooks (a fifteen-minute solution build in ThinkTank, live key checks in Vault and Legion) blocked documentation commits for reasons unrelated to the documents. This stranded specifications and charters, and in one case held a repository's lock for over an hour (Section 7.4). The rule is now written into the agent standard (`mindattic-agent-standard/AGENTS.md`, "Commit hooks never block a commit that holds no code") and applied in all three repositories (TT-T165, M.VALT-T218, M.LEGN-T143).
 
@@ -120,7 +122,7 @@ The pre-registration says the conditions of a "viable with conditions" verdict a
 
 **R6. The coordinator is audited against the source.** The translation from the owner's words to the briefs is the paradigm's least-examined step (Section 9.1.3). Every coordinator brief is to be compared with the owner's own words and `docs/ECOSYSTEM.md` before agents are dispatched, with any added or dropped intent named (MAT-T481).
 
-**R7. The owner's review is scheduled, not assumed.** Agents' product calls accumulate faster than the owner reads them (Section 9.1.4). The plan should surface each unconfirmed call as an owner-only leaf with a place in the waterfall, so that reviewing them is visible work with a wave, not a list in a results file.
+**R7. The owner's review is scheduled, not assumed.** Agents' product calls accumulate faster than the owner reads them (Section 9.1.4). The plan should surface each unconfirmed call as an owner-only leaf with a place in the waterfall, so that reviewing them is visible work with a wave, not a list in a results file. It is filed as MAT-T482 ("Owner reviews agents' product calls").
 
 **R8. Any repetition of this study uses an independent coder for C4.** Both codings of the owner's instructions were made by one session, so their agreement is intra-rater (Section 7.2.4). This has no ticket, because it concerns the next study rather than the portfolio: any study that repeats C4 needs a second coder independent of the system under study.
 

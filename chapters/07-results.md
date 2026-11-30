@@ -240,6 +240,6 @@ The intervention rebuilt the plan of a 94-repository portfolio three times in fo
 
 By the pre-registered rule, measurement 1 gave **not viable**: coverage fell short because specifications drifted behind a growing tree, the waterfall found one cross-level cycle, and two incidents had not been shown to be recovered. That is the primary result.
 
-Every one of those failures was found by the paradigm's own instruments and repaired through its own channel, a fix ticket worked by an agent, on the same day and without the owner's hands. Measurement 2 gave **viable with conditions**, provisional on C7, which Chapter 8 measures. Measurement 2 does not replace measurement 1.
+Every one of those failures was found by the paradigm's own instruments and repaired through its own channel, a fix ticket worked by an agent, on the same day and without the owner's hands. Measurement 2 gave **viable with conditions**, provisional on C7, which Chapter 8 measures to date and Chapter 9 settles. Measurement 2 does not replace measurement 1.
 
 The owner's instructions were all at the level of vision, and 98 per cent of the agents' jobs finished without the owner's hands. The incidents were real, numerous and mostly mundane: shared checkouts, scripts rewriting whole files, hung processes, tools deleting their own documents, and automations growing the plan behind the planners' backs. The abstraction measure was met, but by an instrument too coarse to see most of the improvement the agents made. And the deepest point of the whole plan is a step only the owner can take.

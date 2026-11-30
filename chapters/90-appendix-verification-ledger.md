@@ -83,6 +83,9 @@ Numbered, cumulative and never renumbered. The ledger story does not edit chapte
 
 **Z.6 Chapter 2 says Brooks's essays are not cited, but two chapters cite them (Chapter 2, Section 2.10).** Section 2.10 lists "Brooks's essays on software project management" among works "not read in this pass and are therefore not cited". Chapter 4 cites *The Mythical Man-Month* (Brooks, 1975) at record level for Brooks's law, and Chapters 5 and 9 cite "No silver bullet" (Brooks, 1986), read in full. *Fix:* replace that item with "Brooks's essays on software project management, beyond the two cited at their recorded levels in Chapters 4 and 5".
 
+**Applied.** Z.1 to Z.6 were applied to the chapter text in the polish pass (DNHA-T28, 30 November 2026), each with
+the fix wording given above (Z.1 in its first form).
+
 ## A.5 Ledger pass (DNHA-T22, 30 November 2026)
 
 The pass compiled the notes of Chapters 2 to 9, listed every work cited in the chapter text, and tried to open each work held below full text. Thirteen were upgraded: Graham (1966), Kelley and Walker (1959), Runeson and Höst (2009), Sacerdoti (1975), Shneiderman (2020) and Jimenez et al. (2024) to full text in the relevant sections, and seven agent papers to full text with only the cited passages checked. Every quotation from those works was matched against the opened text; one did not match (Z.1). Kahn (1962) and Malcolm et al. (1959) stay at abstract level because the publishers refused access and no other copy was found; Brooks (1975) and Yin (2009) stay at record level. Six corrections were found (Z.1 to Z.6), none of which changes an argument. The works already recorded at full text by the chapter authors were not re-read.
