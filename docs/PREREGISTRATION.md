@@ -35,6 +35,14 @@ vision (source to sea) and built bottom-up in dependency waves (reverse traversa
   started, so a few names may already have changed; the true "before" pass rate is at most this figure plus those
   changes. The lint is a coarse automated proxy for the rubric (regex on names and summaries) and is reported as such.
 
+- 2026-11-30, after measurement 1 (DNHA-T24, commit 999a3c2) and **before** any repair: measurement 1 gave C1 93.6%
+  (not met), C2 met, C3 one cycle (not met), C4 met, C5 met, C6 two unrecovered incidents (not met), C7 not yet
+  measurable; by the verdict rule, **not viable** as measured. Decision recorded now, before any second measurement:
+  measurement 1 is the **primary** result and decides the primary verdict. The defects it found will be repaired
+  through the paradigm itself (tickets, agents, the owner only at the source) and measured again; measurement 2 is
+  reported beside measurement 1 as a secondary result on whether the paradigm's failures are detectable and
+  repairable within it. Measurement 2 never replaces measurement 1, and no threshold or definition changes.
+
 ## Known threats, declared in advance
 - **Single case** (one owner, one portfolio, one model family): results are an existence proof or disproof, not a
   population estimate.
