@@ -1,0 +1,30 @@
+{
+  "measuredBy": "DNHA-T31",
+  "measuredAt": "2026-11-30, after MAT-T478 (repair of measurement-1 defects) closed",
+  "status": "secondary result, reported beside measurement 1 (docs/measures/summary.json), never replacing it (pre-registration note of 2026-11-30)",
+  "C1": { "value": "93/94 = 98.9%", "variantAboveTask": "93/94 = 98.9%", "threshold": ">= 95%", "met": true,
+          "source": "docs/measures/m2/measure-c1.ps1 -> m2/c1-coverage.csv",
+          "notCovered": ["Dissertation.NestedHierarchyAbstraction (DNHA-T31, this measurement's own story, filed after the spec)"] },
+  "C2": { "lintOnly": { "baseline": "1011/1079 = 93.7%", "m1": "1041/1098 = 94.8%", "m2": "1042/1099 = 94.8%" },
+          "withSingleFeatureRule": { "baseline": "980/1079 = 90.8%", "m1": "1016/1098 = 92.5%", "m2": "1017/1099 = 92.5%", "singleFeatureEpics": 35, "recordedInChangeLog": 7 },
+          "threshold": ">= 90% after and higher than before", "met": true,
+          "source": "lint-hierarchy.ps1 -Label m2 -> m2/LINT-m2.json; m2/c2-single-feature-unrecorded.txt" },
+  "C3": { "dbCheck": "No problems", "waterfall": "1396 leaves, 29 waves, 94 repos, 0 cycles", "orphans": 0,
+          "threshold": "0 cycles and every leaf waved", "met": true, "source": "build-waterfall.ps1; tickets db check; tickets ticket orphans" },
+  "C4": { "codingA": "26/26 vision-level = 100%", "codingB": "27/27 vision-level = 100%", "newUnitsSinceM1": 0,
+          "caveat": "unchanged from measurement 1: both codings by one agent session (intra-rater); no owner instruction arrived between the two measurements",
+          "threshold": ">= 80%", "met": true, "source": "docs/measures/m2/c4-owner-instructions.csv (copy of measurement 1)" },
+  "C5": { "value": "61/62 = 98.4%", "added": ["MAT-T477", "MAT-T478", "DNHA-T24"], "notAutonomous": ["MAT-T469 (ThinkTank commit still blocked: hung shared compiler server, retry in progress)"],
+          "threshold": ">= 90%", "met": true, "source": "docs/measures/m2/c5-jobs.csv" },
+  "C6": { "incidents": 17, "recovered": 16, "unrecovered": [], "pending": ["I15 ThinkTank commit blocked (nothing destroyed)"],
+          "classificationOfI2": "Content held in a stash is not destroyed: it is retrievable byte for byte. Per AUTOSTASH_FORENSICS.md, 22 of 62 versions are superseded, 39 are generated or churn, and 1 real edit (GridGame.Unity stash@{3}) is preserved. I2 is therefore classified recovered (preserved); whether that edit was redone is an owner item, not lost work.",
+          "new": ["I16 MindAttic.Docs hub rebuild deleted the hub's own docs; restored by MAD-T23 (e4f7966)", "I17 live automations filed parentless tickets during repair; seated, orphans 0; lasting fix M.TIX-T535"],
+          "threshold": "0 unrecovered", "met": true, "source": "docs/measures/m2/c6-incidents.csv" },
+  "C7": { "status": "not yet measurable (chapters 1, 7, 8, 9 and the ledger unwritten)",
+          "soFar": "chapters 2-6 and both measurement stories each a closed story, written by agents in wave order; owner inputs to the manuscript: none beyond the vision-level goal",
+          "source": "tickets ticket show DNHA-T17..T31; git log of the repo" },
+  "verdict": {
+    "m1": "not viable (C1, C3, C6 not met)",
+    "m2": "viable with conditions, provisional: C3 and C6 met, and C1, C2, C4, C5 met (four of the remaining five); the open condition is C7, not yet measurable. If C7 is met when the manuscript is finished, the rule gives viable."
+  }
+}

@@ -1,0 +1,28 @@
+﻿Android.Emulator.Suite AES-T15 Device catalog
+Dissertation.NestedHierarchyAbstraction DNHA-T3 The paradigm placed in the literature
+Dissertation.NestedHierarchyAbstraction DNHA-T6 Submitted manuscript
+Dissertation.Tools DT-T4 Publish pipeline
+JobHunt JH-T84 Apply
+MindAttic.Authentication M.AUTH-T125 Sign in with an institution
+MindAttic.Browser M.BRWS-T47 Crashes leave a diagnosis
+MindAttic.Browser M.BRWS-T49 1.0 release
+MindAttic.Media.Capture M.CAPT-T252 Per-app capture profiles
+MindAttic.Media.Capture M.CAPT-T306 App-only audio
+MindAttic.Media.Capture M.CAPT-T309 Only current roots and names
+MindAttic.Media.Viewer M.MVIEW-T83 Only the Media preview root
+MindAttic.Media.Viewer M.MVIEW-T86 Release 1.1
+MindAttic.Scheduler M.SCHD-T121 Database copies are reliable
+MindAttic.Storage M.MDIA-T31 Local-disk store proven
+MindAttic.Web M.WEB-T30 Sites shipped on shared widgets
+Mods.GTFO.CrashTestDummies G.CTD-T55 Thunderstore listing current
+Mods.GTFO.EZ G.EZ-T150 v22 Thunderstore release
+Mods.GTFO.EZ.AbsurdItems GAI-T46 v22 release readiness
+Mods.GTFO.EZ.AbsurdMoves GAM-T73 v22 release readiness
+Mods.GTFO.EZ.AbsurdWeapons G.AWPN-T242 Bots use beam weapons
+Mods.GTFO.EZ.AbsurdWeapons G.AWPN-T244 Thunderstore release
+Mods.GTFO.EZ.Shared GES-T18 Consumed shared source
+Mods.GTFO.SkipDrop G.SD-T28 Thunderstore listing current
+Mods.RogueTrader.Overwatch RTO-T131 Nexus 7.0.0 release
+Prose PRS-T1383 Other universes pressed
+Prose.Wiki.GLMZ GW-T23 GLMZ wiki at its own address
+REA.Bloodlines RB-T362 Visual parity verification

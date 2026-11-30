@@ -49,6 +49,7 @@ Status: built, or the milestone that delivers it (MS active: "Submitted manuscri
 #### F3.1 Case-study method — DNHA-T12
 - S3.1.1 DNHA-T23 Case-study design, data sources and the measures for C1 to C7 (chapter 06).
 - S3.1.2 DNHA-T24 Measures computed with the hierarchy lint (requires Agency's lint story) and the waterfall generator.
+- S3.1.3 DNHA-T31 Measurement 2 after repair: the same measures re-run after MAT-T478, reported beside measurement 1, never replacing it.
 #### F3.2 Portfolio results — DNHA-T13
 - S3.2.1 DNHA-T25 Results chapter: the three passes measured against C1 to C6, with raw data appendices (chapter 07).
 #### F3.3 Failures (inside F3.2: incidents are reported with the results) — DNHA-T13
@@ -80,3 +81,4 @@ One milestone: the submitted manuscript. The finished product is the manuscript 
 | Date | Change | Ticket |
 |---|---|---|
 | 2026-11-30 | Specification and pre-registered criteria written before any results | MAT-T462 |
+| 2026-11-30 | Measurement 2 story added (filed after the spec; its absence was the one C1 gap measurement 2 found) | DNHA-T31 |
