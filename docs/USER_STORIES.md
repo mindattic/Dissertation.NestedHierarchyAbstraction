@@ -48,7 +48,7 @@ _Nothing recorded yet._
 | DNHA-T25 | 2026-11-30 | docs | closed | Chapter 07: MAT-T319, MAT-T360, MAT-T462 measured; incidents and recoveries | 53344b7 |
 | DNHA-T26 | 2026-11-30 | docs | closed | Chapter 08: this manuscript's tree, waves and sessions against C7 | eb81cc7 |
 | DNHA-T27 | 2026-11-30 | docs | closed | Chapter 09: limitations, threats, the verdict by the pre-registered rule | 041900e |
-| DNHA-T28 | 2026-11-30 | docs | open | Front matter, reference list, exports (PDF, Word, Markdown) published to exports/ | — |
+| DNHA-T28 | 2026-11-30 | docs | closed | Front matter, reference list, exports (PDF, Word, Markdown) published to exports/ | 345a938 |
 | DNHA-T29 | 2026-11-30 | chore | open | Owner reads the export and accepts or returns it | — |
 | DNHA-T30 | 2026-11-30 | docs | wont-do | probe | — |
 | DNHA-T31 | 2026-11-30 | chore | closed | Re-measure C1-C7 exactly as measurement 1 did, after MAT-T478 repaired its defects; report beside measurement 1 per the pre-registration note, never replacing it | bdae9cc |
