@@ -2,7 +2,7 @@
 
 Part I asked whether the paradigm can plan a portfolio. Its answer, in Chapter 9, ended on a limit the study could not get past: the period measured the plan, not the products, and "whether the 1,396 leaves of the waterfall become finished products, in the order the waves set, is the central question this study cannot answer" (Section 9.4). Part II takes up that question. It does not wait months for the plan to be worked off on its own. It states a method for building the portfolio from the plan, fixes criteria for that method before any repository is built (`docs/PREREGISTRATION-PART2.md`), and then builds, one repository at a time, recording as it goes.
 
-This chapter states the method as it stood when it was pre-registered: the instruction (10.1), the order of repositories (10.2), the comb (10.3), membranes and the pyramid (10.4), the build (10.5), the record and its refinement loop (10.6), the owner of the plan (10.7), and how the method enters the system agents work with (10.8). Section 10.9 names tensions visible before any results are counted. Refinements made after pre-registration appear here only as the mechanism by which the method changes; what they show belongs to Chapter 11.
+This chapter states the method as it stood when it was pre-registered: the instruction (10.1), the order of repositories (10.2), the comb (10.3), membranes and the pyramid (10.4), the build (10.5), the record and its refinement loop (10.6), the owner of the plan (10.7), how the method enters the system agents work with (10.8), and how the work is divided among scoped CLIs and assembled (10.9). Section 10.10 names tensions visible before any results are counted. Refinements made after pre-registration appear here only as the mechanism by which the method changes; what they show belongs to Chapter 11.
 
 ## 10.1 The instruction
 
@@ -178,7 +178,57 @@ A method an agent never reads does not govern it, so, as in Part I, the method i
 
 What the method cannot yet do is enforce itself. The commit hook refuses a commit with no ticket, but nothing yet refuses a commit that leaves a repository's ledger below 100 per cent. The ledger script has a `-Check` switch that "exits 1 when anything is not accounted (for a hook or a coordinator)" (`code-ledger.ps1`), and the plan check filed in Tickets (M.TIX-T554) is its intended home. Until one of them is wired into a hook, the comb is a step agents are told to take, not a gate they cannot pass.
 
-## 10.9 Tensions visible before the results
+## 10.9 Scoped CLIs and assembly
+
+### 10.9.1 The cornerstone
+
+Late on 30 November, with seven repositories built up, the owner changed how the fleet is organised rather than what it builds. The first remark was practical: "for separate repos it would make sense to open new clis and let subagents take their part from there" (MAT-T485). The second named it a principle:
+
+> this is a corner stone of getting things done figuring out the order and building that which has no prerequisites in separate CLIs so they can be assembled in closely related CLI, until all the building blocks are in order this way you can always be sure that CLIs are concentrating on only the tickets they are concerned with and not randomly picking up stories because their priority is lowest, still needs to maintain context through it all (MAT-T486; L14)
+
+The sentence makes three claims. The first is about order: building begins with what has no prerequisites, and what has prerequisites is assembled afterwards. The second is about scope: each CLI, a command-line agent session with its own subagents, works only the tickets it is concerned with. The third is about context: what is learned while a part is built must reach whoever assembles it. Sections 10.2 to 10.5 already said what to build and in what order. This section adds who builds it, and what that agent knows when it starts.
+
+### 10.9.2 Why scope, not priority
+
+Until this point leaves were dispatched by queue. A CLI with a free slot took the next approved leaf by priority, wherever that leaf lived. Priority answers one question well: which leaf matters most to the portfolio now. It does not answer which leaves belong together, and the owner's objection is that a CLI dispatched by priority alone is "randomly picking up stories".
+
+Three costs follow from that randomness. An agent's context is the scarce resource of the method (Chapter 5, Section 5.2: an agent knows the product only through its specification and tree), and a CLI that takes leaves from unrelated containers must load a new product's specification, design and ledger for each, discarding the last. What it learned building one leaf is no use for the next. Second, two CLIs dispatched by the same queue can take sibling leaves of one container at once, which is the condition under which the collisions of L5 occurred (Section 10.4.5). Third, nothing in a priority queue knows that a container is ready to be joined: the membrane waits in the queue behind leaves of other products with higher numbers, while the agents who know its parts have moved on.
+
+Scope inverts the arrangement. A CLI is given a set of tickets, one repository's or an explicit list, and works only those. Its context stays within one product, its parts share a specification and usually a design, and what it learns accumulates instead of being discarded. Priority still orders work inside a scope; it no longer chooses the scope.
+
+### 10.9.3 Waves, leaves and assembly
+
+The rule maps onto the structures already described. Chapter 4's wave 0 is the set of leaves with no open prerequisite. Grouped by the container or repository they serve, wave 0 becomes a set of independent scopes, one per leaf CLI, and the waves guarantee that they can run in parallel. Write a scope as a set $S_i$ of leaves bound to one CLI. The rule requires scopes to be disjoint, $S_i \cap S_j = \emptyset$ for $i \neq j$: no other CLI takes a ticket inside a scope.
+
+Membranes are where assembly happens. By Section 10.4.3 a membrane $m$ of container $p$ requires every sibling, so it is the last leaf of its container. When the siblings close, an assembly CLI is started in the container's repository with $m$ in its scope. Its context is
+
+$$\mathrm{ctx}(m) = \mathrm{design}(p) \;\cup\; \{\, \mathrm{handoff}(s) : s \in C(p) \setminus \{m\} \,\},$$
+
+the container's design and the handoffs of the parts it joins. This is the owner's "closely related CLI": related to the parts not by priority but by the container they share. The pyramid of Section 10.4.4 gives the tiers. Leaf CLIs build stories; assembly CLIs build feature membranes; an assembly CLI whose scope is an epic builds the epic's membrane on the feature membranes below it, "until all the building blocks are in order".
+
+R6 is what lets the leaf CLIs stay apart. An edit that two siblings would both make to one shared file belongs to the membrane, so separate leaf CLIs never need the same file, and the edit they would have collided on is made once, by the assembly CLI, after both.
+
+### 10.9.4 How context is carried
+
+The third clause, "still needs to maintain context through it all", is answered in the plan rather than in the sessions. Two records carry it. The first is the container's `## Design`, written by `tickets reason` before building (Section 10.7; `build-up.md`, Section 2.0): how its children fit, from its specification section and the source's owner table. The second is the handoff. On closing a leaf, the CLI adds a note beginning `Handoff:` that says what was built, its interfaces, where it lives, and what the tier above needs to know (`docs/buildup/CLI_BRIEF.md`). The assembly CLI reads these instead of rediscovering them from the code.
+
+Keeping context in tickets rather than in a session's memory follows from Chapter 5. A session's context ends with the session: it is compacted, crashes, or is handed to another login. A note on a ticket outlasts all three, is visible to the owner, and is in the same place as the work it describes. A membrane's own close note, which by R9 records the run of the joined flow, then becomes the handoff for the tier above it, so the record of what was joined, and how it was shown to work, climbs the pyramid with the closes.
+
+### 10.9.5 From brief to enforcement, and the first lapse
+
+The cornerstone entered the system the way the method did (Section 10.8): first as text, then as stories meant to enforce it. The text is the brief every repository CLI follows (e535ac7, MAT-T485), whose scope section quotes the owner and says: work only this repository's tickets or the coordinator's list, "never take a ticket from the general queue by priority", leaves first, assembly by a CLI in the container's repository, a handoff on every close (161bfc6, MAT-T486). Four repository CLIs were started under it the same night, for repositories 8 to 11 (L14). Three stories were filed to make the rule a property of the tools: M.TIX-T625 binds a set of tickets to one CLI, so that the queue never hands it anything outside its scope; M.TIX-T626 records a handoff on every close and gathers a membrane's sibling handoffs as its assembler's context (`tickets assemble`); and M.ORCH-T2527 dispatches by wave, starting one CLI per independent group of prerequisite-free leaves and an assembly CLI when a container's parts are done (L14). Until they are built, scope is a sentence in a brief.
+
+The record holds the rule's first lapse, on the night it was written. Repositories 8 to 10 had been mostly built before their CLIs started, by a subagent of the coordinator's own session: the code ledgers of Mods.RogueTrader.Brevity, Unstuck and Unreal.Shared were committed between 23:01 and 23:34, and the brief at 23:38 (L14). The coordinator then told three new CLIs by message what had already been done. That is a handover by summary, the loss of context the handoff rule exists to prevent, and it happened because the rule arrived after the work. Only repository 11 started cold in its own CLI.
+
+The same entry records a small instance of the second claim. The two enforcing stories in MindAttic.Tickets sit at queue priority 0, while M.ORCH-T2527, which requires them, sits at 480 (L14). A dispatcher that read priority alone would offer the dependent first. The `requires` links, and pull-forward for the method's own stories (R8), order them correctly; priority does not.
+
+### 10.9.6 Relation to the collisions of L5
+
+The collisions recorded in L5 are the case the rule is built against. Three agents worked MindAttic.Tickets in one checkout, each holding a sibling story taken from the queue; two had to edit one registration file and one documentation page, a commit by path swallowed another's lines, and agents in one session overwrote each other's scratch files (Section 10.4.5). Under scoping, those siblings are either in one CLI, which edits the file once, or in separate leaf CLIs whose shared edit belongs to the membrane's assembly CLI, which makes it after both. Scratch files live in each CLI's own folder (`CLI_BRIEF.md`, Hygiene).
+
+Scoping does not remove the cross-repository edits of L9 and L13, where one repository's comb grew another's plan and one epic touched five repositories. The brief handles them by referral: a story pulled forward into its owner repository is filed there and reported to the coordinator, not built by the CLI that found it, unless it is small and no other CLI is in that repository. Whether that referral keeps scopes disjoint in practice, and whether handoffs carry enough for an assembly CLI to join parts it did not build, are questions for Chapter 11.
+
+## 10.10 Tensions visible before the results
 
 Four tensions can be named from the record before any results are counted against B1 to B7, which keeps them from being discovered conveniently later.
 
@@ -190,9 +240,9 @@ Four tensions can be named from the record before any results are counted agains
 
 **Tools that write into repositories.** The comb's tool writes a file into each repository it reads. During the move into Tickets, test runs of the new ledger command overwrote real ledgers, which were restored from git (L5 (f)). A check that writes where it checks is a safety hazard of the kind criterion B6 counts.
 
-## 10.10 Summary
+## 10.11 Summary
 
-Part II's method builds one repository at a time, simplest first by a deliberately crude measure, with the four largest products last and cross-repository prerequisites overriding the order leaf by leaf. Each repository is combed until every source file is accounted for by a seated ticket, by history or by assignment, and anything unaccounted is assigned, given a built story, rebuilt as debt or removed: unaccounted code is debt not because it is badly written but because agents who know the product only through its plan cannot see it. Every container with two or more parts gets a membrane that requires its siblings, so the waves place it last and the tiers stack into a pyramid in which a closed container means integrated parts; a file siblings share belongs to it. Each repository ends with a row in the record, and each failure of the method becomes a dated refinement the next repository inherits. The tools belong to the plan's owner, Tickets, where the owner's own correction has begun moving them. Chapter 11 reports what happened when the method was run.
+Part II's method builds one repository at a time, simplest first by a deliberately crude measure, with the four largest products last and cross-repository prerequisites overriding the order leaf by leaf. Each repository is combed until every source file is accounted for by a seated ticket, by history or by assignment, and anything unaccounted is assigned, given a built story, rebuilt as debt or removed: unaccounted code is debt not because it is badly written but because agents who know the product only through its plan cannot see it. Every container with two or more parts gets a membrane that requires its siblings, so the waves place it last and the tiers stack into a pyramid in which a closed container means integrated parts; a file siblings share belongs to it. Each repository ends with a row in the record, and each failure of the method becomes a dated refinement the next repository inherits. The tools belong to the plan's owner, Tickets, where the owner's own correction has begun moving them. The work itself is divided by scope, not priority: prerequisite-free leaves are built in separate CLIs, each container is joined by an assembly CLI, and the context between them is carried by the container's design and the parts' handoff notes, a rule written into a brief and filed for enforcement on the night it was given. Chapter 11 reports what happened when the method was run.
 
 ## References cited in this chapter
 
