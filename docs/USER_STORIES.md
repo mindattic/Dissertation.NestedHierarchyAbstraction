@@ -52,7 +52,7 @@ _Nothing recorded yet._
 | DNHA-T29 | 2026-11-30 | chore | open | Owner reads the export and accepts or returns it | — |
 | DNHA-T30 | 2026-11-30 | docs | wont-do | probe | — |
 | DNHA-T31 | 2026-11-30 | chore | closed | Re-measure C1-C7 exactly as measurement 1 did, after MAT-T478 repaired its defects; report beside measurement 1 per the pre-registration note, never replacing it | bdae9cc |
-| DNHA-T32 | 2026-11-30 | docs | open | Rename the dissertation and its paradigm component away from 'Source to Sea': the owner points out it echoes the chant 'from the river to the sea' | — |
+| DNHA-T32 | 2026-11-30 | docs | closed | Rename the dissertation and its paradigm component away from 'Source to Sea': the owner points out it echoes the chant 'from the river to the sea' | 842511a |
 | DNHA-T33 | 2026-11-30 | docs | open | Building up from the plan is tested on the portfolio, simplest repo first | — |
 | DNHA-T34 | 2026-11-30 | docs | open | The Part II criteria are fixed before any repo is built | — |
 | DNHA-T35 | 2026-11-30 | docs | closed | Pre-register B1-B7, measurement points P1 (pilot) and P2 (first ten repos), and the verdict rule | — |

@@ -9,13 +9,21 @@ Brooks, F. P., Jr. (1975). *The mythical man-month: Essays on software engineeri
 Brooks, F. P., Jr. (1986). No silver bullet: Essence and accident in software engineering. In H.-J. Kugler (Ed.),
 *Information Processing 86* (pp. 1069–1076). Elsevier (North-Holland).
 
+Cockburn, A. (n.d.). *Bio* [Author's web page]. Retrieved 30 November 2026, from https://alistaircockburn.com/Bio [Chapter 10; not yet in the ledger: whole page read; the works setting out the walking skeleton not opened, see `references/research-notes/10-building-up.md`.]
+
 Conway, M. E. (1968). How do committees invent? *Datamation, 14*(4), 28–31.
+
+Cunningham, W. (1992). The WyCash portfolio management system [Experience report]. *OOPSLA '92*.
+https://c2.com/doc/oopsla92.html [Chapter 10; not yet in the ledger: full text read, see `references/research-notes/10-building-up.md`.]
 
 Dijkstra, E. W. (1968). The structure of the "THE"-multiprogramming system. *Communications of the ACM, 11*(5),
 341–346.
 
 Erol, K., Hendler, J., & Nau, D. S. (1994). HTN planning: Complexity and expressivity. In *Proceedings of the Twelfth
 National Conference on Artificial Intelligence (AAAI-94)* (pp. 1123–1128). AAAI Press.
+
+Gotel, O. C. Z., & Finkelstein, A. C. W. (1994). An analysis of the requirements traceability problem. In *Proceedings
+of the First International Conference on Requirements Engineering* (pp. 94–101). IEEE Computer Society Press. [Chapter 10; not yet in the ledger: full text read, relevant sections, see `references/research-notes/10-building-up.md`.]
 
 Graham, R. L. (1966). Bounds for certain multiprocessing anomalies. *Bell System Technical Journal, 45*(9),
 1563–1581.
@@ -35,6 +43,9 @@ https://doi.org/10.1145/368996.369025
 
 Kelley, J. E., Jr., & Walker, M. R. (1959). Critical-path planning and scheduling. In *Proceedings of the Eastern
 Joint Computer Conference* (pp. 160–173).
+
+Kruchten, P., Nord, R. L., & Ozkaya, I. (2012). Technical debt: From metaphor to theory and practice. *IEEE Software,
+29*(6), 18–21. https://doi.org/10.1109/MS.2012.167 [Chapter 10; not yet in the ledger: abstract only, see `references/research-notes/10-building-up.md`.]
 
 Malcolm, D. G., Roseboom, J. H., Clark, C. E., & Fazar, W. (1959). Application of a technique for research and
 development program evaluation. *Operations Research, 7*(5), 646–669. https://doi.org/10.1287/opre.7.5.646
