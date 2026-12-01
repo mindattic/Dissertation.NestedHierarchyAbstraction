@@ -20,7 +20,7 @@ This is a layering of the directed acyclic graph by longest path from its source
 
 A portfolio is built one work unit at a time (in software, typically one repository), in order of increasing complexity. Complexity is measured mechanically, for example as thousands of lines of tracked source (the code the comb must account for) plus the number of open leaves (the work still to build), so that the order is fixed before building starts and cannot be fitted to results. The first unit is the pilot, which tests the method itself. The largest products are pinned to the end of the order, where they benefit most from a method refined on the units before them.
 
-The simplest-first order is a default, not a law, and one rule overrides it. **Pull forward**: when a leaf in one unit requires a leaf in another, the required leaf is built first, wherever its unit sits in the order. The same applies to any work the method itself requires (its tools and its views of the plan): that work is built first, in the product that owns it. Pulling forward lets the shared platform be built as products need it rather than all at once, and it keeps the order honest about the one way a simple unit can depend on a complex one. Every pull forward is recorded, because each is a small counter-example to the order (Section 7.2.4 reports how often the order bent).
+The simplest-first order is a default, not a law, and one rule overrides it. **Pull forward**: when a leaf in one unit requires a leaf in another, the required leaf is built first, wherever its unit sits in the order. The same applies to any work the method itself requires (its tools and its views of the plan): that work is built first, in the product that owns it. Pulling forward lets the shared platform be built as products need it rather than all at once, and it keeps the order honest about the one way a simple unit can depend on a complex one. Every pull forward is recorded, because each is a small counter-example to the order (Section 7.2.1 reports how often the order bent).
 
 Each unit then passes through the same steps: *reason* (the design and gap passes of Section 3.6), *comb*, *membranes*, *build*, and *record*. Where the machine that hosts the agents cannot spare the resources to build, the steps split into a plan phase (reason, comb, membranes and plan check, which need only reads and ticket operations) and a build phase (debt, leaves and membranes, which need compilers, engines and browsers), so that the order keeps moving and the code stays accounted for while building waits (Section 5.6).
 
@@ -137,7 +137,7 @@ A method executed by agents is only as strong as the rules its tools enforce, be
 - **Tools never write into what they measure:** measurement and plan checks write to a scratch location or compute in memory; only the unit's own build-up step writes its ledger.
 - **Verified install:** a change to a tool every agent runs is not done until the installed tool has been run and shown to have it; the installer verifies its own swap.
 
-The last safeguard was added after the evaluation's primary measurement traced two of its misses to a guard that had been built but not installed (Sections 5.5 and 7.2.3).
+The last safeguard was added after the evaluation's primary measurement traced two of its misses to a guard that had been built but not installed (Sections 5.5 and 7.2.5).
 
 ## 4.10 Recording and refining
 
