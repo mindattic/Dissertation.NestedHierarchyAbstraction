@@ -582,3 +582,20 @@ a container the plan check flagged for the owner; R64, a membrane joining docume
 reader's links resolve and every code span names real source), mechanical enough for the tool; R65, a claim whose
 session is gone lapses. Against the method: where the open work was mostly prose, the ceremony (two commits per close,
 ledger, SPEC rows, handoffs) outweighed the work.
+
+**L34. Repo 21, Unity.Shared, the build phase: two leaves built, every membrane waits on one rename elsewhere.** Built
+by an in-session subagent. The plan left two leaves free of prerequisites: the exhaustive hunt (MAU-T24) and the debt
+MAU-T42. The hunt read every file in the package and found one real bug, `JsonObject.GetFloat` turning a number beyond
+float range into an infinity, filed and fixed as MAU-T46 (1b6f5dd). It dropped a second candidate, statics surviving
+between play sessions with domain reload off, only after reading that setting in all thirteen consumer projects: every
+consumer reloads the domain. The debt moved the session mute and the command-line and environment parsing out of the
+profiles facade into one `SessionSwitches` reader, with obsolete forwarders for one release (94031e5). The engine side
+has no project file, so a scratch netstandard2.1 project referencing the installed editor's core DLLs compiled it in
+about thirty seconds without opening the editor. Ledger 19 of 19 to 23 of 23; closing the hunt rolled up its feature
+MAU-T27. Everything else, the consumer compile, release 2 and all three membranes, waits on GridGame's rename
+(GG-T2260), now the single decision blocking the most work across the order (Telemetry, MidjourneyNav,
+Android.Emulator.Suite and this repo). Refinements: R66, a package for an engine is compile-checked outside the
+engine by a scratch project against the engine's own assemblies, a build check every package of that kind can share;
+R67, a candidate bug that depends on a project setting is judged by reading that setting in every consumer, not
+assumed; R68, once a debt moves code, the ledger rows the plan assigned to the debt return to the feature that owns the
+behaviour, and the debt keeps only the files it created.
