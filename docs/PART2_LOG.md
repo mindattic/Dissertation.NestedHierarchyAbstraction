@@ -241,3 +241,19 @@ report). A second finding concerns the record itself: the repo CLI's window hook
 ("This window is for Unstuck"), which is the scoping rule working as intended; the brief had wrongly told repo CLIs to
 write their own entries. From here, a repo CLI reports its entry to the coordinator, which owns this log and commits
 it (CLI_BRIEF corrected). The CLI filed its draft as DNHA-T45.
+
+**L16. Repos 8 and 10 before their CLIs opened, and R20.** The subagent that built repos 6 and 7 had run ahead into
+8 to 10 before the stop reached it, leaving each at a clean commit point. Repo 8, Mods.RogueTrader.Brevity: reasoning
+took `RTB-T279 requires RTB-T278`; ledger 6 of 6, two history credits reassigned under R12; debt RTB-T295 (a dead
+fallback to an old capture folder) removed; debt RTB-T294 filed: DialogueSimplify keeps its own Anthropic client and
+reads its key from an environment variable, against the single-source table (model calls belong to Legion, keys to
+Vault), which needs a Legion story (M.LEGN-T145, proposed for the owner); membrane RTB-T296 filed as an owner step;
+RTB-T276 part done (run menu and publish settings, Debug deploys; the Release publish hung twice for about fifteen
+minutes after the runtime packs downloaded). Repo 10, Unreal.Shared: the ledger saw nothing of the plugin until
+refinement R20, the plugin's own source under `Plugins/` is product, not vendor (fixed in the Agency scripts and in
+Tickets, M.TIX-T623); after it, 9 of 9; consumer audit UNRE-T13 and bughunt UNRE-T5 closed (no confirmed bug); v1.0.0
+tagged and released (UNRE-T14); membrane UNRE-T24 closed; membrane UNRE-T25 open, filed only after its epic UNRE-T6
+had already rolled up closed, because building ran ahead of the membrane step, and its run stalled on the engine's
+ZenServer, not the plugin. That last point is a pyramid-order violation of the kind B4 counts (a container closed
+before its membrane existed); it is recorded here so P2 counts it. Each repo's own CLI now finishes the rest and
+reports its own entry.
