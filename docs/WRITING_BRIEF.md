@@ -1,4 +1,4 @@
-# Writing brief: Source to Sea (DNHA)
+# Writing brief: Vision Down, Build Up (DNHA)
 
 Every chapter of this manuscript is one story ticket, written by one agent, in the wave order the `requires` links set.
 That is part of the evidence for criterion C7 (`docs/PREREGISTRATION.md`), so follow this brief exactly.
@@ -7,7 +7,7 @@ That is part of the evidence for criterion C7 (`docs/PREREGISTRATION.md`), so fo
 1. Claim your story: `tickets ticket working <ID> --login pdftransferjr@mindattic.com --session
    eda188a9-e423-4922-adff-557d7f2948c8`.
 2. Read `docs/SPEC.md`, `docs/PREREGISTRATION.md`, the workspace's `docs/ECOSYSTEM.md`,
-   `mindattic-agent-standard/docs/source-to-sea.md`, and every chapter already in `chapters/`.
+   `mindattic-agent-standard/docs/single-source.md`, and every chapter already in `chapters/`.
 3. Match the house style of the sibling `Dissertation.ElenchusAtScale/chapters/` (read its chapter 3): plain academic
    English, numbered sections (`## 3.1 ...`), author-year citations "(Parnas, 1972)", formal notation in `$...$` where
    it earns its place, no bullet-point essays.

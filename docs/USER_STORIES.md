@@ -22,7 +22,7 @@ _Nothing recorded yet._
 | ID | Date | Type | Status | Summary | Ref |
 |---|---|---|---|---|---|
 | DNHA-T1 | 2026-11-30 | docs | closed | Start the permanent ticket log in the ticket database | — |
-| DNHA-T2 | 2026-11-30 | docs | closed | The source-to-sea paradigm stated precisely enough to be tested | children done |
+| DNHA-T2 | 2026-11-30 | docs | closed | The paradigm stated precisely enough to be tested | children done |
 | DNHA-T3 | 2026-11-30 | docs | closed | The paradigm related to prior work, every source verified | children done |
 | DNHA-T4 | 2026-11-30 | docs | closed | The MindAttic portfolio measured against the pre-registered criteria | children done |
 | DNHA-T5 | 2026-11-30 | docs | closed | The manuscript measured as a case of its own paradigm, and the verdict | children done |
@@ -52,3 +52,4 @@ _Nothing recorded yet._
 | DNHA-T29 | 2026-11-30 | chore | open | Owner reads the export and accepts or returns it | — |
 | DNHA-T30 | 2026-11-30 | docs | wont-do | probe | — |
 | DNHA-T31 | 2026-11-30 | chore | closed | Re-measure C1-C7 exactly as measurement 1 did, after MAT-T478 repaired its defects; report beside measurement 1 per the pre-registration note, never replacing it | bdae9cc |
+| DNHA-T32 | 2026-11-30 | docs | open | Rename the dissertation and its paradigm component away from 'Source to Sea': the owner points out it echoes the chant 'from the river to the sea' | — |

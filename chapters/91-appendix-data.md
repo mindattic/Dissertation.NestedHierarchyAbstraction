@@ -1,6 +1,6 @@
 # Appendix B: Measurement Data
 
-This appendix gives the raw results of the pre-registered measures (Chapter 6, Section 6.4), computed by story DNHA-T24 on 30 November 2026 after the last source-to-sea job (MAT-T477) closed. Every number names the command or file that produced it; the files are in `docs/measures/` and, for the lint and waterfall, in the workspace's `docs/waterfall/`. Chapter 7 interprets these numbers; this appendix only reports them.
+This appendix gives the raw results of the pre-registered measures (Chapter 6, Section 6.4), computed by story DNHA-T24 on 30 November 2026 after the last single-source job (MAT-T477) closed. Every number names the command or file that produced it; the files are in `docs/measures/` and, for the lint and waterfall, in the workspace's `docs/waterfall/`. Chapter 7 interprets these numbers; this appendix only reports them.
 
 ## B.1 C1: Coverage
 
@@ -17,7 +17,7 @@ Repositories not covered, with the count of open tickets missing from the specif
 
 ## B.2 C2: Abstraction conformance
 
-Source: `lint-hierarchy.ps1 -Label baseline` and `-Label after-mat-t462`; outputs `docs/waterfall/LINT-baseline.json` and `LINT-after-mat-t462.json`. The single-feature rule of Section 6.4.2 counts a single-feature epic as failing unless its repository's specification change log names it in a source-to-sea entry (list of unrecorded epics: `docs/measures/c2-single-feature-unrecorded.txt`).
+Source: `lint-hierarchy.ps1 -Label baseline` and `-Label after-mat-t462`; outputs `docs/waterfall/LINT-baseline.json` and `LINT-after-mat-t462.json`. The single-feature rule of Section 6.4.2 counts a single-feature epic as failing unless its repository's specification change log names it in a single-source entry (list of unrecorded epics: `docs/measures/c2-single-feature-unrecorded.txt`).
 
 | Measure | Baseline | After the pass |
 |---|---|---|
@@ -42,7 +42,7 @@ Sources: `tickets db check`; `build-waterfall.ps1` (output `docs/waterfall/WATER
 | Waves | 29 |
 | Cycles found by the generator | 5 reports at one node, U.HARE-T248 |
 
-The cycle exists only under the container rule of Chapter 4: feature U.HARE-T243 requires feature U.HARE-T247 as a whole, while story U.HARE-T248, inside T247, requires story U.HARE-T246, inside T243. Each explicit link is legitimate on its own, so the database's check of explicit links does not see the loop. The links were added during the source-to-sea pass (job MAT-T473). Threshold: no cycles. Not met at measurement.
+The cycle exists only under the container rule of Chapter 4: feature U.HARE-T243 requires feature U.HARE-T247 as a whole, while story U.HARE-T248, inside T247, requires story U.HARE-T246, inside T243. Each explicit link is legitimate on its own, so the database's check of explicit links does not see the loop. The links were added during the single-source pass (job MAT-T473). Threshold: no cycles. Not met at measurement.
 
 ## B.4 C4: The owner at the source
 
@@ -65,7 +65,7 @@ Source: `docs/measures/c5-jobs.csv`; statuses from `tickets ticket list --repo M
 | Population | Autonomous | Not autonomous |
 |---|---|---|
 | Consolidation jobs MAT-T361 to MAT-T400 | 40 | 0 |
-| Source-to-sea jobs MAT-T463 to MAT-T476 | 13 | 1 (MAT-T469) |
+| Single-source jobs MAT-T463 to MAT-T476 | 13 | 1 (MAT-T469) |
 | Manuscript stories closed so far | 5 | 0 |
 | **Total** | **58 of 59 (98.3%)** | |
 
@@ -93,7 +93,7 @@ Sources: `git log` of this repository; `tickets ticket show DNHA-T17..T29`.
 | 2 Background | DNHA-T21 | closed | 37aab81, 13:13 | none required |
 | 3 The nested hierarchy | DNHA-T18 | closed | abbbc59, 12:52 | none required |
 | 4 Reverse traversal | DNHA-T19 | closed | 1e97d1d, 12:46 | none required |
-| 5 Source to sea | DNHA-T20 | closed | 31af034, 12:57 | none required |
+| 5 Single source | DNHA-T20 | closed | 31af034, 12:57 | none required |
 | 6 Method | DNHA-T23 | closed | 90c1710, 13:05 | yes (chapters 3, 4, 5) |
 
 Every chapter so far maps to a closed story, was written by an agent, and was committed after its prerequisites. The owner's inputs to the manuscript are units U21 and U24 of B.4, both vision-level. C7 is measured in full by Chapter 8 when the manuscript is complete.

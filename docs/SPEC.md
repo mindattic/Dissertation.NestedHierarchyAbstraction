@@ -7,7 +7,7 @@ status: living
 > The complete product on paper (MAT-T360 rule); the tree mirrors it one to one. Writing order is set by `requires` links (theory and background first, the introduction last).
 
 ## 1. Product definition
-Writing, in `docs/ECOSYSTEM.md`'s terms: a scholarly manuscript, "Source to Sea: Nested-Hierarchy Abstraction, Reverse
+Writing, in `docs/ECOSYSTEM.md`'s terms: a scholarly manuscript, "Vision Down, Build Up: Nested-Hierarchy Abstraction, Reverse
 Traversal and the Human Visionary in LLM-Agent Software Development". It states a development paradigm in which one
 human directs a fleet of LLM agents from a written vision, tests it on the MindAttic portfolio, and is itself built by
 that paradigm, so the finished manuscript is evidence for (or against) its own claim. The viability criteria are fixed
@@ -16,7 +16,7 @@ in `docs/PREREGISTRATION.md`.
 ## 2. Scope boundary
 ### 2.1 In the product
 The paradigm stated formally; the related literature with a verification ledger; a case study of the MindAttic
-portfolio (reset MAT-T319, consolidation MAT-T360, source-to-sea pass MAT-T462); the reflexive case of the
+portfolio (reset MAT-T319, consolidation MAT-T360, single-source pass MAT-T462); the reflexive case of the
 manuscript's own making; a verdict against the pre-registered criteria; exports in PDF, Word and Markdown.
 ### 2.2 Never in the product
 - Claims about other organisations or populations beyond what one case can support.
@@ -36,7 +36,7 @@ Status: built, or the milestone that delivers it (MS active: "Submitted manuscri
 - S1.2.1 DNHA-T18 Formal model: levels as abstraction functions, covers and disjoint as conditions on a tree (chapter 03).
 #### F1.3 Reverse traversal — DNHA-T9
 - S1.3.1 DNHA-T19 The waterfall: the requires graph, waves as topological layers, asynchronous building (chapter 04).
-#### F1.4 Source to sea — DNHA-T10
+#### F1.4 Single source — DNHA-T10
 - S1.4.1 DNHA-T20 One vision and one owner per concern as conditions for coherence across repos (chapter 05).
 
 ### E2. The paradigm placed in the literature — DNHA-T3 — MS

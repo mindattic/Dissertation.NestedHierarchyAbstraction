@@ -8,8 +8,8 @@
   },
   "publish": {
     "directory": "exports",
-    "name": "Source to Sea",
+    "name": "Vision Down, Build Up",
     "formats": [ "pdf", "docx", "md" ],
-    "pages": "docs/source-to-sea.md"
+    "pages": "docs/vision-down-build-up.md"
   }
 }
