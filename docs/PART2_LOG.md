@@ -566,3 +566,19 @@ privacy when it is written, not when it is read (the portfolio snapshot, unchang
 half). R62, a long publish job that pushes must rebase before its push, or any leaf landing during the run fails it.
 Against the method: the approved ticket asked for private material on a public wiki, and the conflict was resolved by
 a filter chosen by the building agent, not by the owner; it is recorded here for the owner to overrule.
+
+**L33. Repo 22, MindAttic.Storage, the build phase: a docs membrane closes on a cross-read, and a cascade outran the
+owner.** Built by an in-session subagent. M.MDIA-T4 added four NUnit tests of `AddMedia`, checked by build only
+(9cf80aa); M.MDIA-T10 rewrote the overview to lead with the local-disk store under an "Azure is frozen" notice
+(39a4031); M.MDIA-T36 gave `MIGRATION.md` a switch section naming the two consumers, Prose.Core and IdeaCms.Blazor, read
+from their own project and setup code, with their follow-ups PRS-T1408 and IDEA-T213 (a57d29d). The membrane
+M.MDIA-T57 had no build to run, so its recorded run (R9) was a cross-read: follow the overview's new link to the switch
+section's heading, then check every code span on both pages against the source, 34 API names, none missing (65d5a5d).
+Ledger 27 of 27. The closes cascaded through three features and two epics, so milestone MS-57 reached 9 of 9; one of
+those epics was the single-feature epic the plan check had left to the owner ("fold it or plan more"), and the cascade
+closed it anyway. A claim from a session no longer alive blocked the agent's own claim until it was released by hand.
+The removal branch (T54, T56, T58) stays open, blocked by PRS-T1408 and IDEA-T213. Refinements: R63, a roll-up stops at
+a container the plan check flagged for the owner; R64, a membrane joining documents closes on a cross-read (the
+reader's links resolve and every code span names real source), mechanical enough for the tool; R65, a claim whose
+session is gone lapses. Against the method: where the open work was mostly prose, the ceremony (two commits per close,
+ledger, SPEC rows, handoffs) outweighed the work.
