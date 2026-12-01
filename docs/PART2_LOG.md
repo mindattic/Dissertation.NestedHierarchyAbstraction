@@ -330,3 +330,20 @@ owner or coordinator to fold or plan further). Refinements: R29, a closed contai
 the ledger should read as a credit (folded into M.TIX-T631). R30, a measured render (R15) assumes the environment can
 show the app honestly; when it cannot, the screenshot stays an owner step and good existing evidence is never
 overwritten with a false capture.
+
+**L21. The method flows into the system: what was a brief becomes code in the plan's owner.** The scoped Tickets CLI
+(mindattic-tickets-7c), working only an explicit list, closed ten stories in one pass, each one commit with a handoff
+note: publishing from a clean `git archive` of HEAD and reinstalling the tool only when no `tickets` process runs
+(M.TIX-T620, b32ece9); a claim refused outside the window's own repo, so a ticket can no longer be stranded the way
+DNHA-T45 was (T629, b7ea35d); no roll-up of a container with two or more parts unless one part is its membrane, so the
+UNRE-T6 violation (L16) can no longer happen, it reports "membrane-missing" instead (T630, d5a7bd0); a scope table,
+`tickets scope <agent> <IDs>`, with the queue leaving out tickets scoped to another agent, the owner's cornerstone in
+the store itself (T625, ef0d54a); what counts as source as one embedded setting, ending the day's regex drift (T627,
+69f39f1); plan check flagging a parent acceptance clause no child covers (T628, 43922d2); a design for milestones
+(T610, b34d04b); gaps reading the whole subtree (T611, 1cf9017); model health checked before reasoning (T612,
+d60eb0a); proposed stories named properly (T613, f2a828e). Each traces to an entry in this log: L5 (shared files),
+L15 (stranded claim), L16 (pyramid order), the owner's cornerstone (L14), and the refinements R5, R11, R16 and R20
+(the source pattern). Two stories wait on another session's uncommitted rewrite of the desktop window (T616, T621);
+handoffs feeding assembly (T626) and the ledger's credit fixes (T631, T633) are next in the same CLI's scope. This is
+the loop the owner asked for: a lesson met while building one repo becomes a rule in the brief, then a story in the
+owner repo, then a constraint the system enforces for every repo after it.
