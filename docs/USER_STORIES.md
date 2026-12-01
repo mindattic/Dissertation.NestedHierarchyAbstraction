@@ -53,3 +53,14 @@ _Nothing recorded yet._
 | DNHA-T30 | 2026-11-30 | docs | wont-do | probe | — |
 | DNHA-T31 | 2026-11-30 | chore | closed | Re-measure C1-C7 exactly as measurement 1 did, after MAT-T478 repaired its defects; report beside measurement 1 per the pre-registration note, never replacing it | bdae9cc |
 | DNHA-T32 | 2026-11-30 | docs | open | Rename the dissertation and its paradigm component away from 'Source to Sea': the owner points out it echoes the chant 'from the river to the sea' | — |
+| DNHA-T33 | 2026-11-30 | docs | open | Building up from the plan is tested on the portfolio, simplest repo first | — |
+| DNHA-T34 | 2026-11-30 | docs | open | The Part II criteria are fixed before any repo is built | — |
+| DNHA-T35 | 2026-11-30 | docs | closed | Pre-register B1-B7, measurement points P1 (pilot) and P2 (first ten repos), and the verdict rule | — |
+| DNHA-T36 | 2026-11-30 | docs | open | The build-up method is stated: build order, comb, membranes, refinement | — |
+| DNHA-T37 | 2026-11-30 | docs | open | Chapter 10: build order, the comb and the code ledger, membranes and the pyramid, refinement along the order | — |
+| DNHA-T38 | 2026-11-30 | docs | open | The pilot and the first ten repos are built and measured | — |
+| DNHA-T39 | 2026-11-30 | docs | open | Measurement P1 after the pilot repo: B1-B7 from the ledgers, tickets and results log | — |
+| DNHA-T40 | 2026-11-30 | docs | open | Measurement P2 after the first ten repos: B1-B7 and the Part II verdict | — |
+| DNHA-T41 | 2026-11-30 | docs | open | Chapter 11: results of the build-up, repo by repo, refinements, and the Part II verdict | — |
+| DNHA-T42 | 2026-11-30 | docs | open | The manuscript carries Part II: abstract, discussion and export updated | — |
+| DNHA-T43 | 2026-11-30 | docs | open | Update abstract, chapter 1 and chapter 9 with the Part II verdict, re-export | — |
