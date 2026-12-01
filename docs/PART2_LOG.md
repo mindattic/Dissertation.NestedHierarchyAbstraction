@@ -276,3 +276,23 @@ R23, a commit can cite a ticket under a prefix the repo used before it had its o
 tickets by content and seats or links them, rather than counting them as unseated strangers. R24, a leaf blocked by
 another repo's pending work is not an owner step: it unblocks when that repo lands, so results record it separately
 ("blocked by") from "owner steps".
+
+**L18. Repo 12, MindAttic.Helpers: a history credit missed two seated stories, and R21 drifted twice more.**
+Reasoning: `tickets reason M.HELP-T29 --dry-run` read epic E2 correctly; `tickets gaps` proposed the epic's membrane
+(taken, M.HELP-T42) and an ordering link M.HELP-T32 requires M.HELP-T30 (rejected: a preference, not a dependency; the
+two packages pack independently). Ledger 11 of 19 (57.9%) to 19 of 19, no debt. `PiHelper.cs` and
+`AbstractArtGenerator.cs` with their tests already had seated built stories describing them exactly (M.HELP-T40, T39)
+but read unseated: history credited only the bug-hunt fix that touched them (M.HELP-T22), so the claim beat the account
+(R12, and the failure R22 names, here against a story rather than a sweep task). Four files had no story:
+`Directory.Build.props` and `run.ps1` (whose only credit, MAT-T304, is a cross-repo rollout ticket in another repo's
+tree), and `tools/codex.ps1` with `.claude/hooks/inject-digest.ps1` (one commit, one reason to change); filed as built
+feature F1.3 "Repo tooling" (M.HELP-T43, stories T44, T45) under the closed epic E1 without reopening it (R13).
+Membrane M.HELP-T42 was rewritten, then proven by a recorded joined run (R9): a scratch app restored the library from
+`C:\LocalNuGet` alone and printed `PiHelper.Calculate(10)`; the tool was installed from the same feed, run and
+uninstalled. Built: M.HELP-T31 (library pack), T33 (tool pack; its project lacked a version, now 1.0.0; 7ddcb27), T42
+(34c2741), rolling up the epic and completing milestone MS-53's work (6 of 6, checks 2 of 2); `tickets plan check`
+passes. Owner steps: accepting MS-53 and declining a stale proposed addition (M.HELP-T34, already wont-do) in its
+pending queue. Refinements: R25, a rule a coordinator knows is invisible to a fresh leaf subagent unless the CLI's own
+prompt to that subagent states it; two subagents broke R21 here, so a repo CLI passes the standing rules (R9, R12, R21)
+into every subagent prompt. R26, a milestone whose tickets are all done and checks all pass still reads active while a
+wont-do proposed addition sits unresolved; a wont-do addition should not block a milestone.
