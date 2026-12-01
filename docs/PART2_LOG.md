@@ -79,3 +79,63 @@ R5 (`props|targets` in the source pattern, Agency a057c46) and `htm` (Agency 658
 repos 2 to 5 agent; their log entries come from that agent. The complexity measure (one open leaf weighs as 1,000
 lines) ranks MindAttic.Relay 69th with 0.1 KLOC and 60 leaves, and Prose's 1.8 million lines include generated code;
 both are reported as limits of the measure, not corrected, since the order was fixed before the pilot.
+
+**L7. Repo 2, Mods.RogueTrader.Shared: the comb was blind to the repo's own code, and history credited the wrong
+story.** Ledger before: 4 of 4 (100%), all from history. The repo is a build kit; its logic is five MSBuild files the
+source pattern did not count, so the ledger saw only four helpers, and history credited all four to RTS-T2, a story
+about the props import, because the commit that created them named it. Refinement R5 added `props|targets` (Agency
+a057c46; while this ran, a development run of `tickets ledger` overwrote this repo's ledger without the new pattern,
+regenerated). Comb: the helpers assigned to F1.3 RTS-T27, the files they serve; `RogueTrader.Tools.props`, which no
+story covered, got built story S1.1.3 (RTS-T28). No disorder found. Ledger after: 9 of 9 (60c72b7). Membranes: epic
+E2 (two features) got RTS-T29; building it showed the tissue: the v1.0.0 tag had to be cut after the docs fix, so
+RTS-T19 now requires RTS-T20. Built: RTS-T20 (3327d07), RTS-T19 (all three consumers built clean with `-c Release`
+against 3327d07, tagged v1.0.0), RTS-T29 (ba39222), rolling up E2. After R7 (L6), `RogueTrader.Mod.props`, which joins
+three features, was recorded as E1's built membrane (RTS-T30). Owner steps: none; MS-81's two checks pass.
+
+**L8. Repo 3, Mods.GTFO.CrashTestDummies: finished code still held duplicated tissue.** Ledger before: 2 of 19
+(10.5%), 17 unseated (pre-tree fix tickets), the pilot's pattern again. Comb: every file assigned; `build.ps1` and the
+master switch got built stories (G.CTD-T71; feature G.CTD-T72 with S1.4.1 G.CTD-T73). Debt: the three periodic loops
+(ambient trickle, cleanup sweep, framerate valve) each repeated one skeleton and cleanup had two copies of its recycle
+step: G.CTD-T74 built `LevelLoop` and `TryRecycle` (783e9f1). The R7 re-check then found four files serving two
+features: `Plugin.cs` and `LevelPatches.cs` are the epic's wiring, recorded as E1's built membrane (G.CTD-T75);
+`Config.cs` bound every feature's settings and the spawner computed the population cap itself, so G.CTD-T76 moved
+each section to its feature and gave the population a `Room` (57fc904). G.CTD-T56 (Try-it line to Thunderstore)
+closed E2. Ledger after: 20 of 20. Every change verified by build only; none has been played or released.
+
+**L9. Repo 4, Mods.GTFO.EZ.AbsurdMoves: the comb of one product grew the plan of its platform owner.** Ledger before:
+3 of 15 (20%). Comb: F1.3 "Configured from its .cfg" filed as built (GAM-T91 to T94; the master switch, the default
+migrations and host-following settings had no story) and `build.ps1` (GAM-T95). Three files were near-copies across
+the GTFO.EZ family: `ConfigMigrations` (also in AbsurdWeapons and GTFO.EZ), `HostLevelSettings` (AbsurdWeapons) and
+`Sounds`/`LoopSounds` (AbsurdItems, AbsurdWeapons, with drift). By the source's table that code belongs to
+Mods.GTFO.EZ.Shared, repo 7 in the order, so the leaves were pulled forward: feature F2.2 there (GES-T29) with
+`ConfigDefaults`, `HostValues` and `GameSounds`/`LoopSoundSet` (GES-T30 to T32, 2089e3d, 64297f0, 99740fc), and
+AbsurdMoves' debt stories requiring them (GAM-T96, T97; adb7be5, ba99637; pin moved to 99740fc). A shared
+MonoBehaviour was not possible (Il2Cpp injects types by full name and each mod compiles its own copy), so the mod
+keeps a three-line driver. The R7 re-check split the moves' helpers from the per-frame driver and removed a dead
+`JumpSway` left from the removed high jump (GAM-T99, 2d1ff66); `Plugin.cs` and `Moves.cs` became E1's built membrane
+(GAM-T98). GAM-T75 (docs match v22) closed E2. Ledger after: 16 of 16. Left: the family release, an in-game check, and
+the other three family mods' copies, which wait for their own combs.
+
+**L10. Repo 5, JoyceFit: a repo of zero source files.** The ledger said 0 of 0: the product is five `.htm` pages the
+pattern did not count (R11 added `htm`, Agency 65884f5; its commit message calls it R6, a number L6 had already used).
+Then 0 of 5. Comb: the hub (`index.htm`) had no story (built JF-T41); the brand block (seven `@font-face` rules, the
+palette of JF-LAW-2, three type stacks) was copied into all five pages with drift, so debt JF-T42 moved it into one
+`brand.css` (633e91e), verified by ten headless screenshots, pixel-identical before and after. Membrane JF-T43 joins
+E2's three features (real details feed the QR codes and PRINT PDFs, and the deck must still fit with the real text).
+JF-T15 (deck cropping on a 320x568 phone) built and measured: slides 6, 7, 8, 11, 12, 13 and 15 clipped before, none
+after (32bdad8). Ledger after: 6 of 6. Left for the owner: JF-T31 (the client's details), after which JF-T32 and the
+membrane can be done.
+
+**L11. Refinements and objections from repos 2 to 5.** (R12) A history credit is a claim, not an account: RTS-T2
+"accounted for" four helpers it never described, and a 100% ledger by history can be wrong; the comb reads the code.
+(R13) Debt found under a closed container is filed under it without reopening it (reopening would cascade membranes
+onto built work), and a closed epic's entry point or registration file is recorded as its built membrane story, which
+is how R7 is met for composition roots. (R14) Duplication across sibling products is debt in the comb of the first
+sibling reached, built by pulling the leaves forward into the owner repo; the siblings' copies remain until their own
+combs. (R15) Where no build exists (a static page) the "build" is a measured render: screenshots compared, overflow
+measured. Against the method, as observed: two of four repos needed a script fix before the ledger meant anything, so
+an early 100% or 0% is a property of the pattern, not of the repo; the fine-tooth comb put unplayed refactors into two
+mods already published as finished (CrashTestDummies at v20, AbsurdMoves at v21), whose only proof is a build until
+someone plays them; R7 read literally makes every entry point debt, and only R13 (the membrane) keeps it from
+regressing; and a repo's comb can grow another repo's plan (L9), so "one repo at a time" holds for the order, not for
+the edits.
