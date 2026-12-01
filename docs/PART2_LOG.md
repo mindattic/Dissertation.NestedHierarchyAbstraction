@@ -227,3 +227,17 @@ MindAttic.Tickets while M.ORCH-T2527, which requires them, is at 480 under miles
 dependent would be offered first; `requires` still orders them (R8 pulls them forward as method stories). The rule
 bears on L5: the collisions there came from three agents in one checkout taking sibling stories by queue; scoping binds
 siblings to one CLI or leaves the shared edit to the membrane's assembly CLI (R6).
+
+**L15. Repo 9, Unstuck: the handover the cornerstone exists to avoid, and a drift in generated views.** Unstuck was
+built almost entirely by a coordinator subagent (ledger 24/24; built stories UNS-T53 to T55, T55 the tray app's
+composition root as a built membrane; debt UNS-T56 closed; UNS-T38 and T39 closed, the old `C:\Apps\Unstuck` install
+removed after checking nothing used it; membrane UNS-T57 closed on a recorded check-mode run from R:) before the repo's
+own CLI opened. The CLI (unstuck-8b) re-checked rather than redid: `tickets ledger Unstuck --check` 24/24, every file
+re-read (R12), both membranes confirmed, no open container for `tickets reason` or `gaps`. It found one thing: the
+regenerated `docs/USER_STORIES.md` had not been committed when UNS-T40 and T57 closed, so the repo's own view still
+showed them open (filed and closed UNS-T58, 2d5d470). Refinement R21: closing a ticket regenerates the repo's ticket
+view in the same commit, or the view drifts. Owner step left: MS-75's sign-off (press Ctrl+Alt+U once and confirm the
+report). A second finding concerns the record itself: the repo CLI's window hook refused it an edit to this log
+("This window is for Unstuck"), which is the scoping rule working as intended; the brief had wrongly told repo CLIs to
+write their own entries. From here, a repo CLI reports its entry to the coordinator, which owns this log and commits
+it (CLI_BRIEF corrected). The CLI filed its draft as DNHA-T45.
