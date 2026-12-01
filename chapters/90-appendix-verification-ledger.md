@@ -1,6 +1,6 @@
 # Appendix A: Source Verification Ledger
 
-This manuscript follows a strict rule: no source is cited as if it had been checked unless it was. This appendix records the level at which each work cited in Chapters 2 to 9 was verified, so that a reader or examiner can see how much weight each citation bears. It compiles the chapter authors' research notes (`references/research-notes/02-background.md` to `09-verdict.md`) and the upgrade pass of the ledger story (DNHA-T22, 30 November 2026), which opened the original or an author copy of every work the notes held below full text, where one could be found, and checked each chapter's use of it against what the work says. Chapter 2 and Chapter 4 have no reference list of their own; for them this appendix is the reference list. Chapter 1 had not been drafted when the ledger was compiled. Chapters 7 and 8 cite no external work; their evidence is the case's own record, listed in their notes.
+This manuscript follows a strict rule: no source is cited as if it had been checked unless it was. This appendix records the level at which each work cited in the manuscript was verified, so that a reader or examiner can see how much weight each citation bears. It compiles the chapter authors' research notes (`references/research-notes/02-background.md` to `09-verdict.md`) and the upgrade pass of the ledger story (DNHA-T22, 30 November 2026), which opened the original or an author copy of every work the notes held below full text, where one could be found, and checked each chapter's use of it against what the work says. Chapter 2 and Chapter 4 have no reference list of their own; for them this appendix is the reference list. Sections A.1 to A.5 record the ledger as compiled for the first version of the manuscript, whose chapter numbering they keep; Section A.6 records the revision (DNHA-T46), which renumbered the chapters, added seven works and stopped citing eight, and is authoritative for the present text.
 
 **Levels.**
 
@@ -99,3 +99,23 @@ The pass compiled the notes of Chapters 2 to 9, listed every work cited in the c
 - **The seven agent papers** read only at the cited passages: read the bodies before any chapter relies on more than the abstracts.
 - **Royce (1970):** the specification-size figure is garbled in the reprint used; read a clean copy if a number is wanted. **Dijkstra (1968):** check the EWD transcription against the CACM print if a page-cited quotation is wanted.
 - **Chapter 1** had not been drafted; its sources must be added here when it is.
+
+## A.6 Revision (DNHA-T46, 1 December 2026)
+
+The revision restructured the manuscript into its present chapters and changed its citations. Sections A.1 to A.5 above refer to the first version's chapter numbers; the present chapters cite works as follows. Notes for the works added are in `references/research-notes/46-revision.md` and `10-building-up.md`.
+
+**Added, with their levels.**
+
+- **Cunningham, W. (1992).** The WyCash portfolio management system. https://c2.com/doc/oopsla92.html. Full text read (author's page). Chapter 4, Section 4.3.2; Chapter 2, Table 2.1.
+- **Gotel, O. C. Z., & Finkelstein, A. C. W. (1994).** An analysis of the requirements traceability problem. Full text read, relevant sections (UCL Discovery eprint 749). The definition of requirements traceability is quoted. Chapter 4, Section 4.4.2.
+- **Kruchten, P., Nord, R. L., & Ozkaya, I. (2012).** Technical debt: From metaphor to theory and practice. Abstract read (index record). Cited only for the term's widening scope. Chapter 4, Section 4.3.2.
+- **Boehm, B., & Turner, R. (2003).** Using risk to balance agile and plan-driven methods. *Computer, 36*(6), 57–66. Record located (Crossref), with the abstract read on a library catalogue copy, not on the publisher's page. The two quoted phrases are from that abstract. Chapter 2, Section 2.4.1; Chapter 8, Section 8.5.
+- **Kuhrmann, M., et al. (2017).** Hybrid software and system development in practice: Waterfall, Scrum, and beyond. *ICSSP 2017*, 30–39. Record located (Crossref) and an abstract summary read on the authors' institutional repository page; the ACM page refused access. No quotation is used; the paraphrase (69 participants; a traditional process as framework with agile practices inside; hybrids arising from experience and pragmatism) is confined to that summary. Chapter 2, Section 2.4.1.
+- **Klünder, J., et al. (2019).** Catching up with method and process practice. *ICSE-SEIP 2019*, 255–264. Abstract read (arXiv:2101.12383). The 76.8 per cent quotation and the 732 data points are from the abstract. Chapter 2, Section 2.4.1.
+- **Kuhrmann, M., et al. (2022).** What makes agile software development agile? *IEEE Transactions on Software Engineering*. Abstract read (arXiv:2109.11435). Volume and pages were not confirmed and are not given. The two quotations and the 556 data points are from the abstract. Chapter 2, Section 2.4.1.
+
+**No longer cited** (their ledger entries above are kept as the record of the first version): Brooks (1975), Cockburn (n.d.), Graham (1966), Kelley and Walker (1959), Malcolm et al. (1959), Team Topologies (n.d.), Thoughtworks (2015) and Yin (2009). Kahn (1962) is still cited, at abstract level, only for topological sorting (Section 4.1). Brooks (1986) is cited once, in Chapter 10, at the level recorded above.
+
+**Not used although found.** Theocharis et al. (2015), on the coexistence of agile and traditional practice, was located but its abstract was only seen truncated on an aggregator page, so it is not cited. Royce's "do it twice" recommendation is described in Chapter 2 from the first version's full-text reading; the revision did not re-read the paper.
+
+**Open items added.** Read the full texts of the four hybrid-process works before relying on more than their abstracts; confirm the volume and pages of Kuhrmann et al. (2022).

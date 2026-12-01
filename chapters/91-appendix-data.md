@@ -1,6 +1,6 @@
 # Appendix B: Measurement Data
 
-This appendix gives the raw results of the pre-registered measures (Chapter 6, Section 6.4), computed by story DNHA-T24 on 30 November 2026 after the last single-source job (MAT-T477) closed. Every number names the command or file that produced it; the files are in `docs/measures/` and, for the lint and waterfall, in the workspace's `docs/waterfall/`. Chapter 7 interprets these numbers; this appendix only reports them.
+This appendix gives the raw results of the pre-registered measures (Chapter 6, Section 6.3), computed by story DNHA-T24 on 30 November 2026 after the last single-source job (MAT-T477) closed. Every number names the command or file that produced it; the files are in `docs/measures/` and, for the lint and waterfall, in the workspace's `docs/waterfall/`. Chapter 7 interprets these numbers; this appendix only reports them.
 
 ## B.1 C1: Coverage
 
@@ -42,7 +42,7 @@ Sources: `tickets db check`; `build-waterfall.ps1` (output `docs/waterfall/WATER
 | Waves | 29 |
 | Cycles found by the generator | 5 reports at one node, U.HARE-T248 |
 
-The cycle exists only under the container rule of Chapter 4: feature U.HARE-T243 requires feature U.HARE-T247 as a whole, while story U.HARE-T248, inside T247, requires story U.HARE-T246, inside T243. Each explicit link is legitimate on its own, so the database's check of explicit links does not see the loop. The links were added during the single-source pass (job MAT-T473). Threshold: no cycles. Not met at measurement.
+The cycle exists only under the container rule of Section 4.1: feature U.HARE-T243 requires feature U.HARE-T247 as a whole, while story U.HARE-T248, inside T247, requires story U.HARE-T246, inside T243. Each explicit link is legitimate on its own, so the database's check of explicit links does not see the loop. The links were added during the single-source pass (job MAT-T473). Threshold: no cycles. Not met at measurement.
 
 ## B.4 C4: The owner at the source
 
