@@ -755,3 +755,23 @@ assert became things seen (R86). Ledger 52 of 52. Refinements: R88, a membrane's
 launch, a joined command) or is marked the owner's from the start; one naming `/test` can never close on an agent's
 work; R89, a background agent driving a desktop app needs a foreground unlock and a foreground check before every
 input, and its scripted keys can act on the app itself (an Esc meant for a menu closed the window).
+
+**L43. Repos 31 and 32, the second build pass: every agent leaf under the membranes, and three ways a run reaches past
+its own ticket.** Under R80 the same agent built the leaves L38 and L39 left. In SpeechRecognition it closed SR-T10,
+T11, T13 and T26 (version 1.2.0 packed to the local feed), and both membranes closed on recorded local runs (R9): three
+utterances gave three finals, none repeated, with the speaker-labelled messages arriving late as designed (SR-T38); and
+a scratch host restoring 1.2.0 from the local feed alone resumed across a drop mid-utterance with the same session and
+indices (SR-T39). A fake server that mimics a live refusal turned a bug seen only against the paid service into a local
+check. The roll-up then closed SR-T24 and the feature above it although SR-T24's own `requires` on the still-open
+SR-T22 had not cleared; the agent reopened both, and the tool fix was sent to the tool owner. Only the paid live check
+(SR-T22, SR-T25) is left, every prerequisite now closed. In ProcessLogger it built the Vault settings fix PL-T76, then
+PL-T28, T9, T7, T44 and T52; PL-T9's recorded run found that PL-T28's log policy was overridden by the logging
+library's own defaults, so PL-T28 was reopened and fixed. Both membranes stay owner steps because their runs need the
+logger elevated; the unelevated half of one passed. The pass also surfaced a 13.6-second filtered query, filed as a fix
+(PL-T81), and a consumer outside the order that can now drop its own copies: Gadfly's resume buffer and duplicate-final
+filter duplicate SpeechRecognition 1.2.0, which Gadfly's own comb, pinned last, will file as debt (R14). Ledgers 45 of
+45 and 50 of 50. Refinements: R90, a fake that reproduces a live service's refusal turns a live-only defect into a
+local check, so a membrane need not wait on paid access; R91, a container rolls up only when its own `requires` links
+are closed as well as its children; R92, a leaf's recorded run can catch a sibling's defect, and the sibling is
+reopened and fixed under its own ID, not the finder's; R93, a membrane whose joined run needs elevation is an owner step
+for an unelevated agent, and its note splits the run into the halves that do and don't.
