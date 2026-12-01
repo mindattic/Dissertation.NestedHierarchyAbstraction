@@ -196,3 +196,34 @@ sibling copies is debt in the other direction: it moves to its consumer before a
 limit: regeneration keeps an assigned row for a deleted file (pruned by hand, 744a5e2). Against the method: a
 build-only check cannot see the behaviour change three mods picked up with the pin; "one repo at a time" again
 touched five repos for one epic.
+
+**L14. The cornerstone: scoped CLIs, leaves then assembly, context carried by handoffs.** The owner, late on
+2026-11-30, first: "for separate repos it would make sense to open new clis and let subagents take their part from
+there" (MAT-T485); then: "this is a corner stone of getting things done figuring out the order and building that which
+has no prerequisites in separate CLIs so they can be assembled in closely related CLI, until all the building blocks are
+in order this way you can always be sure that CLIs are concentrating on only the tickets they are concerned with and not
+randomly picking up stories because their priority is lowest, still needs to maintain context through it all"
+(MAT-T486). The system's response, in order. (1) A brief every repo CLI follows, `docs/buildup/CLI_BRIEF.md` at the
+workspace root (e535ac7, MAT-T485), with the cornerstone written into its scope section (161bfc6, MAT-T486): work only
+this repo's tickets or the coordinator's explicit list, never the general queue by priority, never /allocate; leaves
+first in separate CLIs, then a container's membrane by an assembly CLI in the container's repo once its parts are done;
+on closing a leaf, a `Handoff:` note (what was built, its interfaces, where it lives, what the tier above needs). (2) The
+handoff notes are the context carried between tiers: an assembly CLI reads its parts' handoffs plus the container's
+`## Design` from `tickets reason`, instead of rediscovering them. (3) Four repo CLIs were started on 2026-11-30, each
+an agent with its own id, all reporting to the coordinator: 8 Mods.RogueTrader.Brevity, 9 Unstuck, 10 Unreal.Shared,
+11 MindAttic.Telemetry (MAT-T485 note). (4) So that the system enforces the rule rather than the brief asking for it,
+three stories were filed and approved: M.TIX-T625 "Bind tickets to a CLI" (`tickets scope <agent> <IDs...>`; the queue
+and allocation never hand a scoped CLI anything outside its scope, and no other CLI takes a ticket inside it) and
+M.TIX-T626 "Handoffs feed assembly" (closing a leaf records a handoff; `tickets assemble <membrane>` gathers the
+siblings' handoffs as the assembling CLI's context), both under feature M.TIX-T624 "Scoped work and handoffs" in
+M.TIX-T543; and M.ORCH-T2527 "Wave dispatch by scoped CLIs" (from the waterfall, one CLI per independent group of
+prerequisite-free leaves, then an assembly CLI when a container's parts are done), which requires both. Against the
+record: repos 8 to 10 were mostly built before their CLIs started, by a subagent of the coordinator's session (ledger
+commits Brevity 6549b64 at 23:01, Unstuck fcf584c at 23:19, Unreal.Shared 64b62ba at 23:34, with refinement R20 made for
+Unreal.Shared in the tools at 23:22, 1c66e29; the brief landed at 23:38), so the coordinator had to tell three new CLIs
+what was already done: a handover by message, the very loss of context the handoff rule exists to avoid. Only repo 11
+(MindAttic.Telemetry) started cold in its own CLI. Also noted: the enforcing stories sit at queue priority 0 in
+MindAttic.Tickets while M.ORCH-T2527, which requires them, is at 480 under milestone MS-109, so by priority alone the
+dependent would be offered first; `requires` still orders them (R8 pulls them forward as method stories). The rule
+bears on L5: the collisions there came from three agents in one checkout taking sibling stories by queue; scoping binds
+siblings to one CLI or leaves the shared edit to the membrane's assembly CLI (R6).
