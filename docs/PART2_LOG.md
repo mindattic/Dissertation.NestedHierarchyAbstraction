@@ -493,3 +493,24 @@ the joined run proves the two coexist only until then. R49, a fix is effective o
 changes the tools every agent runs, its install is part of its done, not a later chore. Against the method: the
 ceiling fix reaches players only when each consumer's debt lands, and it will be proven only by a build until someone
 plays it.
+
+**L29. Repos 19 and 21 to 26, the plan phase alone (R46).** One agent ran reasoning, comb, membranes and plan check on
+RusNet, MindPuck.Unity, Unity.Shared, MindAttic.Storage, MindPuck.Unreal, MindAttic.Docs and Android.Emulator.Suite,
+and built nothing; each is recorded in `docs/buildup/PLANNED.md` (e4b4826). Five ledgers read 100% by history and all
+needed reading (R12): Storage's 26 files were all credited to its rename sweep (R22), Android.Emulator.Suite's tools
+to a GridGame ticket from before the code moved (R23). Filed: seven debt stories, six built stories, twelve membranes.
+Disorders found: a schema parsed outside its model and a report fetching a web font against its own law (RusNet); a
+session mute inside a profiles facade, parsing the command line a second time (Unity.Shared); a launch session inside a
+window's code-behind and one file holding four features' types (Android.Emulator.Suite); a credential scanner copied
+into three repos with no owner (R35, filed by the coordinator in Vault). The two frozen game ports needed no debt:
+their shells mirror the web game's by design, and the faithful-port rule outweighs a literal R7 there. Storage's Azure
+code was assigned to the removal story already planned, not filed again (R50: planned removal is not new debt). The
+reasoning model named a platform owner the SPEC does not use in every one of the seven repos, and R34 caught each by
+reading; eight of nine gap links repeated a leaf link already present (the fix, M.TIX-T611, is built but not yet
+installed, R49). Refinements: R51, a membrane must not require the owner's sign-off feature; where the last feature is
+the sign-off, the sign-off requires the membrane (rewired MAD-T27, AES-T44). R52, steward check tickets under an epic
+count as its parts; close those a milestone's own tasks cover before filing membranes. R53, a closed container missing
+its level labels leaves its files unseated. R54, plan check reads one parent, so a task that also belongs to an Agency
+rollout makes its own feature read empty. R55, under database pressure a create can land and still time out; list the
+repo's tickets before filing again (RN-T35). Against the method: debt went into a released product (RusNet 1.0) and a
+deployed one (Android.Emulator.Suite) whose only proof will be a build, and that build is deferred.
