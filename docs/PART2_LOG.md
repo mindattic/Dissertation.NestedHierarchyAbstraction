@@ -514,3 +514,16 @@ its level labels leaves its files unseated. R54, plan check reads one parent, so
 rollout makes its own feature read empty. R55, under database pressure a create can land and still time out; list the
 repo's tickets before filing again (RN-T35). Against the method: debt went into a released product (RusNet 1.0) and a
 deployed one (Android.Emulator.Suite) whose only proof will be a build, and that build is deferred.
+
+**L30. Repo 19, RusNet: two debts built, the cutover held by the workspace's own rollout.** Build phase inside the
+coordinator's session (repo CLIs still hang at launch even with memory free, so the fault is the Launcher's,
+M.LNCH-T230). Debt RN-T36 moved schema parsing from the CLI into `Scan.from_dict` beside `to_dict` in the model; a report
+rendered from the same JSON by old and new code was byte-identical, so "no behaviour change" was measured, not claimed
+(6e1b46a). Debt RN-T37 removed the report's web-font links; a measured render with the network on and off showed one
+request per page where before the report reached two font hosts (8c1cefa). Ledger 39 of 39 before and after. The rest of
+the repo (RN-T20, T21 and membrane RN-T38) waits on MAT-T289, the workspace's spot-check publish and deploy rollout in
+MindAttic.Agency, which also holds MindPuck.Unity and MindPuck.Unreal: a platform story in the coordinator's own repo
+holding three products, so it is pulled forward (R8). Refinements: R56, a measured render proves the page renders the
+same online and offline, not that it renders as before; when a debt changes a look on some machines (here the font
+falls back to the system font where it is not installed), the acceptance names the intended appearance and the owner
+approves the change.
