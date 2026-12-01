@@ -347,3 +347,22 @@ L15 (stranded claim), L16 (pyramid order), the owner's cornerstone (L14), and th
 handoffs feeding assembly (T626) and the ledger's credit fixes (T631, T633) are next in the same CLI's scope. This is
 the loop the owner asked for: a lesson met while building one repo becomes a rule in the brief, then a story in the
 owner repo, then a constraint the system enforces for every repo after it.
+
+**L22. Repo 13, MindPuck.Web: a game whose last step is a person, and a fake camera that cannot aim.** Built by a
+subagent inside the coordinator's session (repo CLIs could not start under memory pressure, M.LNCH-T230), scoped to the
+repo as a CLI would be. Reasoning on the three open containers (MP-T11 to T13): designs taken; the one gap proposal,
+MP-T11's membrane, left to the membrane step; the designs' pointer to Auto.WebNav for driving a headless browser not
+taken (Chrome's own debugging protocol sufficed). Ledger 16 of 16 by history, but reading every file (R12) found ten
+of sixteen credits partial: the game shell (`main.ts`, `index.html`, `style.css`) joins both features, so it became the
+closed epic's built membrane (MP-T22, R13, R17); six core and renderer files serving both the table and the control
+schemes went to the epic (R1, R7); the level tool to the story whose acceptance it is. No debt: steer anchoring sits
+in the shell by the design document's own decision, and the core copied into C# and C++ by the Unity and Unreal ports
+is a deliberate cross-language port, not duplication (R14 does not apply across languages by design). Membrane MP-T23
+filed, rewritten, approved and left open (R9): only the owner's real-camera run joins the smoke to the guide. Built:
+MP-T14, a smoke that serves the game and drives it in headless Chrome with a rendered face clip as the webcam,
+through calibration and all three control schemes (8ac956c); MP-T15, the owner's real-eye guide (3857db3); both
+features rolled up. Nothing in the game broke; early failures were the harness. Owner steps: the real-camera session
+(MS-1 check 1, which closes MP-T23), and declining two stale proposed additions. Refinements: R31, a smoke on a fake
+input judges the path, not the skill: it gives each check room and reports how close it came, so a miss reads as the
+harness, not the product. R32, "fix whatever breaks" first separates harness failures from product failures; product
+code is touched only for the latter.
