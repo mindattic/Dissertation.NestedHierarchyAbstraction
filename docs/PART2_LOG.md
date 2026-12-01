@@ -171,3 +171,28 @@ now says so.
 Refinements: (R16) above; (R17) a composition root that joins several epics is recorded as a built membrane under the
 core epic, naming every epic it joins, since milestones are not tickets (L5 d); (R18) debt whose only build is the
 game's own compiler is filed, approved and left open as an owner step, never edited blind.
+
+**L13. Repo 7, Mods.GTFO.EZ.Shared: the platform repo held a product's code, and its plan ran through five repos.**
+Reasoning: `tickets reason GES-T18 --dry-run` (xai) read the epic correctly (F2.2 must exist before F2.1 pins it);
+`tickets gaps` proposed `GES-T19 requires GES-T29` and `GES-T21 requires GES-T20` (both taken: pin the version that
+carries the plumbing, document what is pinned) and two membranes, whose epic wording ("use its plumbing instead of
+local copies") was not taken: the siblings' copies wait for their own combs (R14). Ledger before: 5 of 8 (62.5%).
+The three unseated files had history only under Mods.GTFO.EZ tickets (G.EZ-T78, T84, T90), from before the code
+moved into this repo: history in another repo's namespace reads as unseated. Comb: `MessageHelper` and
+`RemoteEvents` are family plumbing every mod links, with no story: filed as built feature F1.3 (GES-T34 to T36).
+`SharedOwner` was credited to GES-T14 (team sync) by history; read, it is the newest-copy-owns election, so it went to
+GES-T28 (R12). `InfiniteToggles` (681 lines, three classes) serves one feature, F1.1; a split would be an interface
+change, since every consumer links Shared files by name in its csproj, so it was assigned whole. `KitLoot` was the
+disorder: only AbsurdItems links it and no sibling has a copy, so it is that product's code sitting in the platform
+repo, the reverse of R14. Debt GES-T33 removed it (3f4d61a) after a pulled-forward leaf moved it into AbsurdItems
+(GAI-T63, 4098f36, built). Membranes: F2.1 (GES-T38) and E2 (GES-T37), the epic's second feature having arrived with
+repo 4's pull-forward (L9). Built: the pin move, one task per consumer repo because a commit names its own repo's ticket
+(G.EZ-T164, G.AWPN-T273, GAI-T64, GAM-T100: all four at 3f4d61a, each built clean), GES-T20 closed as done by them;
+GES-T21 cut the changelog as v22 (6e4da6c). Each membrane closed on a recorded run: a check that read every pin, every
+csproj's Shared links and the overview's file table (all four at 3f4d61a, the seven files listed exactly, each
+"compiled by" true). Ledger after: 7 of 7. Left for the owner: the family release and an in-game run, since three mods
+now compile the GES-T17 send fix for the first time. Refinement (R19): code in an owner repo with one consumer and no
+sibling copies is debt in the other direction: it moves to its consumer before any pin moves past its removal. Tool
+limit: regeneration keeps an assigned row for a deleted file (pruned by hand, 744a5e2). Against the method: a
+build-only check cannot see the behaviour change three mods picked up with the pin; "one repo at a time" again
+touched five repos for one epic.
