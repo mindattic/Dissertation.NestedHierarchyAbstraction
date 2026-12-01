@@ -775,3 +775,35 @@ local check, so a membrane need not wait on paid access; R91, a container rolls 
 are closed as well as its children; R92, a leaf's recorded run can catch a sibling's defect, and the sibling is
 reopened and fixed under its own ID, not the finder's; R93, a membrane whose joined run needs elevation is an owner step
 for an unelevated agent, and its note splits the run into the halves that do and don't.
+
+**L44. Repo 29, Mods.GTFO.EZ, the build phase: a link that waited on a pin already in place, and source-reading tests
+the moves broke.** One agent with a subagent per leaf. G.EZ-T182 moved the host re-apply, its snapshots and a sibling
+mod's loot rerun out of the tuning file into their own class (ef0b8e1). G.EZ-T180 had been linked as requiring the
+Shared pin move the owner must order against the family release, but reading the pinned Shared showed the needed
+helper already there, so the link was removed (R60 again) and the migrations moved onto Shared's runner on the same
+marker key, read side by side (R36) (189b5b9). G.EZ-T181 separated the turret pool from the counts, the hotkeys and the
+switch-back, network layouts unchanged (b2e27b6); G.EZ-T183 put each regression case beside the feature it proves
+(ed973b8). Two moves broke tests that read the source text: one was repointed by its own debt, the other, broken
+silently by T180, found only when T183 read it. Under R80 the docs leaf was built (42dac7f), its cross-read (R64)
+finding all 139 settings on the store page. Ledger 34 of 34 to 40 of 40, every moved row back at its owner (R68). The
+proof was a build alone, to a scratch output so the owner's game profile was untouched: no run is possible without the
+game (R81 could not be met). The membrane waits on the owner's publish; T165 is the owner's to order, T184 waits on
+GES-T43, T143 on G.AWPN-T216.
+
+**L45. Repo 30, Mods.Cyberpunk2077.WebSlinger, the build phase: a 2,797-line mod split into sixteen files without a
+compiler.** One subagent. C2WS-T81 removed switched-off paths (efc282e), C2WS-T83 made one input module the only reader
+of Jump (aedfd54), and C2WS-T82 gathered the game reads, including a camera direction written three times, into one
+module (bdd0971). C2WS-T84 then split `init.lua` in five committed steps into a 192-line root and fifteen modules, each
+handed the mod table by an `Install` call (17cd1f0 to 64c29ea). With no Lua toolchain on the machine, the build was a
+parse by a JavaScript Lua parser in LuaJIT mode, with a deliberately broken file as a negative control. The parse
+accepted a name left behind by a move; an undefined-name pass over the syntax tree caught it before commit, and a
+diff against the pre-split file showed no line lost. The ledger tool still reads 1 of 1, blind to `bin/`
+(M.TIX-T671); the true count by reading is 17 of 17. All four membranes wait on the owner's screenshots, store page,
+publish and play. Refinements from L44 and L45: R94, a move checks every test that reads source text for the old
+location; R95, a `requires` link to a version move is checked against what the current version already holds; R96, a
+docs cross-read checks claims about sibling products against those products' own files; R97, where no compiler
+exists, a build check is a parse plus an undefined-name pass plus a lost-line diff, with a negative control proving
+the parser rejects; R98, a ledger whose tool cannot see the product states the tool's count beside the true count.
+Against the method, in both: eight no-behaviour-change debts went into released mods proven only by a build or a
+parse, so the risk moves to the owner's play (as in L12, L15 and L24), and one owner per file was only partly
+reachable where helper modules serve both epics.
