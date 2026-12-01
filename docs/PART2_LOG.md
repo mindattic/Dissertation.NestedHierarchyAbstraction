@@ -366,3 +366,21 @@ features rolled up. Nothing in the game broke; early failures were the harness. 
 input judges the path, not the skill: it gives each check room and reports how close it came, so a miss reads as the
 harness, not the product. R32, "fix whatever breaks" first separates harness failures from product failures; product
 code is touched only for the latter.
+
+**L23. Repo 17, Auto.MidjourneyNav: a tool whose last proof costs money, and a design that argued with its own
+tree.** Built inside the coordinator's session under memory pressure, scoped as a repo CLI, with no browser driven and
+no paid job spent. Reasoning on the two open epics: AMN2-T4's design taken; AMN2-T5's taken with two corrections, since
+it ordered the release tag before the smoke doc against the tree's own link (AMN2-T12 requires T13) and named Vault and
+Authentication as owners of a login that lives in MindAttic.Browser's profile. Ledger 0 of 7 to 7 of 7: history
+credited every file to tickets under the repo's old prefix (R23), so each file was read (R12) and seated; the API client
+and the batch runner each serve two stories of one feature (R1); the CLI and package surface join the closed epic's
+three features and became its built membrane (AMN2-T27). One debt: the default model version written in three places,
+made one setting (AMN2-T28, 6e381f8). Built: the browser path defaulting to R: with the old path only as a logged
+fallback (AMN2-T10, d1529fb); the repo folder in the docs (T11); the one-job check written against the code but not run
+(T13). Membranes AMN2-T29 (a free run) and T30 (the owner's one paid job) filed, rewritten, approved, left open. Blocked
+by: GridGame's rename (GG-T2260, GridGame.Unity), which also blocks Telemetry's T36 (L17), so a ticket in a repo pinned
+last now holds work in two early repos: the pull-forward rule (R8) applies, and the coordinator raises it with the owner
+rather than build a pinned product's rename early. Refinements: R33, a close whose ref is its own commit cannot carry
+the regenerated stories view in that commit (R21), so each close took a second commit; the close should accept the
+staged commit as its ref and regenerate the view inside it. R34, a reasoning pass reads the tree's existing `requires`
+links and the SPEC's owner line before it writes an order or names an owner.
