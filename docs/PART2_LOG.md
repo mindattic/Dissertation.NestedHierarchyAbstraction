@@ -58,3 +58,24 @@ Filed from these: M.TIX-T610 (a milestone's design home), T611 (gaps sees the wh
 its model), T613 (proposed stories named properly). Refinement R6 (method): when two sibling leaves must edit one shared
 file (a registration point, an index, a shared doc), that edit belongs to their container's membrane, not to either
 sibling; and each agent writes scratch files only in its own folder.
+
+**L6. Four tensions Chapter 10 found in the method, and the coordinator's decisions (refinements R7 to R10).**
+(1) R1 against the debt rule: assigning a multi-story file to its feature makes 100% easier to reach. Decision (R7): a
+file may go to the lowest ticket covering all it serves only when everything it serves sits under that one ticket and
+the file has one reason to change; a file serving stories in two features, or mixing concerns, is debt, however small.
+The pilot's `Plugin.cs` (one feature, one hook) stands; the rule is now checkable. (2) The plan's owner sits near the
+end of the order (MindAttic.Tickets, 82 of 89) while the method's own tools belong to it. Decision (R8): pulling forward
+covers not only leaves another leaf requires but any story the method itself requires (its tools and views); those are
+built first, in their owner repo, whatever its place, and recorded as pulled forward. Today: M.TIX-T540 to T554. This
+is the pre-registered counter-finding in its mild form (a simple repo did not wait on a complex one, but the method
+did), and Chapter 11 reports it as such. (3) Agents verify by building only, so what proves a membrane? Decision (R9): a
+membrane's evidence is the build plus one recorded run of the joined flow that is not a test suite (launch the app, run
+the CLI or tool on real input, play the level once where a harness exists, check the published artifact), written in
+the membrane's close note; where only the owner can run it, the membrane stays open as an owner step. A membrane closed
+with no change and no recorded run is the "empty ceremony" the pre-registration names and is reported as such. (4) The
+ledger tool writes into the repos it checks, and test runs overwrote real ledgers. Decision (R10): ledger and plan
+check take `--out` / compute in memory; only the repo's own build-up step writes `docs/CODE_LEDGER.md`. Also noted:
+R5 (`props|targets` in the source pattern, Agency a057c46) and `htm` (Agency 65884f5) were tool fixes made by the
+repos 2 to 5 agent; their log entries come from that agent. The complexity measure (one open leaf weighs as 1,000
+lines) ranks MindAttic.Relay 69th with 0.1 KLOC and 60 leaves, and Prose's 1.8 million lines include generated code;
+both are reported as limits of the measure, not corrected, since the order was fixed before the pilot.
