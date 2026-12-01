@@ -40,3 +40,21 @@ moving into Tickets), and the plan tested before it is built on (T552 code ledge
 The build-up tools written in MindAttic.Agency are therefore a stopgap: their owner, by the source's own table, is
 Tickets. This is the second ownership correction made by the owner rather than by the system (the first was the
 credential case, Chapter 5), and it bears on R6 and on the human's role: the visionary caught what the rubric did not.
+
+**L5. Moving the plan tools into their owner (Tickets) exposed the joints the plan had not named.** Three agents
+worked MindAttic.Tickets at once: the roadmap (M.TIX-T540 to T542), the reasoning commands (`tickets reason`,
+`tickets gaps`, M.TIX-T549, T550, closed) and the plan-check commands (`tickets ledger` landed, M.TIX-T552, df5b95a).
+Findings, each from the agents' own reports: (a) the two command stories both had to edit one registration file
+(`Program.cs`) and one docs page; "commit by path" takes the whole file, so one agent's commit swallowed the other's
+lines, main briefly referenced commands with no code, and one commit was absorbed into another's (df5b95a holds both
+T552 and T549; registration re-landed as b4fe797). The shared registration point was connective tissue between two
+sibling stories, and no story owned it: exactly what a membrane is for, found by collision instead of by planning.
+(b) Agents in one session shared one scratch folder and overwrote each other's commit-message files. (c) Hidden
+prerequisites: referencing Legion forced a Vault upgrade (6 to 7) that neither story named; model-key health decided
+which model answered (xai, because Claude and ChatGPT had no key). (d) `reason` was specified for "a repo's milestone",
+but milestones are not tickets and have nowhere to hold a design. (e) `gaps` saw one level of children and proposed a
+link that already existed one level down. (f) Test runs of the new ledger overwrote real ledgers (restored from git).
+Filed from these: M.TIX-T610 (a milestone's design home), T611 (gaps sees the whole subtree), T612 (reasoning checks
+its model), T613 (proposed stories named properly). Refinement R6 (method): when two sibling leaves must edit one shared
+file (a registration point, an index, a shared doc), that edit belongs to their container's membrane, not to either
+sibling; and each agent writes scratch files only in its own folder.
