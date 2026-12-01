@@ -645,6 +645,7 @@ the hash check it closed the live-site membrane on one recorded run of one build
 debts and three membranes filed and closed; the repo ends with no open ticket and milestone MS-32 at 12 of 12, waiting
 only on the owner's own play and sign-off. Refinements: R75, a resumable job keys what it has done on the content,
 never on a reusable slot (refines R45); R76, a defect a membrane run finds in a closed leaf's tool is fixed under the
-membrane, as the work that joins the parts, not by reopening the leaf; R77, `reason` must write the design its dry run
-showed, since a second model call writes a different one; and a history credit moved between two ledger runs with no
+membrane, as the work that joins the parts, not by reopening the leaf. Two earlier findings recurred: `reason` again
+wrote a different design from its own dry run (R43, approved as M.TIX-T640; the coordinator first logged it as new,
+and the tool owner caught the duplicate), and a history credit moved between two ledger runs with no
 new commit, so a credit is unstable as well as unverified (R12, R44).
