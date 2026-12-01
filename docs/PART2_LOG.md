@@ -453,3 +453,23 @@ design for the image-pool epic was rejected: it named four platform repos as own
 differ from the one reviewed; the reviewed design is the one written. R44, a history credit moved between two runs with
 no new commits, so history credits are unstable as well as unverified (supports R12's rule that only assigned rows
 count). R45, a long local job (OCR over a whole image pool) runs in resumable chunks, so a reaped run keeps what it read.
+
+**L27. The machine became the bottleneck: memory, then the plan's own database.** From about 00:00 on 2026-12-01 free
+memory stayed between 0.5 and 4 GB of 32 (a backup client held about 3.8 GB; finished repo CLIs held up to 1 GB each
+in their process trees; SQL Server, builds and the coordinator the rest). Effects, in order: Claude Code reaped
+background watches and a nudge command for memory pressure; seven repo CLIs launched under pressure hung at start and
+never became sessions (M.LNCH-T230); the coordinator fell back to repo-scoped subagents in its own session, which add
+little memory, two at a time; a long OCR review was reaped partway (L26, R45); the Tickets CLI's builds were killed and
+held; an emergency hook refused all tool calls below 1 GB free; and finally SQL Server, which holds the ticket database,
+stopped answering ("connection closed"), which halts every step of the method, since reasoning, comb, membranes and
+closes all go through Tickets. The coordinator ended the five finished repo CLIs it had launched (all work pushed) to
+free memory, and adapted the method: R46, under memory pressure a repo's build-up splits into a plan phase (reasoning,
+comb, membranes, plan check: reads and ticket commands only, recorded in `docs/buildup/PLANNED.md`) and a build phase
+(debt and leaves, needing compilers, engines and browsers) run when memory allows; the plan phase keeps the order
+moving and the code accounted for. R47, finished CLIs are ended as soon as their repo is recorded, by the system that
+started them (noted on M.ORCH-T2527), and launches are capped by free memory, not by usage. Measured against the
+pre-registration, this is a limit of the case, not of the method: the paradigm's throughput is bounded by the machine
+that hosts its agents and its plan, and its plan is a single point of failure (when the ticket database stops, so does
+every agent). At the stop, repos 1 to 7, 9, 11 to 15, 17, 18 and 20 were done; 13 and 16 done but for owner steps and one
+agent leaf each (16's leak review, deploy and live check); 8 and 10 partly done; RusNet (19) halfway through its plan
+phase, uncommitted.
