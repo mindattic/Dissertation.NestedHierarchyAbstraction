@@ -473,3 +473,23 @@ that hosts its agents and its plan, and its plan is a single point of failure (w
 every agent). At the stop, repos 1 to 7, 9, 11 to 15, 17, 18 and 20 were done; 13 and 16 done but for owner steps and one
 agent leaf each (16's leak review, deploy and live check); 8 and 10 partly done; RusNet (19) halfway through its plan
 phase, uncommitted.
+
+**L28. Pulled forward into Mods.GTFO.EZ.Shared: the blast and the helpers found an owner.** Filed by the coordinator
+from AbsurdItems' comb (R35) and built in the owner repo only, without touching its consumers. The two blast copies
+were read for meaning, not diffed (R36): AbsurdWeapons' copy is the reference because it keeps the sight line out of a
+low ceiling; AbsurdItems' falloff takes an inner radius, of which AbsurdWeapons' formula is the zero case; the flash
+stays in each mod, because the game's runtime registers components by full name and a shared one would collide. Built:
+the blast as GES-T40 (004971c) and the four family helpers as GES-T41 (3010be8), each copy found to behave the same, so
+each moved unchanged; ledger 7 of 7 to 13 of 13. Closing the last part auto-closed the feature before it had a
+membrane, because the installed `tickets` predates the guard already built (M.TIX-T630) and still awaits its clean
+reinstall (T620): a fix landed in source protects nobody until it is installed. The feature was reopened and its
+membrane (GES-T42) filed, but `tickets membranes --apply` on a container whose parts are all closed linked nothing, so
+the links were added by hand (filed, M.TIX-T641). GES-T42 closed on a recorded joined run: a temporary copy of
+AbsurdItems compiled both parts beside its own same-named types, nothing committed to the mod. The coordinator filed
+the consumers' debt with the handoffs' exact change lists: AbsurdItems (GAI-T71, T72, already filed), GTFO.EZ
+(G.EZ-T165) and AbsurdWeapons (G.AWPN-T274), each requiring the Shared stories. Refinements: R48, a shared type with
+the same name as a consumer's own compiles silently and the consumer's wins, so a consumer's debt deletes its copy and
+the joined run proves the two coexist only until then. R49, a fix is effective only once installed: when a story
+changes the tools every agent runs, its install is part of its done, not a later chore. Against the method: the
+ceiling fix reaches players only when each consumer's debt lands, and it will be proven only by a build until someone
+plays it.
