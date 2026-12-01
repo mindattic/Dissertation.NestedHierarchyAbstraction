@@ -257,3 +257,22 @@ had already rolled up closed, because building ran ahead of the membrane step, a
 ZenServer, not the plugin. That last point is a pyramid-order violation of the kind B4 counts (a container closed
 before its membrane existed); it is recorded here so P2 counts it. Each repo's own CLI now finishes the rest and
 reports its own entry.
+
+**L17. Repo 11, MindAttic.Telemetry: the first repo built start to finish by its own scoped CLI.** Reasoning on the one
+open tree (epic M.TELE-T30; features T31, T33): every `tickets gaps` proposal taken (T33 requires T31, T34 requires
+T36), one link added by the CLI from the design's own order (T34 requires T32); membranes filed and approved, epic
+M.TELE-T46 and feature T47, each with acceptance and a why so `tickets plan check` passes. Ledger 8 of 18 (44.4%) to
+18 of 18; no disorder found. Every gap was a wrong history credit or good code with no story: four pre-tree test
+tickets cited under the repo's old prefix (`MAT-Tn`, before it had the code M.TELE) were seated into their stories;
+eight core files credited to a repo-wide comment-rename task were reassigned to the behavioural stories they serve;
+the Unity support files got a built story (M.TELE-T48, SPEC S1.2.2 repointed), and `Directory.Build.props` with a
+pre-existing cross-feature session test became the closed epic's built membrane (M.TELE-T49, R13). Built: M.TELE-T32,
+the Unity plugin refresh (f1b83aa), which rolled up T31. Left open: T34, verifying a GridGame session in the Unity
+editor (owner); T36, blocked by another repo's pending work (GridGame's rename to Convergence, GG-T2260 and T2261, is
+not done, so there is no new name to point at); the two membranes and the epic behind them. Refinements: R22, the
+ledger's history pick (deepest level wins) favours a broad sweep task over a dedicated story; a sweep is not more
+specific, so history credits from repo-wide chores are discounted and the comb reads the file (R12) before accepting.
+R23, a commit can cite a ticket under a prefix the repo used before it had its own code; the comb recognises such
+tickets by content and seats or links them, rather than counting them as unseated strangers. R24, a leaf blocked by
+another repo's pending work is not an owner step: it unblocks when that repo lands, so results record it separately
+("blocked by") from "owner steps".
