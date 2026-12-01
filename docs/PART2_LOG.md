@@ -527,3 +527,20 @@ holding three products, so it is pulled forward (R8). Refinements: R56, a measur
 same online and offline, not that it renders as before; when a debt changes a look on some machines (here the font
 falls back to the system font where it is not installed), the acceptance names the intended appearance and the owner
 approves the change.
+
+**L31. Repo 26, Android.Emulator.Suite: two moves built, and a plan link that held a fix hostage.** Build phase inside
+the coordinator's session. Debt AES-T41 split one file holding four features' types into one file per feature
+(41af0f3); debt AES-T40 moved the launch session, the cutout overlay and the package read out of the window's
+code-behind into their own classes, leaving the window with no device commands (17cb958). Each closed on its build plus
+one recorded run: the window opening with its catalog of 126 devices, and the command-line launch reaching the
+session's own check. Ledger 9 of 9 to 16 of 16. AES-T20 (device photos) stalled half done on a source behind a bot
+check and stayed open with six photos in. The agent found the plan holding a fix hostage: AES-T21, which repoints the
+app at where GridGame publishes today, was linked as requiring AES-T23, the update for GridGame's not-yet-decided
+rename, so a fix that could land now waited on another repo's open decision, and the whole launch epic with it. The
+coordinator removed the link and sent the fix back to be built. Refinements: R57, a pure move takes the history credit
+for the files it creates, so the ledger rewrites ownership unless a move carries the moved code's earlier credit (noted
+on M.TIX-T631). R58, a pure move's acceptance is the build plus one path through the new class; exercising every path
+(here, booting four emulators beyond the memory budget) belongs to the membrane. R59, a leaf can stall half done on an
+outside source; the partial work is committed and the leaf stays open with a note saying what it needs. R60, a
+`requires` link on a fix that could land on today's names is a planning error: link a fix to a pending rename only when
+the fix cannot be written without it.
