@@ -313,3 +313,20 @@ both membranes. Zero open tickets; no owner steps. Refinements: R27, the ledger 
 "How" cell said `comb` instead of `assigned`; a tool that drops input must say so (filed). R28, inside one repo CLI,
 leaves with disjoint files and their `requires` links set before dispatch ran as parallel subagents without
 collision, including a membrane unblocked mid-session: wave dispatch works within a repo as well as across repos.
+
+**L20. Repo 15, MindAttic.Browser: the answer was already in a closed epic's own record, and a sandbox that cannot
+show the app honestly.** Reasoning and gaps ran clean on all four open containers (M.BRWS-T47 to T50): no missing link
+or story; the one link the designs wanted (T9 requires T10) was already in the tree. Ledger 31 of 38 (81.6%) to 40 of
+40, no debt: every gap was credit noise. Window files were credited to later fix and rename chores instead of the
+seated stories that cover them (M.BRWS-T65, T53); `ClipboardService.cs` and `MainWindow.xaml` were already named in
+closed containers' own `ref: built: ...` notes (the way R13 and R17 record built evidence), but the ledger does not read
+that prose; `App.xaml` and `Directory.Build.props` had no history. All seven were seated by assigned rows. Built:
+M.BRWS-T10, logging to MindAttic.Log through Vault's assigned sink, covering startup, data-changing actions and all
+three unhandled-exception paths (15e1640, c07886f), rolling up T48 and epic T47. Left open: M.BRWS-T9's screenshots,
+with its parents T49 and T50. Across three capture methods the CLI's display rendered the WPF window's own chrome solid
+black while the embedded web view composited normally, so the old, still-accurate images were kept rather than
+replaced by a false capture. `tickets plan check` also flags T49 as a single-feature epic (pre-existing, for the
+owner or coordinator to fold or plan further). Refinements: R29, a closed container's `ref: built:` note is evidence
+the ledger should read as a credit (folded into M.TIX-T631). R30, a measured render (R15) assumes the environment can
+show the app honestly; when it cannot, the screenshot stays an owner step and good existing evidence is never
+overwritten with a false capture.
