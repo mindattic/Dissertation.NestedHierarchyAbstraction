@@ -384,3 +384,28 @@ rather than build a pinned product's rename early. Refinements: R33, a close who
 the regenerated stories view in that commit (R21), so each close took a second commit; the close should accept the
 staged commit as its ref and regenerate the view inside it. R34, a reasoning pass reads the tree's existing `requires`
 links and the SPEC's owner line before it writes an order or names an owner.
+
+**L24. Repo 18, Mods.GTFO.EZ.AbsurdItems: the plumbing had an owner, the blast had none.** Built inside the
+coordinator's session under memory pressure, one build at a time. Reasoning on GAI-T46 and T47: designs taken with two
+corrections each (an order that was a preference, and owners named against the SPEC's own owner line, R34). Ledger 14
+of 22 (63.6%) to 23 of 23: eight files credited only to old tickets never placed in the tree, and five of the fourteen
+"accounted" credits wrong on reading (R12). Old tickets for the master switch, clamps and settings import were placed by
+content under a new built feature (GAI-T65, R23); `Plugin.cs` became E1's built membrane (GAI-T67). Debt moved onto
+helpers the family's shared library already had (R14): changed defaults (GAI-T68), host values (T69), sounds (T70). None
+was a drop-in: the mod's migration marker had its own key, so carrying it into the family key once was part of the
+debt or upgraded installs would re-run migrations over players' values; and the mod read host values per entry where
+the family swaps them in memory, so seventeen readers changed and host values now pass the settings' range clamps.
+Dead code removed (GAI-T73). Two copies have no owner yet: blast code ported from AbsurdWeapons and already drifted
+(that copy keeps a blast out of a low ceiling, this one does not), and four small family helpers (GAI-T71, T72, left
+open). Built: the compatibility rule naming the two types GTFO.EZ finds by reflection (GAI-T33) and docs matching v22
+(T48); the membrane of feature F2.1 (GAI-T74) closed on a recorded cross-read, 36 of 36 checks of rule and docs against
+the source and the host mod. Epic rolled up; plan check complete. Owner: the co-op drop, now also the first real run of
+the marker carry and the host-value swap; declining a stale proposed addition (R26). Blocked by the family release
+(G.EZ-T143) and a shared-library story the repo agent could not file, filed by the coordinator. Refinements: R35, R14's
+third case: copies whose owner repo has no helper yet surface in a sibling's comb after the owner's comb has passed;
+the sibling reports them and the coordinator files the pulled-forward story in the owner repo, the sibling's debt
+`requires` it. R36, consuming an existing helper is a reading of its semantics, not a diff: storage keys, read paths and
+validation may differ, and the difference is part of the debt (here a one-time marker carry). R37, a close made before
+its commit, with a paths-and-subject ref and the hash in the handoff, lets the regenerated view ride in the ticket's own
+commit (a workaround until M.TIX-T635). Against the method: two more behaviour changes went into a published mod with
+only a build as proof until someone plays it.
