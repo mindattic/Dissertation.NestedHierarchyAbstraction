@@ -409,3 +409,27 @@ validation may differ, and the difference is part of the debt (here a one-time m
 its commit, with a paths-and-subject ref and the hash in the handoff, lets the regenerated view ride in the ticket's own
 commit (a workaround until M.TIX-T635). Against the method: two more behaviour changes went into a published mod with
 only a build as proof until someone plays it.
+
+**L25. Repo 20, MindAttic.Docs.Wiki: one product living inside another's site, and a move that spans three repos.**
+Built inside the coordinator's session under memory pressure. Reasoning on epic DW-T10 and feature DW-T11: designs
+taken, DW-T10's with corrections (credentials come from the Vault; the deploy is `deploy.ps1`; other repos' docs are
+gathered by MindAttic.Docs); four gap links rejected, two already ordered by leaf links (R34). Two steward tickets
+(DW-T17, T18) were false fails: the milestone steward read `exists:` URL targets as repo paths, while live both checks
+pass. Ledger 0 of 5 to 8 of 8, every row read (R12); four product files (PHP settings, `.htaccess`, `site.json`, the
+logo) are invisible to the ledger's source pattern. The comb found the shared skin carrying the GLMZ wiki's book reader
+(about 300 of its 439 script lines), visible on the docs wiki as a "Books I've read" menu: debt DW-T19 removed it and
+gave the skin a hook for a site's own add-ons (9bc3b09); the measured render (R15) caught two general rules cut by
+mistake, restored (491d5ab). Debt DW-T20 replaced a drifted fork of GLMZ's deploy with one deploy that takes a site
+folder (dbc55ad), proven by a live redeploy with nothing changed. DW-T12 asked for edits in three repos; it was narrowed
+to this repo's part (the engine moved here, 24f20e3) and proven by a real sync run from here, which exposed an engine
+defect fixed as DW-T23 (wrong `tar` under Git Bash; quotes stripped from gh's `--jq` filter by Windows PowerShell 5.1,
+62b2673). Membranes: E1's built membrane (DW-T21); E2's (DW-T22) relinked to wait on Prose (PRS-T1411) and a Scheduler
+story, filed by the coordinator. Refinements: R38, the milestone steward checks an `exists:` URL as a repo path (filed
+against the steward). R39, site configuration (`.php`, `.htaccess`, `site.json`, svg logos) counts as source in a site
+repo. R40, a shared asset can hide one product inside another's site; the comb reads shared assets for content that
+belongs to a sibling, and the measured render guards the split. R41, a story whose acceptance names edits in several
+repos is narrowed to this repo's part; the cross-repo join goes in the membrane, which `requires` the other repos'
+stories. R42, the commit gate attributes a CLI's edits to the last ticket it looked at, not the one it works (MAT-T487).
+The coordinator's ruling on R7 against R1 for `md2wiki.py`: one converter whose index and pages are one output has one
+reason to change, so R1 holds and it is not debt; R7 makes a file debt only when its two features would change it for
+different reasons.
