@@ -84,9 +84,9 @@ Membranes are filed in two ways. Before building, a tool lists every open contai
 
 The membrane's evidence is the build plus one recorded run of the joined flow that is not a test suite: the application launched, the command-line tool run on real input, the published artefact checked, the documents cross-read so that every link resolves and every code reference names real source. The run is written in the membrane's close note. Where only the Visionary can make the run (it needs a game, paid access or hardware the Visionary holds), the membrane stays open as an owner step with the exact run written down. A membrane closed with no change and no recorded run is empty ceremony, and the evaluation counts it as such.
 
-## 4.5 The central claim: a waterfall body with agile joints
+## 4.5 The central claim: a waterfall body with two agile pivots
 
-The method's central claim can now be stated precisely. In NHA, an epic is executed mostly as a plan-driven cascade, and it pivots to iterative, discovery-driven work only at the joints between its parts that neither the plan nor the coding flow had surfaced. The cascade is never stopped to make the pivot.
+The method's central claim can now be stated precisely. In NHA, an epic is executed mostly as a plan-driven cascade, and it pivots to iterative, discovery-driven work at only two places: at the joints between its parts that neither the plan nor the coding flow had surfaced (the membrane), and at a change the Visionary introduces while the build is under way (change intake, Section 4.6). The cascade is never abandoned to make either pivot: a membrane is scheduled by the dependency rule like any other leaf, and a change is decomposed into the plan's own units before work resumes where it left off.
 
 **The waterfall body.** Everything above the leaves is fixed in advance: the vision, the complete specification, the tree, and the requirements between leaves. The leaves are built in waves by agents that do not need to discuss their work with each other, because each works from a written ticket in a known order. This is the plan-driven half, and it is a waterfall in the sense Royce (1970) actually described: a whole system documented before it is built, with iteration expected between adjacent steps but not across remote ones (Section 2.2.1).
 
@@ -96,7 +96,21 @@ The method's central claim can now be stated precisely. In NHA, an epic is execu
 
 **What the claim does not say.** The claim is not that the plan is right, nor that joints are rare. It is that joints are local: that the interactions a plan misses are, for the most part, between siblings of one container, and can be repaired where those siblings meet without revising the plan above them. If that is false, membranes will keep reaching upward, reopening containers and revising specifications, and the cascade will in effect be replanned at every tier. Chapter 7 reports what the evaluation can say about this, and Chapter 8 weighs it against the literature on hybrid processes, which has found that practitioners commonly combine a traditional process framework with agile practices inside it (Kuhrmann et al., 2017; Klünder et al., 2019).
 
-## 4.6 Scoped agents, handoffs and assembly
+## 4.6 Change intake: stop, decompose, resume
+
+Membranes cover the gaps that building surfaces. The second pivot covers the changes the Visionary introduces. The method's goal, in the words of the Visionary of the case, is "a 100% working system of building that allows a Visionary to direct and the LLM to code and no room for miscommunication because it was all built with the end goal in mind and if something needs to be added, it stops breaks things down into the correct lego pieces again and resumes where it left off, adding any tickets that need to be created to respond to gaps in the initial logic." Change intake is the mechanism that statement describes. It has four steps.
+
+**Place the change against the source.** A change that arrives during building is first read against the vision document and the affected product's specification. The question is not yet how to build it but whether it fits the vision as written, and where in the hierarchy it belongs: a new outcome (an epic), a new capability under an existing outcome (a feature), a new behaviour (a story), or a correction to something already planned.
+
+**A change that conflicts goes back as one question.** If the change conflicts with the vision, or the vision does not settle where it belongs, it is returned to the Visionary as one precise question, stating the conflict and the alternatives, and it is never resolved by an agent's guess. This is the step that leaves no room for miscommunication: the only path by which an instruction can be misread into the plan is an agent's interpretation, and change intake replaces interpretation with a question wherever the source does not decide.
+
+**A change that fits is decomposed into the plan's own units.** The change is broken down by the same rubric as the original plan (Chapter 3): epics, features, stories and tasks, each as abstract as it can be, seated in the tree and mirrored in the specification. The decomposition also looks sideways: where the change reveals a gap in the initial logic (a joint the original plan did not name, a prerequisite it did not record), the gap is filed as a ticket, a membrane or a requires link, exactly as a gap found by building would be.
+
+**The order is restamped and work resumes.** The new leaves and links change the dependency graph, so the waves are recomputed. Leaves in flight finish under their own scopes; leaves that the change makes wait are held by their new requires links rather than stopped by hand; and every agent resumes from the handoffs and the tree, which now include the change, rather than from a summary of it.
+
+Change intake and the membrane are the method's two agile pivots. Both admit that the plan is incomplete, and both repair the incompleteness in the plan's own terms (tickets, links and membranes) rather than by replanning from the top or by letting a building agent widen its leaf. The difference is where the incompleteness comes from: the membrane handles what the build surfaces, and change intake handles what the Visionary adds. Of the two, the membrane is the one the evaluation measured. Change intake is specified here as the step that completes the system; in the case it is being built as a feature of the ticket system and has no results yet (Sections 6.2 and 10.2).
+
+## 4.7 Scoped agents, handoffs and assembly
 
 Building agents in NHA are bound to scopes, not to the queue. A building agent receives one work unit or an explicit list of tickets, and works only those. It never takes the next ticket by priority from the general queue, because the general queue mixes siblings that share files and containers whose parts are still being built, and agents that take sibling stories by priority in one shared checkout collide on the files their stories share (Section 5.4).
 
@@ -104,13 +118,13 @@ Within a scope, prerequisite-free leaves are built by separate agents in paralle
 
 Binding agents to scopes is enforced, not requested. The ticket system keeps a scope table (which agent may take which tickets); the queue and any automatic allocation leave out tickets scoped to another agent; a claim from a session that no longer exists lapses; and a claim from an agent working in a different unit's window is refused. Agents in one session write scratch files only to their own folders.
 
-## 4.7 Evidence proportionate to the claim
+## 4.8 Evidence proportionate to the claim
 
 NHA asks every leaf to leave evidence, and it grades the evidence by what the leaf claims. A leaf that adds code that compiles and does not claim a behaviour is verified by its build. A static page, which has no build, is verified by a measured render: screenshots compared before and after, overflow measured. A refactor that claims "no change in behaviour" is verified by running the previous and the new version on the same input and comparing outputs, not by asserting it. A refactor of user-interface code is verified by a run that exercises the moved behaviour, or the gap is named as a step for the Visionary. Where no compiler exists for the language on the machine, a build check is a parse, an undefined-name pass and a lost-line comparison, with a negative control that proves the parser rejects broken input. A membrane is verified by a recorded joined run. And a run that only the Visionary can make (play the game, make the paid call) is left as an owner step with the exact run written down.
 
 The test suite is deliberately not the default evidence: it is run when the Visionary asks for it. The reason is cost and independence. A test suite is written by the same agents whose work it checks, and runs in seconds whether or not it covers the joint; a recorded run of the joined flow is cheap to read and hard to fake. Section 5.3 states this as a principle, and Section 7.2.6 reports defects that runs found and builds and tests had not.
 
-## 4.8 Safeguards the tooling enforces
+## 4.9 Safeguards the tooling enforces
 
 A method executed by agents is only as strong as the rules its tools enforce, because a rule stated in a brief is invisible to an agent that did not read the brief. NHA's instantiation therefore moves its rules into the tools as they are found, and a lesson met while building one unit becomes a rule in the brief, then a story in the product that owns the tool, then a constraint enforced for every unit after it. The safeguards, stated generally, are:
 
@@ -125,10 +139,10 @@ A method executed by agents is only as strong as the rules its tools enforce, be
 
 The last safeguard was added after the evaluation's primary measurement traced two of its misses to a guard that had been built but not installed (Sections 5.5 and 7.2.3).
 
-## 4.9 Recording and refining
+## 4.10 Recording and refining
 
 Each completed unit adds a results row and enters every refinement it forced, numbered, in the refinement log. A refinement is anything about the method that did not work in that unit, together with the change made to the method page or the tools. The next unit uses the refined method. This is how the pilot tests the method and how the method improves along the order. It is also a risk to the evaluation, because the method under test is not fixed while it is measured; Chapter 6 says how the pre-registration handles that, and Chapter 9 counts the cost.
 
-## 4.10 Summary
+## 4.11 Summary
 
-Building up in NHA takes work units simplest first, pulling forward what another unit or the method itself requires. Within a unit, the comb accounts for every file against the tree and turns disorder into debt tickets; leaves are built in waves by agents bound to scopes; each container's joint is built and proven by an assembly agent as its membrane; and tiers close in pyramid order, guarded by the tool that performs roll-ups. Evidence is proportionate to the claim, and a membrane closes only on a recorded joined run. The result is a cascade that follows the plan for most of its length and iterates only where finished parts meet. Chapter 5 states the principles that the method's refinements converged on.
+Building up in NHA takes work units simplest first, pulling forward what another unit or the method itself requires. Within a unit, the comb accounts for every file against the tree and turns disorder into debt tickets; leaves are built in waves by agents bound to scopes; each container's joint is built and proven by an assembly agent as its membrane; and tiers close in pyramid order, guarded by the tool that performs roll-ups. Evidence is proportionate to the claim, and a membrane closes only on a recorded joined run. A change the Visionary introduces is placed against the vision, returned as one question if it conflicts, decomposed into the plan's units if it fits, and the build resumes from its handoffs. The result is a cascade that follows the plan for most of its length and iterates only where finished parts meet and where the Visionary changes the plan. Chapter 5 states the principles that the method's refinements converged on.
