@@ -139,3 +139,35 @@ mods already published as finished (CrashTestDummies at v20, AbsurdMoves at v21)
 someone plays them; R7 read literally makes every entry point debt, and only R13 (the membrane) keeps it from
 regressing; and a repo's comb can grow another repo's plan (L9), so "one repo at a time" holds for the order, not for
 the edits.
+
+**L12. Repo 6, Mods.Cyberpunk2077.ShootDodge: the comb was blind a third time, and the product's root joins epics.**
+Reasoning first: `tickets reason C2SD-T79 --dry-run` (xai) gave a sound design of the Nexus-release epic, but its
+owners list named a MindAttic.Log repo and a `run.ps1` this repo does not have (rejected as read); `tickets gaps`
+proposed `C2SD-T81 requires C2SD-T80` (taken: publish ships the page) and the two membranes the script also found.
+Ledger before: 2 of 2 (100%), the two `tools/` scripts. The product is 26 Lua files a CET mod must keep under
+`bin/x64/plugins/cyber_engine_tweaks/mods/`, which the vendor rule skips twice (`bin/`, `plugins/`), and two
+redscript files the source pattern did not know. Refinement R16 counts the game's install layout, `.reds` and
+extensionless git hooks (Agency 506ea34, Tickets a59d11c); then 29 of 31, two files credited only to unseated fix
+tickets. The two tools also disagree on which history ticket to credit (one takes the newest commit, one the oldest),
+which R12 makes moot only because every row is read and assigned. Comb, reading every file: most modules sit cleanly
+under one closed story or feature (a pure rules file and its `Driver` per behaviour), but four disorders: the game
+reads (camera heading, position, the impulse, the dead check, ground, vehicle, weapons) were copied into four drivers
+of two epics and had drifted (debt C2SD-T96, one `PlayerGlue.lua`, 77024df); `init.lua`'s overlay held every feature's
+panel (C2SD-T97, each driver draws its own, 7368610); the glide, slam, direction lock and slide drive that C2SD-T63 had
+switched off were still in the code, a third copy of the impulse among them (C2SD-T100, removed, 6ed83ad); and one
+redscript system carries both Bullet Time's key and the Shootdodge's Shift (C2SD-T101, left open: no redscript
+compiler exists without the game, and a redscript compile error disables every script mod, so an unbuilt edit is
+worse than the debt). `init.lua` and `Session.lua` join all three epics (one state machine, one frame order, one
+real-save gate): R7 cannot place them under any one ticket and nothing sits above an epic, so they were recorded as a
+built membrane under the core epic (C2SD-T95). Verification was a Lua 5.1 parse of every file (26, then 27) plus the
+pre-commit hook's zip rebuild; no Lua toolchain is installed, so the parse stood in for the build (R15's spirit). The
+hook itself had a defect the work exposed: after a path commit it left the old zip staged in the real index as a
+revert (fix C2SD-T102, a post-commit hook, 6061a08). Membranes: the epic and its page feature (C2SD-T98, T99), both
+waiting on in-game screenshots and the owner's Nexus page; `membranes.ps1 -Apply` died on a stderr warning half way
+through the epic membrane's links (fixed, Agency e579fac). Built: C2SD-T82 (changelog and Status), T96, T97, T100,
+T102. Ledger after: 33 of 33 (af96c04, 42f2a43). Against the method: the refactors went into the not-yet-uploaded
+3.0.0 zip, whose last in-game run predates them, so the comb moved risk onto the owner's release; the Status line
+now says so.
+Refinements: (R16) above; (R17) a composition root that joins several epics is recorded as a built membrane under the
+core epic, naming every epic it joins, since milestones are not tickets (L5 d); (R18) debt whose only build is the
+game's own compiler is filed, approved and left open as an owner step, never edited blind.
