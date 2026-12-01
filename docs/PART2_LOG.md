@@ -433,3 +433,23 @@ stories. R42, the commit gate attributes a CLI's edits to the last ticket it loo
 The coordinator's ruling on R7 against R1 for `md2wiki.py`: one converter whose index and pages are one output has one
 reason to change, so R1 holds and it is not debt; R7 makes a file debt only when its two features would change it for
 different reasons.
+
+**L26. Repo 16, KnowYourMech: a leaf that widened an input made work for its sibling.** Built inside the
+coordinator's session under memory pressure. Ledger 6 of 8 to 10 of 10: four of six history credits named the wrong
+story and two files were unseated only because their commits carried the repo's pre-rename prefix (R12, R23). The comb
+found two disorders a quick reading would call modest: `app.js` held both the quiz and the picture picker, and the
+picture-source patterns lived twice, in the browser and in the Python harvest, already drifted. Both were filed as debt
+under the closed image-pool feature without reopening it (R13) and built (KYM-T37, a split into `pictures.js`; KYM-T38,
+one `sources.json` both sides read, so live pictures now get the harvest's exclusions too); each closed on a measured
+render (R15), and the first render caught a helper the split had dropped. `index.html` became the first epic's built
+membrane (KYM-T39); the open epics' membranes (KYM-T40, T41) stay open. The top-up harvest (KYM-T29) closed only after
+a new source was added, since the six existing sources held 22 or 23 usable pictures for three chassis; that new source
+then supplied the one name leak the review found (a card scan with the 'Mech's name readable), so the `requires` link
+the gaps pass proposed between the review and the top-up was right. The full leak review (KYM-T30) was stopped by the
+memory reaper after about 650 of 1,512 pictures; the review, the re-harvest that is KYM-T41's run, the deploy and the
+live play check stay open for an agent, and only the milestone's final sign-off needs the owner. The reasoning pass's
+design for the image-pool epic was rejected: it named four platform repos as owners of a static site that uses none
+(R34). Refinements: R43, `tickets reason` without `--dry-run` makes a second model call, so the design written can
+differ from the one reviewed; the reviewed design is the one written. R44, a history credit moved between two runs with
+no new commits, so history credits are unstable as well as unverified (supports R12's rule that only assigned rows
+count). R45, a long local job (OCR over a whole image pool) runs in resumable chunks, so a reaped run keeps what it read.
