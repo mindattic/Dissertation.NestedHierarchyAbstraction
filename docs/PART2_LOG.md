@@ -296,3 +296,20 @@ pending queue. Refinements: R25, a rule a coordinator knows is invisible to a fr
 prompt to that subagent states it; two subagents broke R21 here, so a repo CLI passes the standing rules (R9, R12, R21)
 into every subagent prompt. R26, a milestone whose tickets are all done and checks all pass still reads active while a
 wont-do proposed addition sits unresolved; a wont-do addition should not block a milestone.
+
+**L19. Repo 14, JellyFinPoster: finished with no ticket left open, and a composition root across two closed epics.**
+Reasoning on all six open containers (JFP-T32 to T37): every design taken as written (it matched the owner table:
+Vault, Scheduler, Deploy); two gap-proposed links taken (JFP-T35 requires T34, T37 requires T36); the gap pass's
+membrane drafts declined in favour of the membrane step. Ledger 5 of 5 by history, but reading every file (R12) found
+three of five credits wrong: `bootstrap.ps1` credited to an image-upload story instead of the one-step-setup story it
+implements; `scripts/register_scheduled_task.ps1` credited to a closed story instead of the open task that names it for
+removal (JFP-T8); `jellyfin_poster.py` credited to one settings story though it implements about eight stories across
+two closed epics, so it was recorded as their built membrane (JFP-T57, R17). Ledger after: 5 of 5, honest. Membranes
+JFP-T58 and T59 filed, rewritten, approved; T58 closed on a live run against a reachable Jellyfin server plus a check
+that no stray Windows task remains; T59 on a cross-read of the ship decision against the docs and a live run of the
+deploy plan. Built by six subagents: JFP-T14 (library pick order), T8 (the self-registered Windows task retired), T31
+(ship decision: run in place under the Scheduler's watchdog job, traced rather than assumed), T6 (docs current), and
+both membranes. Zero open tickets; no owner steps. Refinements: R27, the ledger silently dropped an assignment whose
+"How" cell said `comb` instead of `assigned`; a tool that drops input must say so (filed). R28, inside one repo CLI,
+leaves with disjoint files and their `requires` links set before dispatch ran as parallel subagents without
+collision, including a membrane unblocked mid-session: wave dispatch works within a repo as well as across repos.
