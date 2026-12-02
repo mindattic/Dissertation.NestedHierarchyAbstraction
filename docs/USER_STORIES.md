@@ -56,11 +56,17 @@ _Nothing recorded yet._
 | DNHA-T33 | 2026-11-30 | docs | open | Building up from the plan is tested on the portfolio, simplest repo first | — |
 | DNHA-T34 | 2026-11-30 | docs | open | The Part II criteria are fixed before any repo is built | — |
 | DNHA-T35 | 2026-11-30 | docs | closed | Pre-register B1-B7, measurement points P1 (pilot) and P2 (first ten repos), and the verdict rule | — |
-| DNHA-T36 | 2026-11-30 | docs | open | The build-up method is stated: build order, comb, membranes, refinement | — |
-| DNHA-T37 | 2026-11-30 | docs | open | Chapter 10: build order, the comb and the code ledger, membranes and the pyramid, refinement along the order | — |
+| DNHA-T36 | 2026-11-30 | docs | closed | The build-up method is stated: build order, comb, membranes, refinement | children done |
+| DNHA-T37 | 2026-11-30 | docs | closed | Chapter 10: build order, the comb and the code ledger, membranes and the pyramid, refinement along the order | 995c9fd |
 | DNHA-T38 | 2026-11-30 | docs | open | The pilot and the first ten repos are built and measured | — |
-| DNHA-T39 | 2026-11-30 | docs | open | Measurement P1 after the pilot repo: B1-B7 from the ledgers, tickets and results log | — |
+| DNHA-T39 | 2026-11-30 | docs | closed | Measurement P1 after the pilot repo: B1-B7 from the ledgers, tickets and results log | 3ac2fe6 |
 | DNHA-T40 | 2026-11-30 | docs | open | Measurement P2 after the first ten repos: B1-B7 and the Part II verdict | — |
 | DNHA-T41 | 2026-11-30 | docs | open | Chapter 11: results of the build-up, repo by repo, refinements, and the Part II verdict | — |
 | DNHA-T42 | 2026-11-30 | docs | open | The manuscript carries Part II: abstract, discussion and export updated | — |
 | DNHA-T43 | 2026-11-30 | docs | open | Update abstract, chapter 1 and chapter 9 with the Part II verdict, re-export | — |
+| DNHA-T44 | 2026-11-30 | docs | closed | Owner: all of the build-up work (scoped CLIs, leaves then assembly, handoffs, refinements R1 onward, the roadmap transfer) goes into the dissertation, is backed up (exported and pushed), and is distilled into the master plan for future development | 26d387e 6589194 |
+| DNHA-T45 | 2026-11-30 | docs | open | Append PART2_LOG.md entry L14 for build-up repo 9 (Unstuck): already finished by a coordinator subagent before this repo's own CLI opened; this CLI re-checked ledger/plan/membranes honestly (R12), found nothing outstanding, filed/closed UNS-T58 to resync stale USER_STORIES.md, and proposes refinement R20 (closing a ticket must regenerate docs/USER_STORIES.md in the same commit or it drifts) | — |
+| DNHA-T46 | 2026-12-01 | docs | open | The manuscript presents NHA as an established, working system in academic paper form; the build log becomes a data appendix | — |
+| DNHA-T47 | 2026-12-02 | docs | open | Measurement 3: fresh portfolio throughput/backlog metrics folded into results and discussion, plus a workflow-lessons addendum | — |
+| DNHA-T48 | 2026-12-02 | chore | open | Where a non-epic ticket filed without a parent is seated and flagged, so none enters the plan unseated; move its children to where they really belong | — |
+| DNHA-T49 | 2026-12-02 | chore | open | Where a non-epic ticket filed without a parent is seated and flagged, so none enters the plan unseated; move its children to where they really belong | — |
