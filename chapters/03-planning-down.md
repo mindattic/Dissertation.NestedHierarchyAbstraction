@@ -1,6 +1,6 @@
 # Chapter 3: Nested Hierarchy Abstraction, Planning Down
 
-This chapter and the next define Nested Hierarchy Abstraction (NHA) as a method, independently of any one set of tools. This chapter covers the half that runs from the vision down: the roles, the artefacts, the hierarchy and the conditions that make it well formed, and the passes that reason about the plan before anything is built on it. Chapter 4 covers the half that runs from the leaves up, including the membrane, the method's agile joint. Chapter 5 states the principles that govern both halves, and Chapter 6 extends the hierarchy from the work to the hardware that does it. The instantiation in which the method was measured, with its particular ticket system, agents and repositories, is described only in Chapter 7, and the concepts below are deliberately stated in terms of roles and artefacts ("a ticket system", "the vision document", "an orchestrating agent") so that they can be carried to another setting.
+This chapter and the next define Nested Hierarchy Abstraction (NHA) as a method, independently of any one set of tools. This chapter covers the half that runs from the vision down: the roles, the artefacts, the hierarchy and the conditions that make it well formed, and the passes that reason about the plan before anything is built on it. Chapter 4 covers the half that runs from the leaves up, including the membrane, the method's agile joint. Chapter 5 states the principles that govern both halves, and Chapter 6 shows that the hierarchy has the same shape at every level. The instantiation in which the method was measured, with its particular ticket system, agents and repositories, is described only in Chapter 7, and the concepts below are deliberately stated in terms of roles and artefacts ("a ticket system", "the vision document", "an orchestrating agent") so that they can be carried to another setting.
 
 ## 3.1 The method in one page
 
@@ -43,6 +43,8 @@ NHA keeps the state of the work in seven kinds of artefact. Each is a written re
 **The results record and the refinement log.** Each completed work unit adds one row to a results record (ledger before and after, debt filed and closed, membranes filed and closed, leaves closed, steps left for the Visionary), and every change to the method that the unit forced is entered, numbered, in a refinement log. The next unit uses the refined method.
 
 ## 3.4 The hierarchy
+
+The hierarchy is the Vision Pyramid of Figure 1.1 written down: a whole covered by parts that are themselves wholes covered by parts, from the vision to the task. This section defines it formally; Chapter 6 examines why the same rules hold at every level.
 
 ### 3.4.1 Levels, parents and requirements
 
@@ -98,7 +100,7 @@ Only part of this can be checked by a program. A lint can find code vocabulary, 
 
 ### 3.4.5 The leaf
 
-Refinement stops at the task, sized so that one agent session can complete it and land it as one commit. Wirth's (1971) account of stepwise refinement ends decomposition at the facilities of the executing machine; in NHA the executing machine is an agent session with a bounded context, and the task is the unit it can hold. Leaves are the only items that are worked. A story with no tasks receives a planning pass that splits it when the queue reaches it. Because the leaf is defined by what one agent can hold, it is also the point at which the plan meets the hierarchy of machines, sessions and agents that executes it; Chapter 6 develops that correspondence.
+Refinement stops at the task, sized so that one agent session can complete it and land it as one commit. Wirth's (1971) account of stepwise refinement ends decomposition at the facilities of the executing machine; in NHA the executing machine is an agent session with a bounded context, and the task is the unit it can hold. Leaves are the only items that are worked. A story with no tasks receives a planning pass that splits it when the queue reaches it. Because the leaf is defined by what one agent can hold, it is the floor at which the hierarchy's repetition of one shape stops (Section 6.3).
 
 ## 3.5 The specification and the tree
 

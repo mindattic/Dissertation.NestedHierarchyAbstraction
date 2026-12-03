@@ -62,8 +62,6 @@ Chapters 3 and 4 defined NHA's roles, artefacts and procedure. Applying the meth
 
 **Evidence.** In the case, free memory stayed between 0.5 and 4 GB of 32 for a long period; agent sessions launched under that pressure hung at start; and finally the database server that holds the ticket store stopped answering, which halted every agent (S1, L27). Later, a release publish that had been "hung" twice and a membrane run that had stalled were both traced to one hard disk holding every cache on the machine, measured at 0 per cent idle with a queue of 7 to 29: the publish was hashing a first-time package at 30 to 50 KB/s, and each earlier stop had thrown away its partial work. Allowed to finish once, it took three minutes (S1, L37).
 
-This principle treats the machine as a bound on the hierarchy. Chapter 6 goes further: once the work runs on many machines, the capacity is itself a nested hierarchy that mirrors the plan, and the principle becomes a statement about one of its levels.
-
 ## 5.7 Every concern has one owner, and work moves to it
 
 **Principle.** The single-source rule of Section 3.4.3 is enforced during building, not only during planning. Duplication across sibling products, and code in a shared product that serves only one consumer, are both debt, and each is resolved by moving the work to its owner, pulled forward if the owner sits later in the order. A requirement is placed only where it is real.
@@ -90,4 +88,6 @@ The last refinement of the record, R104, is less a principle of building than on
 
 ## 5.10 Summary
 
-Eight principles absorb the build-up's refinements: claims are not evidence; the joint is a first-class unit of work; proof is a recorded run of the behaviour claimed; scope binds agents, not priority; a fix counts only once installed and observed; the machine is part of the build; every concern has one owner and work moves to it; and what only the Visionary can decide is routed, never guessed or forced. A ninth observation, that repair can expose what a miss masked, governs measurement. The first three are the method's epistemics, the next three its operations, and the last two its relation to the vision and to the Visionary. Appendix C lists which refinements each absorbs. Chapter 6 extends the method's hierarchy from the code to the hardware, and Chapter 7 describes how the method was evaluated.
+Eight principles absorb the build-up's refinements: claims are not evidence; the joint is a first-class unit of work; proof is a recorded run of the behaviour claimed; scope binds agents, not priority; a fix counts only once installed and observed; the machine is part of the build; every concern has one owner and work moves to it; and what only the Visionary can decide is routed, never guessed or forced. A ninth observation, that repair can expose what a miss masked, governs measurement. The first three are the method's epistemics, the next three its operations, and the last two its relation to the vision and to the Visionary. Appendix C lists which refinements each absorbs. Chapter 6 examines the shape the hierarchy repeats at every level, and Chapter 7 describes how the method was evaluated.
+
+The application of this hierarchy to machines is treated separately in Mesh Network Orchestration.
