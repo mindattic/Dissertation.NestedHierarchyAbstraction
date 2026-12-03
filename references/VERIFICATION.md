@@ -1,6 +1,6 @@
 # Citation verification status
 
-**Last updated:** 2026-11-30 (ledger pass, DNHA-T22).
+**Last updated:** 2026-12-02 (hardware chapter, DNHA-T50; previously the ledger pass, DNHA-T22).
 
 Every work cited in the manuscript is located in a research pass, and its verification level is recorded in the verification ledger appendix (`chapters/90-appendix-verification-ledger.md`):
 
@@ -22,6 +22,10 @@ Thirty-two works are cited in Chapters 2 to 9 (Chapter 1 not yet drafted; Chapte
 | Record located | 3 | 2 |
 
 Upgraded: Graham (1966), Kelley & Walker (1959), Runeson & Höst (2009), Sacerdoti (1975), Shneiderman (2020), Jimenez et al. (2024); and, at the cited passages, Yao et al. (2023), Wang et al. (2023), Shen et al. (2023), Hong et al. (2024), Wu et al. (2023), Yang et al. (2024), Hou et al. (2024).
+
+## Hardware as a level (DNHA-T50, 2 December 2026)
+
+Chapter 6 ("Hardware Is a Level Too") adds seventeen works, and the chapters after it are renumbered (former 6 to 10 are now 7 to 11). Sixteen were read in full or in their relevant sections, from PDFs downloaded and text-extracted or from the web page itself, with every quotation found in that text: Abadi (2012), Amdahl (1967), Anderson (2004), Blumofe & Leiserson (1999), Brown (n.d.), Burrows (2006), Dean & Ghemawat (2004), Gilbert & Lynch (2002), Gray & Cheriton (1989), Gustafson (1988), Kleppmann (2016), Kruchten (1995), Lamport (2001), Ongaro & Ousterhout (2014, extended version), Rose et al. (2020, NIST SP 800-207) and Thain, Tannenbaum & Livny (2005). One, ISO/IEC/IEEE 42010:2022, was read only in its publisher's preview through Clause 5.2.3 and is cited for its scope and definitions only; it is listed in `UNRETRIEVED.md`. Details are in ledger Section A.7 and `research-notes/50-hardware.md`.
 
 ## Corrections made to the working draft
 

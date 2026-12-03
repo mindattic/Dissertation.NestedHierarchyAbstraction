@@ -1,10 +1,10 @@
-# Chapter 7: Results
+# Chapter 8: Results
 
-This chapter reports the two evaluations as measured. Section 7.1 reports Part I, planning: what the passes produced, measurement 1 and its primary verdict, the instruments' limits, the repair and measurement 2, and the reflexive case. Section 7.2 reports Part II, building: what the build-up produced, the pilot, the primary measurement P2 and its re-measure side by side, the causes the data shows, where the build-up's own record disagreed with the data, and what the method found that its bars do not count. Every number names its source. Part I's figures come from Appendix B and the workspace's pass records; Part II's from the measurement reports P1 and P2 (S2, S3) and the results record (S5). The build-up log (S1) is cited for instances, not for measured values.
+This chapter reports the two evaluations as measured. Section 8.1 reports Part I, planning: what the passes produced, measurement 1 and its primary verdict, the instruments' limits, the repair and measurement 2, and the reflexive case. Section 8.2 reports Part II, building: what the build-up produced, the pilot, the primary measurement P2 and its re-measure side by side, the causes the data shows, where the build-up's own record disagreed with the data, and what the method found that its bars do not count. Every number names its source. Part I's figures come from Appendix B and the workspace's pass records; Part II's from the measurement reports P1 and P2 (S2, S3) and the results record (S5). The build-up log (S1) is cited for instances, not for measured values.
 
-## 7.1 Part I: planning
+## 8.1 Part I: planning
 
-### 7.1.1 What the passes produced
+### 8.1.1 What the passes produced
 
 The three passes of Part I rebuilt the plan of the portfolio. The reset (27 November) gave every active repository one milestone, a release charter and an epic, feature and task tree, and closed about 850 tickets as won't do; before it the whole portfolio held six epics and eleven features (`docs/portfolio-reset/RESULTS.md`). The consolidation (30 November, forty jobs) gave 90 repositories a complete specification and placed every unbuilt story in an approved release sequence ending at the finished product; open tickets rose from 1,617 to 2,408, because the unbuilt remainder of each product was now on paper (`docs/portfolio-consolidation/RESULTS.md`). The single-source pass (30 November, fourteen jobs) wrote the vision document and the rubric, renamed 313 tickets by the jobs' reports (287 name changes in the ticket history up to the database dump used, 284 of them on epics and features), dissolved 14 bucket epics or features and reworded 10 more as outcomes, re-pointed 27 product stories at the owners of their concerns, and added 511 requires links, at least 52 of them across repositories. The waterfall went from 1,321 open leaves in 15 waves to 1,387 leaves in 29 waves at measurement 1: deeper, not wider, as real ordering constraints should make it (Appendix B.3).
 
@@ -12,9 +12,9 @@ Three further observations from the waterfall at measurement 2 and the pass reco
 
 The upper levels changed by addition, not reversal. The vision document changed twice after it was written, both times to add a concern or repository the first version had missed; no line was withdrawn (`git log -- docs/ECOSYSTEM.md`). Across the 94 repositories with a specification, 215 commits touched it between 29 November and measurement 2, the median repository's twice (once when written, once in the single-source pass), and no repository's finished product was redefined in the period.
 
-### 7.1.2 Measurement 1, the primary result
+### 8.1.2 Measurement 1, the primary result
 
-**Table 7.1.** Part I, measurement 1, against the pre-registered rule (Appendix B.1 to B.8).
+**Table 8.1.** Part I, measurement 1, against the pre-registered rule (Appendix B.1 to B.8).
 
 | Criterion | Value | Met |
 |---|---|---|
@@ -31,15 +31,15 @@ C1 failed because six specifications did not list open tickets filed after they 
 
 C4's agreement figure (27 of 28 items, 96.4 per cent) is intra-rater, not the independent second coding the design called for: both codings were made by one session (Appendix B.4). The Visionary's instructions in the period are reproduced verbatim in `docs/measures/c4-owner-instructions.csv`; every one is about outcomes, scope or ownership of a concern. The Visionary gave four directing instructions, commented on one subsystem, pasted one list and one link, ran one block of commands only the owner of the keys could run, asked two questions and sent one control message; the Visionary did not edit a file, name a function or choose an implementation.
 
-### 7.1.3 The instruments' limits
+### 8.1.3 The instruments' limits
 
 Two instruments turned out to be weaker or wronger than their authors expected, and both bear on how the method is checked. The hierarchy lint accepted 135 of the 143 original names that agents later improved, among them "Bug hunt", "Dataset management" and "3.0 documentation", which became "Package core without known bugs", "Datasets can be removed" and "Polish and release 3.0" (Appendix B.2). The lint measures the floor of abstraction, not its quality, so C2 is met by a margin the instrument cannot resolve well. The first wave generator reported 173 cycles that did not exist, because it read a container's link to one of its own descendants as a dependency of every leaf beneath the container; excluding prerequisites inside the requiring ticket's own subtree removed all 173, and the corrected generator is the one used (Section 4.1). This was classified as an instrument fault, found and fixed before any measure used it.
 
-### 7.1.4 Repair and measurement 2
+### 8.1.4 Repair and measurement 2
 
-Every failure measurement 1 reported had been found by one of the method's own instruments. Before any repair, the dated note of Section 6.3 fixed measurement 1 as primary. The repair was filed as one fix ticket (MAT-T478) and worked by one agent: it replaced the container-level link with leaf-level links that express the real order, added every missing open ticket to eleven specifications, restored the line endings, and examined the six stash entries without applying or dropping any. The examination classified the 62 stashed versions as 22 superseded, 39 generated or churn files, and one real piece of work, preserved untouched. While it ran, the repair found two new problems and handled both through tickets: automations filing tickets with no parent (21 seated), and a documentation hub whose rebuild deleted the hub's own specification, which a second agent fixed (MAD-T23).
+Every failure measurement 1 reported had been found by one of the method's own instruments. Before any repair, the dated note of Section 7.3 fixed measurement 1 as primary. The repair was filed as one fix ticket (MAT-T478) and worked by one agent: it replaced the container-level link with leaf-level links that express the real order, added every missing open ticket to eleven specifications, restored the line endings, and examined the six stash entries without applying or dropping any. The examination classified the 62 stashed versions as 22 superseded, 39 generated or churn files, and one real piece of work, preserved untouched. While it ran, the repair found two new problems and handled both through tickets: automations filing tickets with no parent (21 seated), and a documentation hub whose rebuild deleted the hub's own specification, which a second agent fixed (MAD-T23).
 
-**Table 7.2.** Part I, measurement 1 (primary) and measurement 2 (secondary).
+**Table 8.2.** Part I, measurement 1 (primary) and measurement 2 (secondary).
 
 | Criterion | Measurement 1 | Measurement 2 |
 |---|---|---|
@@ -54,15 +54,15 @@ Every failure measurement 1 reported had been found by one of the method's own i
 
 C6's change at measurement 2 rests on a classification Appendix B.9 states: content held in a stash is not destroyed, since every stashed version can be retrieved, so the stash incident counts as recovered once examined. Measurement 2 does not replace measurement 1; it answers a different question, whether the failures could be detected and repaired inside the method, and on this case it answers yes.
 
-### 7.1.5 The reflexive case and C7
+### 8.1.5 The reflexive case and C7
 
-The manuscript's first version was planned as a tree of its own, each chapter a story, and every chapter story was claimed only after the stories it required had closed; four chapters with no prerequisites were written in parallel and closed in an order unrelated to their numbers, and containers closed themselves when their last child closed (Appendix B.7). The Visionary's only input to that version was one vision-level instruction. The finding the reflexive case added was a layer the registration did not name: between the Visionary's paragraph and the chapter agents stood an orchestrating agent that wrote every brief, outlined every chapter and suggested its literature, and nothing measured whether that translation was faithful (Section 8.4).
+The manuscript's first version was planned as a tree of its own, each chapter a story, and every chapter story was claimed only after the stories it required had closed; four chapters with no prerequisites were written in parallel and closed in an order unrelated to their numbers, and containers closed themselves when their last child closed (Appendix B.7). The Visionary's only input to that version was one vision-level instruction. The finding the reflexive case added was a layer the registration did not name: between the Visionary's paragraph and the chapter agents stood an orchestrating agent that wrote every brief, outlined every chapter and suggested its literature, and nothing measured whether that translation was faithful (Section 9.4).
 
 C7 cannot be completed by agents. It requires the Visionary's sign-off (DNHA-T29), which is open. This revision is itself a story in the same tree (DNHA-T46), made at the Visionary's request on grounds of form and framing. Part I's secondary verdict is therefore *viable with conditions*, with C7 as the open condition; if the Visionary signs off on vision-level grounds, the rule gives *viable* at measurement 2. In every case, Part I's primary verdict is *not viable*.
 
-## 7.2 Part II: building
+## 8.2 Part II: building
 
-### 7.2.1 What the build-up produced
+### 8.2.1 What the build-up produced
 
 The build order ranked 89 repositories by complexity, with the four largest products and their satellites pinned to positions 83 to 89 (S1, L1). At the time of writing, 30 repositories have a row in the results record and further repositories have completed the plan phase alone (S5; S1, L29, L35, L46). The P2 sample is the first ten of the order, which are small: game modifications from three game families with their shared kits, a static site, a desktop utility and an engine plug-in, with 3 to 33 counted source files each (S3, B1).
 
@@ -70,13 +70,13 @@ Across the ten repositories at the primary measurement, the comb accounted for 1
 
 The simplest-first order bent, in the mild form the registration anticipated. Repository 4 needed three leaves of repository 7, which in turn needed a leaf of repository 18, all pulled forward and built first; and the method's own tools, owned by the plan's owner product near the end of the order, were pulled forward from the start (S3, B4; S1, L6, L9, L13).
 
-### 7.2.2 P1: the pilot
+### 8.2.2 P1: the pilot
 
 P1 measured repository 1 alone, a three-file game modification (S2). B1 was met (3 of 3), B6 was met, and B5 was met on a proxy (2 of 2 leaves, by the agent's commit trailer). B2, B3 and B4 were met only vacuously: the pilot had no debt and no open container of two or more parts, so it could not fail them. Four refinements came from the pilot (R1 to R4). P1 draws no verdict; it is reported beside P2.
 
-### 7.2.3 P2: the primary measurement
+### 8.2.3 P2: the primary measurement
 
-**Table 7.3.** Part II, P2, against the pre-registered rule (S3).
+**Table 8.3.** Part II, P2, against the pre-registered rule (S3).
 
 | Criterion | Value | Bar | Met? |
 |---|---|---|---|
@@ -103,11 +103,11 @@ The verdict does not depend on the readings: B2 misses on every reading and B4 o
 
 **B6.** History is linear in all ten repositories, the reflog shows no reset, amend, rebase or force, no repository has an unpushed commit, and every commit's files are explained by its ticket. The three near-incidents were a ledger overwritten by a tool's development run and regenerated before commit, a commit hook that left an old archive staged as a revert (nothing committed from it, and the hook was fixed), and two slow steps stopped and restarted that lost their partial progress but no repository work.
 
-### 7.2.4 The re-measure, beside P2
+### 8.2.4 The re-measure, beside P2
 
 The repairs went through the method's own channel. The B3 miss was repaired by a membrane (GAM-T102) that closed on a recorded cross-read of the release documents against the pinned shared dependency, 133 checks, passing only after the membrane fixed documents that still described the shared code's old home. The second B3 container received a membrane whose joined run needs the game, so it stays open as a Visionary step. The installer was fixed to verify its own swap (M.TIX-T677) and the roll-up guard's install closed (M.TIX-T620). The B2 repairs were not worked: one is a Visionary step, one waits on an unapproved story, and one on the Visionary's pin decision (S1, L49).
 
-**Table 7.4.** Part II, P2 (primary) and the re-measure (S3, "Re-measure result").
+**Table 8.4.** Part II, P2 (primary) and the re-measure (S3, "Re-measure result").
 
 | Criterion | P2 | Re-measure | Bar | Met at re-measure? |
 |---|---|---|---|---|
@@ -125,7 +125,7 @@ B5 shows the same pattern in a smaller way. The closer field installed after P2 
 
 The re-measure verdict is *not viable*. B1, B3, B5 and B6 meet their bars, B5 on inference; B2 and B4 miss, and neither is repaired.
 
-### 7.2.5 The causes, and where the record disagreed with the data
+### 8.2.5 The causes, and where the record disagreed with the data
 
 The data shows three causes for the misses.
 
@@ -133,25 +133,25 @@ The data shows three causes for the misses.
 
 **Building running ahead of the membrane step.** The first early roll-up happened before any guard existed, in a repository built by an agent that had run ahead into it before the membrane step reached it (S1, L16).
 
-**Decisions that belong to the Visionary.** All three open debts wait on a step or a decision reserved to the Visionary (Section 7.2.3).
+**Decisions that belong to the Visionary.** All three open debts wait on a step or a decision reserved to the Visionary (Section 8.2.3).
 
 The independent measurement also corrected the build-up's own record. The log, written by the orchestrating agent, reported both early roll-ups it noticed, but it never reported the two B3 misses, which appear nowhere in it; it read the five built membranes as by design without noting that the ticket history reads them as the same pattern; it presented two refinements as installed when the installed tool did not yet show them; it recorded one repository's debt as three filed and three closed, which was true when written and stale by P2; and after the re-measure it had to be corrected twice more, on the number of early roll-ups (four, not two) and on what the installed closer field records (S3; S1, L48, L50). The log agreed with the data on the timing and order of the events it did report, to the minute. The record written by the system measured reported the failures it noticed and missed the ones it did not.
 
-### 7.2.6 What the method found that the bars do not count
+### 8.2.6 What the method found that the bars do not count
 
 Some of what the build-up produced is not measured by any criterion, and is reported here because it bears on whether the method works, with the caution that most of it comes from the log and from repositories outside the P2 sample.
 
 **Defects found by reading.** The comb reads every file, and in doing so it acted as a code review. Outside the sample, it found by reading alone a speech-recognition demonstration that could reach a paid provider without the Visionary's consent when its provider was switched, which was then fixed to fail closed on any unset, non-local or unknown endpoint (S1, L35, L38); and, in one plan phase across six repositories, a log reader that sent a database password to its web page, a notifier whose installed copy could not reach its scheduler, and an ability castable without limit (S1, L46). That last pass also filed 31 fixes found by reading that have not yet been built or proven (S1, L46).
 
-**Defects found by joined runs.** Recorded runs found defects that builds had not: the review step's resume key in an image pool (S1, L36), a closed leaf that threw on a particular model layout (S1, L41), a sibling's logging policy overridden by its library's defaults (S1, L43), two style rules cut by mistake in a shared skin, caught by a measured render (S1, L25), and an engine defect in a sync tool exposed by a real sync run (S1, L25). In the sample itself, the B3 repair's cross-read failed until it fixed the documents it was checking (Section 7.2.4).
+**Defects found by joined runs.** Recorded runs found defects that builds had not: the review step's resume key in an image pool (S1, L36), a closed leaf that threw on a particular model layout (S1, L41), a sibling's logging policy overridden by its library's defaults (S1, L43), two style rules cut by mistake in a shared skin, caught by a measured render (S1, L25), and an engine defect in a sync tool exposed by a real sync run (S1, L25). In the sample itself, the B3 repair's cross-read failed until it fixed the documents it was checking (Section 8.2.4).
 
 **Risk moved to the Visionary.** The log records, repeatedly and against the method, that the comb put behaviour-preserving refactors into game modifications already published as finished, whose only proof is a build or a parse until someone plays them (S1, L11, L12, L24, L45). The method names this as a Visionary step; it does not remove the risk.
 
-### 7.2.7 B7: refinement
+### 8.2.7 B7: refinement
 
 Nineteen refinements are attributed to repositories 1 to 10 (four, two, one, one, two, three, one, one, one and two in build order), one more (R79, the machine is part of the build) is shared by repositories 8 and 10, and five were made between repositories 1 and 2 (S3, B7). The registration's learning test has two clauses. The first, at least one refinement in the first three repositories, is met (seven). The second, that none of the last three sample repositories needs a refinement already made earlier, is not cleanly met: the refinements repositories 8 to 10 made were new, but two earlier lessons recurred in them, an epic closed before its membrane and an installed tool lacking a refinement already made. The analyst did not rule on B7, which carries no bar. Over the whole build-up to the re-measure, 104 refinements were recorded (S1); Chapter 5 distils them.
 
-## 7.3 Summary
+## 8.3 Summary
 
 **Planning (Part I)** was *not viable* at its primary measurement and *viable with conditions* at its secondary measurement after repair through the method's own channel, with the Visionary's sign-off as the open condition.
 

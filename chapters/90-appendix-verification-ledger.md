@@ -109,13 +109,46 @@ The revision restructured the manuscript into its present chapters and changed i
 - **Cunningham, W. (1992).** The WyCash portfolio management system. https://c2.com/doc/oopsla92.html. Full text read (author's page). Chapter 4, Section 4.3.2; Chapter 2, Table 2.1.
 - **Gotel, O. C. Z., & Finkelstein, A. C. W. (1994).** An analysis of the requirements traceability problem. Full text read, relevant sections (UCL Discovery eprint 749). The definition of requirements traceability is quoted. Chapter 4, Section 4.4.2.
 - **Kruchten, P., Nord, R. L., & Ozkaya, I. (2012).** Technical debt: From metaphor to theory and practice. Abstract read (index record). Cited only for the term's widening scope. Chapter 4, Section 4.3.2.
-- **Boehm, B., & Turner, R. (2003).** Using risk to balance agile and plan-driven methods. *Computer, 36*(6), 57–66. Record located (Crossref), with the abstract read on a library catalogue copy, not on the publisher's page. The two quoted phrases are from that abstract. Chapter 2, Section 2.4.1; Chapter 8, Section 8.5.
+- **Boehm, B., & Turner, R. (2003).** Using risk to balance agile and plan-driven methods. *Computer, 36*(6), 57–66. Record located (Crossref), with the abstract read on a library catalogue copy, not on the publisher's page. The two quoted phrases are from that abstract. Chapter 2, Section 2.4.1; Chapter 9, Section 9.5.
 - **Kuhrmann, M., et al. (2017).** Hybrid software and system development in practice: Waterfall, Scrum, and beyond. *ICSSP 2017*, 30–39. Record located (Crossref) and an abstract summary read on the authors' institutional repository page; the ACM page refused access. No quotation is used; the paraphrase (69 participants; a traditional process as framework with agile practices inside; hybrids arising from experience and pragmatism) is confined to that summary. Chapter 2, Section 2.4.1.
 - **Klünder, J., et al. (2019).** Catching up with method and process practice. *ICSE-SEIP 2019*, 255–264. Abstract read (arXiv:2101.12383). The 76.8 per cent quotation and the 732 data points are from the abstract. Chapter 2, Section 2.4.1.
 - **Kuhrmann, M., et al. (2022).** What makes agile software development agile? *IEEE Transactions on Software Engineering*. Abstract read (arXiv:2109.11435). Volume and pages were not confirmed and are not given. The two quotations and the 556 data points are from the abstract. Chapter 2, Section 2.4.1.
 
-**No longer cited** (their ledger entries above are kept as the record of the first version): Brooks (1975), Cockburn (n.d.), Graham (1966), Kelley and Walker (1959), Malcolm et al. (1959), Team Topologies (n.d.), Thoughtworks (2015) and Yin (2009). Kahn (1962) is still cited, at abstract level, only for topological sorting (Section 4.1). Brooks (1986) is cited once, in Chapter 10, at the level recorded above.
+**No longer cited** (their ledger entries above are kept as the record of the first version): Brooks (1975), Cockburn (n.d.), Graham (1966), Kelley and Walker (1959), Malcolm et al. (1959), Team Topologies (n.d.), Thoughtworks (2015) and Yin (2009). Kahn (1962) is still cited, at abstract level, only for topological sorting (Section 4.1). Brooks (1986) is cited once, in Chapter 11, at the level recorded above.
 
 **Not used although found.** Theocharis et al. (2015), on the coexistence of agile and traditional practice, was located but its abstract was only seen truncated on an aggregator page, so it is not cited. Royce's "do it twice" recommendation is described in Chapter 2 from the first version's full-text reading; the revision did not re-read the paper.
 
 **Open items added.** Read the full texts of the four hybrid-process works before relying on more than their abstracts; confirm the volume and pages of Kuhrmann et al. (2022).
+
+## A.7 Hardware as a level (DNHA-T50, 2 December 2026)
+
+Chapter 6, added by DNHA-T50, cites seventeen works not cited before. The present chapter numbers shifted by one from Chapter 6 on (the former Chapters 6 to 10 are now 7 to 11); Section A.6 has been updated to the present numbers, and Sections A.1 to A.5 keep the first version's. Three read-only research agents located each work; every work was then re-opened for the chapter's notes (`references/research-notes/50-hardware.md`): the PDF downloaded from the URL given and its text extracted, or the web page fetched, and every quotation in Chapter 6 was found in that text. DOIs, volumes and pages were checked against Crossref where a DOI exists.
+
+**Full text read (in whole or in the relevant sections).**
+
+- **Abadi, D. (2012).** Consistency tradeoffs in modern distributed database system design: CAP is only part of the story. *Computer, 45*(2), 37–42. Author copy (cs.umd.edu), whole. The PACELC statement is quoted from p. 41. Chapter 6, Section 6.5.3.
+- **Amdahl, G. M. (1967).** Validity of the single processor approach to achieving large scale computing capabilities. *AFIPS '67 Spring*, 483–485. Read in the IEEE Solid-State Circuits Society News reprint, whole; no formula is attributed to the paper, which has none. Chapter 6, Section 6.3.2.
+- **Anderson, D. P. (2004).** BOINC: A system for public-resource computing and storage. *Fifth IEEE/ACM International Workshop on Grid Computing*, 4–10. Author's copy (boinc.berkeley.edu), whole. Chapter 6, Sections 6.3.1 and 6.5.5.
+- **Blumofe, R. D., & Leiserson, C. E. (1999).** Scheduling multithreaded computations by work stealing. *Journal of the ACM, 46*(5), 720–748. Copy at cs.utexas.edu; abstract and Section 1 read. Chapter 6, Sections 6.3.1, 6.3.2 and 6.5.5.
+- **Brown, S. (n.d.).** *Deployment diagram.* The C4 model. The page, whole, retrieved 2 December 2026; authorship from the site's home page. Chapter 6, Section 6.5.1.
+- **Burrows, M. (2006).** The Chubby lock service for loosely-coupled distributed systems. *OSDI '06*, 335–350. USENIX copy; Sections 1 to 2.9 read. Chapter 6, Sections 6.5.2 and 6.5.3.
+- **Dean, J., & Ghemawat, S. (2004).** MapReduce: Simplified data processing on large clusters. *OSDI '04*. Google's PDF and the USENIX HTML copy; Sections 3.1 to 3.6 read. Pages not confirmed and not given. Chapter 6, Section 6.3.1.
+- **Gilbert, S., & Lynch, N. (2002).** Brewer's conjecture and the feasibility of consistent, available, partition-tolerant web services. *ACM SIGACT News, 33*(2), 51–59. Author copy, whole. Chapter 6, Section 6.5.3.
+- **Gray, C. G., & Cheriton, D. R. (1989).** Leases: An efficient fault-tolerant mechanism for distributed file cache consistency. *SOSP '89*, 202–210. Scanned course copy (CMU) with an OCR text layer, whole; the page number is given only for the definition (p. 202). Chapter 6, Section 6.5.2.
+- **Gustafson, J. L. (1988).** Reevaluating Amdahl's law. *Communications of the ACM, 31*(5), 532–533. Copy at cs.utah.edu, whole. Chapter 6, Section 6.3.2.
+- **Kleppmann, M. (2016).** *How to do distributed locking.* Blog post, whole. Not peer reviewed; cited for the fencing-token formulation and the distinction between locks for efficiency and for correctness. Chapter 6, Section 6.5.2.
+- **Kruchten, P. (1995).** The 4+1 view model of architecture. *IEEE Software, 12*(6), 42–50. Author copy (cs.ubc.ca), whole; the copy keeps no journal page numbers and none are cited. Chapter 6, Sections 6.2 and 6.5.1.
+- **Lamport, L. (2001).** Paxos made simple. *ACM SIGACT News, 32*(4), 51–58. Author's copy, whole. Chapter 6, Section 6.5.3.
+- **Ongaro, D., & Ousterhout, J. (2014).** In search of an understandable consensus algorithm. *USENIX ATC '14*, 305–319. The extended version (raft.github.io), Sections 1, 2 and 5.1 to 5.3; the conference PDF could not be opened, and the quotations are from the extended version. That a two-server cluster tolerates no failure is the chapter's arithmetic, not the paper's statement. Chapter 6, Section 6.5.3.
+- **Rose, S., Borchert, O., Mitchell, S., & Connelly, S. (2020).** *Zero trust architecture* (NIST SP 800-207). NIST PDF; abstract and Sections 2 to 2.2 read; tenets quoted from Section 2.1, pp. 6–7. Chapter 6, Section 6.5.4.
+- **Thain, D., Tannenbaum, T., & Livny, M. (2005).** Distributed computing in practice: The Condor experience. *Concurrency and Computation: Practice and Experience, 17*(2–4), 323–356. Author copy (research.cs.wisc.edu), Sections 1 to 3 and 5 read. Chapter 6, Sections 6.3.1 and 6.5.5.
+
+**Abstract or publisher page read.**
+
+- **ISO/IEC/IEEE (2022).** *Software, systems and enterprise: Architecture description* (ISO/IEC/IEEE 42010:2022). The publisher's preview sample, through Clause 5.2.3 (scope, conformance and the terms and definitions); the body beyond it, including Annex B on specifying viewpoints, was not read. Cited for its scope and its definitions of viewpoint, concern and correspondence only; the statement that it names no deployment viewpoint of its own is confined to the text that was read. Listed in `references/UNRETRIEVED.md`. Chapter 6, Section 6.5.1; Chapter 10, Section 10.4.
+
+**Re-used.** Conway (1968), Parnas (1972) and Wirth (1971), at the levels recorded above.
+
+**Located but not cited.** Fischer, Lynch and Paterson (1985), on the impossibility of consensus with one faulty process (abstract read by an agent; not needed for the argument); Brewer (2012), "CAP twelve years later" (read only as a republication through a summarising tool); the 2011 edition of ISO/IEC/IEEE 42010 (scope and contents preview only; the 2022 edition is cited).
+
+**Open items added.** Read ISO/IEC/IEEE 42010:2022 in full before saying more about it than its scope and definitions; confirm the page range of Dean and Ghemawat (2004) in the OSDI proceedings.

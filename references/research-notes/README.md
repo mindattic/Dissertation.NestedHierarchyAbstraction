@@ -16,9 +16,11 @@ If the notes refer to working-draft chapter numbers that differ from the final m
 
 | Working draft | Final manuscript |
 |---|---|
+| Chapters 6 to 10 of the DNHA-T46 revision (case, results, discussion, threats, conclusion) | Chapters 7 to 11 after DNHA-T50 inserted Chapter 6, "Hardware Is a Level Too" |
 
 | File | Domain |
 |---|---|
 | `00-transcript-digest.md` | Ideas, decisions and open items from the session transcripts not yet in the draft |
+| `50-hardware.md` | Chapter 6: architecture description, leases and fencing, partitions and consensus, zero trust, distributed scheduling and the limits of speed-up (DNHA-T50) |
 
 The consolidated verification status of every cited work is in `chapters/90-appendix-verification-ledger.md`.

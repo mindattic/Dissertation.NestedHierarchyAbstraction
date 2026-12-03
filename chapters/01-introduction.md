@@ -12,6 +12,8 @@ The dissertation defines and evaluates a method for that purpose, **Nested Hiera
 
 The method's central claim concerns the relation between those two directions. NHA is a plan-driven cascade for most of its length: the product is on paper before it is built, and the building follows the paper. It pivots to agile, iterative work at two places only: the joints between parts that neither the plan nor the coding flow had surfaced, which become membranes, and the changes the Visionary introduces during the build, which are placed against the vision, decomposed into the plan's own units and resumed from where the build left off (**change intake**). Neither pivot stops the cascade, because both are expressed in the plan's own terms and scheduled by the same dependency rule as everything else. Chapters 3 and 4 define the method; Chapter 5 states the principles its first application forced.
 
+The method's abstraction does not stop at the software. The capacity that builds the plan is itself a nested hierarchy, a mesh of machines, each hosting agent sessions under model accounts, each running agents, and it mirrors the plan level for level: containers that host and leaves that work, one source, and a direction of composition opposite to the direction of description. The two hierarchies meet at the leaf, where the task is sized to what one agent can hold. Decomposing work down to that smallest unit is what lets capacity be composed up across machines, because any idle agent anywhere can take any ready task and the plan never names a machine. Chapter 6 states this distinction, maps it onto a mesh of the Visionary's own computers that is being built on the portfolio's single source, and sets the design against the standards and established practice of distributed systems.
+
 ## 1.3 Research questions
 
 The dissertation asks four questions.
@@ -24,17 +26,17 @@ The dissertation asks four questions.
 
 **RQ4 (refinement).** What does applying the method force it to learn, and can those lessons be stated as general principles rather than as a list of local fixes?
 
-RQ1 and RQ2 are answered by two pre-registered evaluations, each with criteria and a verdict rule fixed before any result was written (Chapter 6). RQ3 is answered by the repair-and-re-measure provisions of both pre-registrations. RQ4 is answered by the distillation in Chapter 5.
+RQ1 and RQ2 are answered by two pre-registered evaluations, each with criteria and a verdict rule fixed before any result was written (Chapter 7). RQ3 is answered by the repair-and-re-measure provisions of both pre-registrations. RQ4 is answered by the distillation in Chapter 5. The extension of the method to the hardware (Chapter 6) is not among the questions: it is a design, stated with the measures that will test it, because the mesh it describes was designed after both studied periods.
 
 ## 1.4 The case
 
-The method was developed and evaluated on one portfolio: the MindAttic workspace, about one hundred repositories of applications, games, game modifications, libraries, tools, hardware guides and manuscripts under one owner, worked almost entirely by language-model agents, with a single ticket database holding about 20,000 tickets (Section 6.2). The owner of the portfolio played the Visionary. A long-running agent session played the orchestrating agent; agent sessions it started played the building and assembly agents; and the measurements were taken by read-only analyst agents working from the ticket store and the version history.
+The method was developed and evaluated on one portfolio: the MindAttic workspace, about one hundred repositories of applications, games, game modifications, libraries, tools, hardware guides and manuscripts under one owner, worked almost entirely by language-model agents, with a single ticket database holding about 20,000 tickets (Section 7.2). The owner of the portfolio played the Visionary. A long-running agent session played the orchestrating agent; agent sessions it started played the building and assembly agents; and the measurements were taken by read-only analyst agents working from the ticket store and the version history.
 
 Two evaluations were run. **Part I** (27 to 30 November 2026) tested planning: three passes rebuilt the portfolio's plan, the last of which applied the hierarchy, the single source and the dependency waves to all active repositories, and seven criteria (C1 to C7) measured coverage, abstraction, traversability, the Visionary's place, agent autonomy, safety and the reflexivity of this manuscript's own making. **Part II** (30 November to 1 December 2026) tested building: repositories were taken in order of complexity and combed, membraned, built and recorded, and six criteria with bars (B1 to B6) and one descriptive measure (B7) were taken on the first ten repositories built.
 
 ## 1.5 The answer in brief
 
-The answers are stated here exactly as Chapter 7 reports them.
+The answers are stated here exactly as Chapter 8 reports them.
 
 **Part I, planning.** At the first measurement the method was **not viable** under its pre-registered rule: coverage of the plan by its specifications was 93.6 per cent against a bar of 95, because specifications drifted behind a tree that other sessions kept extending; the dependency graph held one cycle that existed only when two levels of links were combined; and two safety incidents were not yet shown to be recovered. That is the primary result for planning. Every defect was then repaired through the method's own channel on the same day, and a second measurement, reported beside the first and never in its place, met six of the seven criteria, giving **viable with conditions**. The seventh, the reflexivity of this manuscript, is complete only with the Visionary's sign-off, which is still open.
 
@@ -46,7 +48,7 @@ The data shows the causes. One installer defect, an installer that reported succ
 
 ## 1.6 Contributions
 
-The dissertation makes six contributions.
+The dissertation makes seven contributions.
 
 1. **A definition of NHA as a method** (Chapters 3 and 4): its roles, artefacts, hierarchy conditions, plan passes and building procedure, stated independently of any particular ticket system or agent platform, so that it can be applied and tested elsewhere.
 
@@ -54,16 +56,18 @@ The dissertation makes six contributions.
 
 3. **Eight principles** (Chapter 5), distilled from 104 refinements recorded during the build-up, each with the failure it prevents and evidence from the case: claims are not evidence; the joint is a first-class unit of work; proof is a recorded run of the behaviour claimed; scope binds agents, not priority; a fix counts only once installed and observed; the machine is part of the build; every concern has one owner, and work moves to it; and what only the Visionary can decide is routed, never guessed or forced.
 
-4. **Two pre-registered evaluations on a real portfolio** (Chapters 6 and 7), with their unfavourable verdicts reported first and their causes traced in the data.
+4. **Two pre-registered evaluations on a real portfolio** (Chapters 7 and 8), with their unfavourable verdicts reported first and their causes traced in the data.
 
-5. **Instruments** for the method's checks (a dependency-wave generator, a hierarchy lint, a code ledger, a membrane finder, a plan check and a roll-up guard), described in general terms in Chapter 4 and as implemented in Chapter 6.
+5. **Instruments** for the method's checks (a dependency-wave generator, a hierarchy lint, a code ledger, a membrane finder, a plan check and a roll-up guard), described in general terms in Chapter 4 and as implemented in Chapter 7.
 
-6. **A methodological finding about self-measuring systems** (Sections 7.2 and 9.2): a record written by the system under study reports the failures it noticed and misses the ones it did not, and repairing one criterion can expose misses in another that the first had masked.
+6. **A methodological finding about self-measuring systems** (Sections 8.2 and 10.2): a record written by the system under study reports the failures it noticed and misses the ones it did not, and repairing one criterion can expose misses in another that the first had masked.
+
+7. **The hardware as a level of the hierarchy** (Chapter 6): a statement of the correspondence between the plan and the capacity that builds it, conditions on that correspondence (leaves meet leaves, exactly once, fit, composition, one source, and a plan that names no machine), and an account of how a design built on it conforms to, and deliberately departs from, the standards on architecture description, leases and fencing, partitions and consensus, zero trust and distributed scheduling. It is a design contribution; nothing in it is yet measured.
 
 ## 1.7 Limits, briefly
 
-Chapter 9 sets out the threats to validity in full. Five shape how everything else should be read. This is one case: one Visionary, one portfolio, one family of models, over days. The orchestrating agent that ran the work is part of the system measured. Every agent and the Visionary shared one login, so the record cannot by itself separate an agent's action from the Visionary's, which is why autonomy is inferred. Accounting for files relies on version history and ticket references as well as on reading. And Part II's sample is the ten simplest repositories; the four largest products, pinned to the end of the build order, have not been reached.
+Chapter 10 sets out the threats to validity in full. Five shape how everything else should be read. This is one case: one Visionary, one portfolio, one family of models, over days. The orchestrating agent that ran the work is part of the system measured. Every agent and the Visionary shared one login, so the record cannot by itself separate an agent's action from the Visionary's, which is why autonomy is inferred. Accounting for files relies on version history and ticket references as well as on reading. And Part II's sample is the ten simplest repositories; the four largest products, pinned to the end of the build order, have not been reached. Both evaluations ran on one machine; the extension of the method to many machines (Chapter 6) is a design, described with what will be measured, not a result.
 
 ## 1.8 Structure of the dissertation
 
-Chapter 2 reviews the work NHA inherits from: the waterfall and the work breakdown structure, stepwise refinement and levels of abstraction, agile and hybrid processes, hierarchical planning, language-model agents, the human's place in automated work and Conway's law. Chapters 3 and 4 define the method, planning down and building up. Chapter 5 states its principles. Chapter 6 describes the case and the two pre-registered evaluation designs. Chapter 7 reports the results of both. Chapter 8 discusses what they show about the method's central claim, and Chapter 9 sets out the threats to validity. Chapter 10 concludes and states the remaining work. Appendix A is the source verification ledger; Appendix B holds the Part I measurement data; Appendix C summarises the Part II data and maps every refinement to the principle that absorbs it. The raw build-up log and the Part II measurement reports are supplementary data, cited by entry.
+Chapter 2 reviews the work NHA inherits from: the waterfall and the work breakdown structure, stepwise refinement and levels of abstraction, agile and hybrid processes, hierarchical planning, language-model agents, the human's place in automated work and Conway's law. Chapters 3 and 4 define the method, planning down and building up. Chapter 5 states its principles. Chapter 6 extends the hierarchy from the code to the hardware, mapping the method's levels onto a mesh of machines and placing that design against the relevant standards. Chapter 7 describes the case and the two pre-registered evaluation designs. Chapter 8 reports the results of both. Chapter 9 discusses what they show about the method's central claim, and Chapter 10 sets out the threats to validity. Chapter 11 concludes and states the remaining work. Appendix A is the source verification ledger; Appendix B holds the Part I measurement data; Appendix C summarises the Part II data and maps every refinement to the principle that absorbs it. The raw build-up log and the Part II measurement reports are supplementary data, cited by entry.

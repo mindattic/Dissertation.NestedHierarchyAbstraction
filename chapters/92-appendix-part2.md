@@ -19,7 +19,7 @@ This appendix summarises the Part II measurements and maps every refinement of t
 
 **Ledger rows per repository at P2** (committed ledger; S3, B1): 3, 9, 20, 16, 6, 33, 14, 7, 24 and 9 files for repositories 1 to 10 in build order, 141 in all, every row hand-assigned. **Debt tickets** (S3, B2): 15 filed in seven repositories; the open three are C2SD-T101 (an owner step), RTB-T294 (requires an unapproved story, M.LEGN-T145) and GAM-T101 (requires the pin move G.EZ-T165). **Membranes** (S3, B4): 16 in the sample at P2, 11 closed, of which six closed on a recorded run and five were filed closed as built membranes. **Early roll-ups** (S3): UNRE-T6 and GES-T39 at P2; GAM-T74 and GES-T29 added at the re-measure once their membranes (GAM-T102, GES-T44) existed.
 
-**The readings used** (Section 6.4): B3 counts containers open at the start of the build-up with two or more parts, as at P1; B4's primary figure counts containers that were open during the build and closed before their membrane; the literal figure adds epics filed closed whose built membranes were recorded afterwards. B4 is held strict: a repaired violation still counts (S1, L49).
+**The readings used** (Section 7.4): B3 counts containers open at the start of the build-up with two or more parts, as at P1; B4's primary figure counts containers that were open during the build and closed before their membrane; the literal figure adds epics filed closed whose built membranes were recorded afterwards. B4 is held strict: a repaired violation still counts (S1, L49).
 
 ## C.2 Refinement index
 

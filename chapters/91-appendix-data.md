@@ -1,6 +1,6 @@
 # Appendix B: Measurement Data
 
-This appendix gives the raw results of the pre-registered measures (Chapter 6, Section 6.3), computed by story DNHA-T24 on 30 November 2026 after the last single-source job (MAT-T477) closed. Every number names the command or file that produced it; the files are in `docs/measures/` and, for the lint and waterfall, in the workspace's `docs/waterfall/`. Chapter 7 interprets these numbers; this appendix only reports them.
+This appendix gives the raw results of the pre-registered measures (Chapter 7, Section 7.3), computed by story DNHA-T24 on 30 November 2026 after the last single-source job (MAT-T477) closed. Every number names the command or file that produced it; the files are in `docs/measures/` and, for the lint and waterfall, in the workspace's `docs/waterfall/`. Chapter 8 interprets these numbers; this appendix only reports them.
 
 ## B.1 C1: Coverage
 
@@ -17,7 +17,7 @@ Repositories not covered, with the count of open tickets missing from the specif
 
 ## B.2 C2: Abstraction conformance
 
-Source: `lint-hierarchy.ps1 -Label baseline` and `-Label after-mat-t462`; outputs `docs/waterfall/LINT-baseline.json` and `LINT-after-mat-t462.json`. The single-feature rule of Section 6.4.2 counts a single-feature epic as failing unless its repository's specification change log names it in a single-source entry (list of unrecorded epics: `docs/measures/c2-single-feature-unrecorded.txt`).
+Source: `lint-hierarchy.ps1 -Label baseline` and `-Label after-mat-t462`; outputs `docs/waterfall/LINT-baseline.json` and `LINT-after-mat-t462.json`. The single-feature rule of Section 7.4.2 counts a single-feature epic as failing unless its repository's specification change log names it in a single-source entry (list of unrecorded epics: `docs/measures/c2-single-feature-unrecorded.txt`).
 
 | Measure | Baseline | After the pass |
 |---|---|---|
@@ -56,7 +56,7 @@ Source: `docs/measures/c4-owner-instructions.csv` (every unit verbatim, with bot
 | Owner-only actions (outside the denominator) | 2 | 1 |
 | Control messages (outside the denominator) | 1 | 1 |
 
-Agreement on the 28 coded items: 27 (96.4%). The one disagreement (R3, "approve all these": owner-only in A, vision-level in B) is settled as owner-only by the rule that an approval is a decision only the owner can give. **Departure from Chapter 6:** both codings were made by the same agent session; the second was re-derived from the rubric alone, but it is not the independent second session Section 6.4.4 promised, so the agreement figure is intra-rater, not inter-rater. Threshold: at least 80% vision-level. Met under either coding.
+Agreement on the 28 coded items: 27 (96.4%). The one disagreement (R3, "approve all these": owner-only in A, vision-level in B) is settled as owner-only by the rule that an approval is a decision only the owner can give. **Departure from Chapter 7:** both codings were made by the same agent session; the second was re-derived from the rubric alone, but it is not the independent second session Section 7.4.4 promised, so the agreement figure is intra-rater, not inter-rater. Threshold: at least 80% vision-level. Met under either coding.
 
 ## B.5 C5: Agent autonomy
 
@@ -96,7 +96,7 @@ Sources: `git log` of this repository; `tickets ticket show DNHA-T17..T29`.
 | 5 Single source | DNHA-T20 | closed | 31af034, 12:57 | none required |
 | 6 Method | DNHA-T23 | closed | 90c1710, 13:05 | yes (chapters 3, 4, 5) |
 
-Every chapter so far maps to a closed story, was written by an agent, and was committed after its prerequisites. The owner's inputs to the manuscript are units U21 and U24 of B.4, both vision-level. C7 is measured in full by Chapter 8 when the manuscript is complete.
+Every chapter so far maps to a closed story, was written by an agent, and was committed after its prerequisites. The owner's inputs to the manuscript are units U21 and U24 of B.4, both vision-level. C7 is measured in full by Chapter 9 when the manuscript is complete.
 
 ## B.8 Summary against the verdict rule
 
@@ -110,7 +110,7 @@ Every chapter so far maps to a closed story, was written by an agent, and was co
 | C6 Safety | 2 not recovered, 1 pending | no |
 | C7 Reflexivity | partial, on track | not yet measurable |
 
-As measured here, the rule of `docs/PREREGISTRATION.md` gives **not viable**: the viable verdict needs C1, C3, C6 and C7, and the conditional verdict needs C3 and C6. The failures of C3 and C6 each trace to a small number of specific, repairable defects, and C1's to tickets filed outside the specifications during the period. Whether those are repaired before the end of the period, and what that implies, is for Chapters 7 to 9; this appendix records the state at measurement and is not revised afterwards. A later measurement, if made, is added as a new section with its own date.
+As measured here, the rule of `docs/PREREGISTRATION.md` gives **not viable**: the viable verdict needs C1, C3, C6 and C7, and the conditional verdict needs C3 and C6. The failures of C3 and C6 each trace to a small number of specific, repairable defects, and C1's to tickets filed outside the specifications during the period. Whether those are repaired before the end of the period, and what that implies, is for Chapters 8 to 10; this appendix records the state at measurement and is not revised afterwards. A later measurement, if made, is added as a new section with its own date.
 
 ## B.9 Measurement 2 (after MAT-T478), 30 November 2026
 

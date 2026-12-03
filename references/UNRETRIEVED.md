@@ -4,7 +4,8 @@ Sources that the verification passes could not obtain in full. Use this as a lib
 any of these through an institutional library, an interlibrary loan or a purchase would let them be
 read in full and, for removed works, restored. The level of every source still cited is recorded in
 the verification ledger appendix (`chapters/90-appendix-verification-ledger.md`). Last updated
-2026-11-30 (DNHA-T22).
+2026-12-02 (DNHA-T50). Chapter numbers in the tables below are those of the version in which each row was
+added; the present chapter numbers are one higher from Chapter 6 on.
 
 ## 1. Still cited, but checked only at the cited passage (7)
 
@@ -32,7 +33,7 @@ a library.
 | Work | What was checked | Cited in | Copy to get |
 |---|---|---|---|
 
-## 4. Still cited at abstract or record level (4)
+## 4. Still cited at abstract or record level (5)
 
 | Work | What was checked | Cited in | Copy to get |
 |---|---|---|---|
@@ -40,3 +41,4 @@ a library.
 | Malcolm, Roseboom, Clark & Fazar (1959), *Operations Research* 7(5) 646–669 | Abstract (RePEc/IDEAS); INFORMS paywall | Ch 4 | INFORMS, doi:10.1287/opre.7.5.646 |
 | Brooks (1975), *The Mythical Man-Month* | Record and secondary descriptions only | Ch 4 | The book, Chapter 2 |
 | Yin (2009), *Case study research* (4th ed.) | Record; definition confirmed via Runeson & Höst (2009, p. 133) | Ch 6 | The book, Chapter 1 (definition and page) |
+| ISO/IEC/IEEE 42010:2022, *Software, systems and enterprise: Architecture description* | Publisher's preview through Clause 5.2.3 (scope, conformance, terms and definitions); ISO catalogue and Online Browsing Platform refused automated access (DNHA-T50) | Ch 6 (present numbering) | The standard, from ISO or IEEE (Clauses 5 and 6, Annex B) |

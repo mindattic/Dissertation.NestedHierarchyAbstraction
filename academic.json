@@ -2,9 +2,9 @@
   "export": "export.json",
   "wordCount": {
     "chapters": "chapters",
-    "body": [ "0[1-9]-*.md", "10-*.md" ],
+    "body": [ "0[1-9]-*.md", "1[0-9]-*.md" ],
     "exclude": [ "*-references.md" ],
-    "note": "Body is chapters 01 to 10; the total adds the front matter and appendices; neither includes the reference list."
+    "note": "Body is chapters 01 to 11; the total adds the front matter and appendices; neither includes the reference list."
   },
   "publish": {
     "directory": "exports",
