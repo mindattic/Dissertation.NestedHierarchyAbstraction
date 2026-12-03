@@ -123,6 +123,50 @@ The revision restructured the manuscript into its present chapters and changed i
 
 ## A.7 Refocus (DNHA-T54, 3 December 2026)
 
-The former Chapter 6, "Hardware Is a Level Too" (DNHA-T50), was moved out of this dissertation to *Mesh Network Orchestration*, with the seventeen works it alone cited: Abadi (2012), Amdahl (1967), Anderson (2004), Blumofe and Leiserson (1999), Brown (n.d.), Burrows (2006), Dean and Ghemawat (2004), Gilbert and Lynch (2002), Gray and Cheriton (1989), Gustafson (1988), ISO/IEC/IEEE 42010 (2022), Kleppmann (2016), Kruchten (1995), Lamport (2001), Ongaro and Ousterhout (2014), Rose et al. (2020) and Thain et al. (2005). Their ledger entries (formerly Section A.7) moved with them and are removed from the reference list here. Chapters 7 to 11 keep their numbers; the new Chapter 6, on the self-similarity of the hierarchy, cites no published work.
+The former Chapter 6, "Hardware Is a Level Too" (DNHA-T50), was moved out of this dissertation to *Mesh Network Orchestration*, with the seventeen works it alone cited: Abadi (2012), Amdahl (1967), Anderson (2004), Blumofe and Leiserson (1999), Brown (n.d.), Burrows (2006), Dean and Ghemawat (2004), Gilbert and Lynch (2002), Gray and Cheriton (1989), Gustafson (1988), ISO/IEC/IEEE 42010 (2022), Kleppmann (2016), Kruchten (1995), Lamport (2001), Ongaro and Ousterhout (2014), Rose et al. (2020) and Thain et al. (2005). Their ledger entries (formerly Section A.7) moved with them and are removed from the reference list here. Chapters 7 to 11 keep their numbers; the new Chapter 6, on the self-similarity of the hierarchy, cites the works recorded in Section A.8.
 
-**Open items added.** The sources on hierarchy and self-similarity named in Chapter 6 (Simon on nearly decomposable hierarchies, Koestler's holons, Warnecke's fractal company, Mandelbrot's definition of a fractal, recursive work breakdown structures) are to be located, read and recorded here before any is cited.
+**Open items added.** The sources on hierarchy and self-similarity named in Chapter 6 were to be located and recorded before any was cited; Section A.8 records them.
+
+## A.8 Self-similarity sources (DNHA-T54, 3 December 2026)
+
+Chapter 6 (Sections 6.3.1 and 6.6) cites twenty-eight works beyond those above, found in one research pass whose findings were then checked against the pass's own review notes. The levels used in that pass differ in grain from those of A.1 to A.3, and are mapped here. Hierarchical task network planning (Erol et al., 1994) is also cited in Section 6.6.4, at the level recorded in A.1. No quotation from a work in the second or third group was checked against the work itself.
+
+**Opened, and the cited claim located in the text (8).** The page or arXiv text was opened and the claim seen; the rest was not read.
+
+- **Agre, P. (n.d.).** *Hierarchy and history in Simon's "Architecture of Complexity".* Relied on: the sentence "Organizations are not in fact nearly-decomposable" (Section 6.6.1).
+- **Koestler, A. (1969).** Some general properties of self-regulating open hierarchic order (SOHO) (panarchy.org copy). Relied on: the holon as showing "autonomous properties of wholes and the dependent properties of parts"; the Janus phenomenon at every level; self-assertive and integrative tendencies; depth and span, with span attributed to Simon (Section 6.6.2).
+- **Wikipedia (2026), "Fractal".** Relied on: Mandelbrot's strict definition (Hausdorff dimension strictly exceeds topological dimension) and the later loosening to parts that are roughly reduced-size copies of the whole (Section 6.3.1).
+- **Wikipedia (2026), "Self-similarity".** Relied on: the formal definition as a set equal to the union of scaled copies of itself (Section 6.3.1).
+- **Wikipedia (2026), "Sierpiński triangle".** Relied on: dimension $\log 3 / \log 2$ and remaining area $(3/4)^n$ (Section 6.3.1).
+- **Wikipedia (2026), "Viable system model".** Relied on: the recursion principle that any viable system contains, and is contained in, a viable system (Section 6.6.3).
+- **Zhou, D., et al. (2023).** Least-to-most prompting (arXiv:2205.10625). Relied on: at least 99 per cent on SCAN against 16 per cent for chain-of-thought prompting (Section 6.6.4).
+- **Prasad, A., et al. (2024).** ADaPT (arXiv:2311.05772). Relied on: decomposition only when the executor fails; gains of 28.3 per cent (ALFWorld), 27 per cent (WebShop) and 33 per cent (TextCraft). Whether those gains are absolute or relative was not recorded (Section 6.6.4).
+
+**Known only through a quotation on an opened page (3).** The primary work was not readable; a claim was seen quoted on a page that was opened.
+
+- **Simon, H. A. (1962).** The architecture of complexity, and **Hapgood, M. (2016).** Simon's watchmakers and the future of courseware. The parable's logic (stable intermediate forms bound the cost of an interruption) was read in Hapgood's discussion; the parable's figures are not used (Section 6.6.1).
+- **Simon, H. A. (1969).** *The sciences of the artificial.* Near-decomposability, as quoted on an opened page (Section 6.6.1).
+
+**Abstract or bibliographic record only (14).** The claim is confined to what the record or abstract found by search establishes. Titles, journals, volumes and pages of the items marked (C) were confirmed against the Crossref record on 3 December 2026.
+
+- **Hutchinson, J. E. (1981)** (C, no title in the record) and **Simon, H. A., & Ando, A. (1961)** (DOI unconfirmed): cited for the existence of the formal treatment of self-similarity and of near-decomposability.
+- **Song, C., Havlin, S., & Makse, H. A. (2005)** (C): self-similarity of complex networks analysed by box covering.
+- **Van Brussel, H., et al. (1998)** (C): the PROSA order, product and resource holons.
+- **Warnecke, H.-J. (1993).** *The fractal company:* autonomous units with clear objectives; self-similarity, self-organisation, self-optimisation.
+- **Project Management Institute (2019).** *Practice standard for work breakdown structures,* 3rd ed. The 100 per cent rule is stated in Section 6.6.4 as the common summary; the standard was not opened, and the research pass marked its availability as uncertain.
+- **Heikkilä, V. T., et al. (2017)** (C): a case study of requirements flow from strategy to release at Ericsson.
+- **Huang, X., et al. (2024):** a survey of language-model agent planning (arXiv preprint).
+- **Buehler, R., Griffin, D., & Ross, M. (1994)** (C): the planning fallacy.
+- **Forsyth, D. K., & Burt, C. D. B. (2008)** (C): the segmentation effect (the whole estimated lower than the sum of its parts).
+- **Kruger, J., & Evans, M. (2004):** listing the parts raises estimates.
+- **Jørgensen, M. (2004):** evidence on top-down and bottom-up expert estimation is mixed.
+- **Cowan, N. (2001)** (C): working memory of about four chunks.
+- **Larson, K., & Czerwinski, M. (1998)** (C): depth and breadth in hierarchical menus.
+
+**Named only through another page; not opened (3).** Mandelbrot (1982), *The fractal geometry of nature*, cited as stated in the Wikipedia article "Fractal"; Beer (1972), *Brain of the firm*, and Beer (1979), *The heart of enterprise*, cited as stated in the Wikipedia article "Viable system model".
+
+**Found but not cited.** Koestler (1967), *The ghost in the machine* (not retrieved); three recent articles applying "fractal" to organisations (Forouharfar, 2020, *Cogent Business & Management* 7; Tunç, 2013, *IJBMS*; Kara, 2025, *Qualitative Social Sciences*), seen as search records whose titles were not recorded and which were described in the chapter only as conceptual; Erol, Hendler and Nau (1996), the journal treatment of HTN planning.
+
+**Limits to state.** The absence of a peer-reviewed study that measures an organisation's fractal dimension, and of one on the depth of the epic, feature, story and task levels, is the result of a bounded search. Two figures are open: the baseline of the ADaPT gains, and the primary text of Simon (1962) for any use beyond the parable's logic.
+
+**Open items added.** Read Simon (1962) and Mandelbrot (1982) in their primary texts, the ADaPT abstract for its baselines, and the PMI standard before the 100 per cent rule is quoted. Run the measurements listed in Section 6.6.6 on the ticket database.

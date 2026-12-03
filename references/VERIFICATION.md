@@ -1,6 +1,6 @@
 # Citation verification status
 
-**Last updated:** 2026-12-02 (hardware chapter, DNHA-T50; previously the ledger pass, DNHA-T22).
+**Last updated:** 2026-12-03 (self-similarity chapter, DNHA-T54; previously the hardware chapter, DNHA-T50, and the ledger pass, DNHA-T22).
 
 Every work cited in the manuscript is located in a research pass, and its verification level is recorded in the verification ledger appendix (`chapters/90-appendix-verification-ledger.md`):
 
@@ -26,6 +26,10 @@ Upgraded: Graham (1966), Kelley & Walker (1959), Runeson & Höst (2009), Sacerdo
 ## Hardware as a level (DNHA-T50, 2 December 2026)
 
 Chapter 6 ("Hardware Is a Level Too") adds seventeen works, and the chapters after it are renumbered (former 6 to 10 are now 7 to 11). Sixteen were read in full or in their relevant sections, from PDFs downloaded and text-extracted or from the web page itself, with every quotation found in that text: Abadi (2012), Amdahl (1967), Anderson (2004), Blumofe & Leiserson (1999), Brown (n.d.), Burrows (2006), Dean & Ghemawat (2004), Gilbert & Lynch (2002), Gray & Cheriton (1989), Gustafson (1988), Kleppmann (2016), Kruchten (1995), Lamport (2001), Ongaro & Ousterhout (2014, extended version), Rose et al. (2020, NIST SP 800-207) and Thain, Tannenbaum & Livny (2005). One, ISO/IEC/IEEE 42010:2022, was read only in its publisher's preview through Clause 5.2.3 and is cited for its scope and definitions only; it is listed in `UNRETRIEVED.md`. Details are in ledger Section A.7 and `research-notes/50-hardware.md`.
+
+## Self-similarity chapter (DNHA-T54, 3 December 2026)
+
+The hardware chapter above was moved to *Mesh Network Orchestration* with its seventeen works, and the new Chapter 6 ("One Shape at Every Level") cites twenty-eight works of its own. Eight were opened and the cited claim located (Agre; Koestler 1969; four Wikipedia articles; Zhou et al.; Prasad et al.). Three are known only through a quotation on an opened page (Simon 1962 and 1969, Hapgood 2016). Fourteen are at abstract or bibliographic-record level. Three (Mandelbrot 1982; Beer 1972 and 1979) were not opened and are cited only as stated on a Wikipedia article. The chapter's strict claims therefore rest on a small number of opened pages, and Section 6.6 says so where it matters. Details are in ledger Section A.8 and `UNRETRIEVED.md` Section 5. The counts in the table above were not recomputed.
 
 ## Corrections made to the working draft
 
