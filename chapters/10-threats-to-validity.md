@@ -36,7 +36,7 @@ Both pre-registrations declared their main threats in advance. This chapter stat
 
 **No comparison.** There is no flat-plan control. The strongest test of the method would be the same Visionary directing the same kind of fleet against a flat ticket list, with no hierarchy, no vision document, no comb and no membranes, over a comparable period (Section 11.2).
 
-**One machine.** Both evaluations ran on one machine, under one set of model accounts. Nothing in this dissertation claims how the method behaves when its agents run on many machines; that question is treated separately in Mesh Network Orchestration.
+**One machine.** Both evaluations ran on one machine, under one set of model accounts. Nothing in this dissertation claims how the method behaves when its agents run on many machines; that question is treated separately in Lease-Fenced Agent Mesh.
 
 ## 10.4 Instruments and sources
 

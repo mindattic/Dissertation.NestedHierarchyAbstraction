@@ -90,4 +90,4 @@ The last refinement of the record, R104, is less a principle of building than on
 
 Eight principles absorb the build-up's refinements: claims are not evidence; the joint is a first-class unit of work; proof is a recorded run of the behaviour claimed; scope binds agents, not priority; a fix counts only once installed and observed; the machine is part of the build; every concern has one owner and work moves to it; and what only the Visionary can decide is routed, never guessed or forced. A ninth observation, that repair can expose what a miss masked, governs measurement. The first three are the method's epistemics, the next three its operations, and the last two its relation to the vision and to the Visionary. Appendix C lists which refinements each absorbs. Chapter 6 examines the shape the hierarchy repeats at every level, and Chapter 7 describes how the method was evaluated.
 
-The application of this hierarchy to machines is treated separately in Mesh Network Orchestration.
+The application of this hierarchy to machines is treated separately in Lease-Fenced Agent Mesh.
