@@ -8,8 +8,8 @@
   },
   "publish": {
     "directory": "exports",
-    "name": "Vision Down, Build Up",
+    "name": "Nested Hierarchy Abstraction",
     "formats": [ "pdf", "docx", "md" ],
-    "pages": "docs/vision-down-build-up.md"
+    "pages": "docs/nested-hierarchy-abstraction.md"
   }
 }
