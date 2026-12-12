@@ -1,4 +1,4 @@
-# Appendix B: Measurement Data
+# Appendix B: Measurement Data and Data Availability
 
 This appendix gives the raw results of the pre-registered measures (Chapter 7, Section 7.3), computed by story DNHA-T24 on 30 November 2026 after the last single-source job (MAT-T477) closed. Every number names the command or file that produced it; the files are in `docs/measures/` and, for the lint and waterfall, in the workspace's `docs/waterfall/`. Chapter 8 interprets these numbers; this appendix only reports them.
 
@@ -140,3 +140,29 @@ What MAT-T478 changed: the Unity.Rea.Hare container cycle was replaced by leaf-l
 | 2 (secondary) | yes | yes | yes | yes | yes | yes | n/m | **viable with conditions** (provisional; open condition: C7) |
 
 Measurement 2 meets C3 and C6 and four of the remaining five criteria, which is the conditional verdict; the unmet condition is C7, which cannot be measured until the manuscript is complete. If C7 is met at the end, the rule gives viable for measurement 2. The difference between the two measurements is itself evidence: every failure measurement 1 reported was found by the paradigm's own instruments (the waterfall, the coverage check, the incident log) and repaired through its own channel (a fix ticket worked by an agent) within the same day, without the owner's hands.
+## B.10 Data availability
+
+This section is the one place in the manuscript where the case's own record identifiers appear. The chapters describe the portfolio, its ticket store, its agents and its repositories in general terms; the identifiers below let a reader find, in the portfolio's records, the item each description stands for. "Ticket" identifiers are keys in the portfolio's ticket store; paths are relative to this manuscript's repository unless marked "workspace" (the portfolio's root repository); commit hashes are of this repository.
+
+**Supplementary data.**
+
+| Label | Content | Location |
+|---|---|---|
+| S1 | The Part II build-up log, entries L1 to L50 and later, with refinements R1 to R104, written as the work happened and never edited except to add entries | `docs/PART2_LOG.md` |
+| S2 | Part II measurement P1, the pilot | `docs/measures/part2/P1.md` |
+| S3 | Part II measurement P2, the first ten repositories, with its re-measure | `docs/measures/part2/P2.md` |
+| S4 | Part I measurement outputs (coverage, lint, waterfall, coding, jobs, incidents) | `docs/measures/`, `docs/measures/m2/` |
+| S5 | The per-repository build-up results record and the build order | workspace `docs/buildup/RESULTS.md`, `docs/buildup/BUILD_ORDER.md` |
+| S6 | The work-unit rule (only leaves are worked; a task fits a token budget) and the run costs that motivated it | MindAttic.Orchestrator `docs/WORK_UNITS.md` |
+
+**The case and its system (Chapters 1, 7).** The case portfolio is the MindAttic workspace. Its ticket store is MindAttic.Tickets, read through the `tickets` command-line tool (`tickets ticket show <ID> --json`, `tickets ticket list --json`, `tickets db check`); the totals in Section 7.2 (20,005 tickets, 107 keys, 2,557 open) are from `tickets ticket list --json` run on 30 November 2026. The vision document is the workspace's `docs/ECOSYSTEM.md`; each product's complete specification is its `docs/SPEC.md` (the C1 measure) and its milestones its `docs/RELEASE.md`. The hierarchy rubric is `mindattic-agent-standard/docs/single-source.md`; the hierarchy lint (C2) and the wave generator (C3) are `lint-hierarchy.ps1` and `build-waterfall.ps1` in MindAttic.Agency `shared/waterfall/`. The build-up procedure is `mindattic-agent-standard/docs/build-up.md`, with the per-repository brief `docs/buildup/CLI_BRIEF.md`. Table 7.1's tools are the ticket tool's commands `order` (writes `docs/buildup/BUILD_ORDER.md`; the four largest products pinned at positions 83 to 89 are Prose, Gadfly, GridGame and SpaceGod), `reason`, `gaps`, `plan check`, `ledger` (writes each repository's `docs/CODE_LEDGER.md`, the B1 source), `membranes --apply`, `scope` and `ticket note` (handoffs). The B3 and B4 extraction reads each ticket's `children` and `labels` fields and its `created`, `status`, `rollup` and `reopen` events; B2 and B3 select tickets by the labels `debt` and `membrane`. The companion manuscript on the machines that host the agents is *Lease-Fenced Agent Mesh*.
+
+**Registrations.** Part I: `docs/PREREGISTRATION.md` (30 November 2026). Part II: `docs/PREREGISTRATION-PART2.md`, committed as aeec7e2 before the first repository was combed.
+
+**Periods and passes (Sections 7.2, 8.1).** Portfolio reset: ticket MAT-T319 (27 November 2026), results in workspace `docs/portfolio-reset/RESULTS.md` (about 850 won't-do closures; 6 epics and 11 features before). Consolidation: ticket MAT-T360 (30 November; its description holds the owner's "won't do" ruling quoted in Section 7.2), results in workspace `docs/portfolio-consolidation/RESULTS.md` (90 specifications; open tickets 1,617 to 2,408; more than twenty Visionary calls unconfirmed). Single-source pass: ticket MAT-T462 (30 November; the "after" point for C2). Part I repair: ticket MAT-T478 (Section B.9). Documentation-hub specification fix: ticket MAD-T23. The vision document's two additive changes are in `git log -- docs/ECOSYSTEM.md` (workspace). The wave medians, 126 cross-repository leaves, 96 Visionary leaves and the deepest leaf at wave 28 are computed in `references/research-notes/07-results.md`. The Visionary's instructions (C4) are verbatim in `docs/measures/c4-owner-instructions.csv`.
+
+**The manuscript as its own case (C7, Sections 8.1.5, 10.1).** The sign-off story is DNHA-T29; the revision that gave the text its present chapters is DNHA-T46; the editorial pass of Section A.9 is DNHA-T64.
+
+**Part II tooling fixes (Sections 7.1, 8.2.4, 8.2.5, 9.3, 9.6, 11.2).** Roll-up guard: M.TIX-T630, installed under M.TIX-T620. Verified install (the installer checks its own swap): M.TIX-T677. Claim rules: M.TIX-T625, M.TIX-T629. Closer recorded on every close: M.TIX-T618; the fix for the closer field falling back to the owner: M.TIX-T693 (filed, not built at P2). Change intake: M.TIX-T695 (open). B3 repair membrane (133 checks): GAM-T102. The tickets behind Section 9.6's items: Q1, M.TIX-T535; Q2, M.TIX-T538; Q3, M.TIX-T620 and M.TIX-T677; Q4, M.TIX-T536, M.TIX-T537, M.TIX-T618 and M.TIX-T693; Q5, M.TIX-T630; Q6, MAT-T480; Q7, MAT-T481; Q8, MAT-T482; Q9 had no ticket of its own.
+
+**Progress after the evaluation (Section 11.2).** As of 2 December 2026, 32 repositories carry a row in workspace `docs/buildup/RESULTS.md` against 89 in `docs/buildup/BUILD_ORDER.md`; build-order positions 35 and 36 are MindAttic.Psst and MindAttic.Log (S1, L52); the workspace-level plan is `docs/MASTER_PLAN.md`. The throughput figures (753 events, 2,327 open, 21,190 filed) are from the ticket store's `ticket_events` table queried on 2 December 2026.
