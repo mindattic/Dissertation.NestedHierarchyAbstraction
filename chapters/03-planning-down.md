@@ -78,7 +78,7 @@ An epic in which a file name appears has failed to make the file disappear, and 
 
 Four further conditions relate an item to its children or to other trees.
 
-**Covers.** For every ticket $p$ with children $C(p)$, finishing every child makes the parent true: $\big(\bigwedge_{t \in C(p)} \mathrm{done}(t)\big) \Rightarrow \mathrm{done}(p)$. This is the condition that allows a parent to close automatically when its last child closes. It corresponds to the rule for task reduction in hierarchical task network planning that any plan achieving a reduction of a task network also achieves the network itself (Erol et al., 1994, p. 1126), and to the requirement that a work breakdown structure define all the work to be performed (NASA, 2021, p. 17).
+**Covers.** For every ticket $p$ with children $C(p)$, finishing every child makes the parent true: $\big(\bigwedge_{t \in C(p)} \mathrm{done}(t)\big) \Rightarrow \mathrm{done}(p)$. This is the condition that allows a parent to close automatically when its last child closes. It corresponds to the rule for task reduction in hierarchical task network planning that any plan achieving a reduction of a task network also achieves the network itself (Erol et al., 1994), and to the requirement that a work breakdown structure define all the work to be performed (NASA, 2021, p. 17).
 
 **Disjoint siblings.** Siblings do not overlap. If two features both need a piece of work, it belongs to one of them and the other requires it. Two agents given overlapping siblings will each build the shared part; we hypothesise that overlap is a principal source of duplicated work when agents build in parallel, which the present data do not measure directly. Together, covers and disjoint require a parent's children to partition its work.
 
