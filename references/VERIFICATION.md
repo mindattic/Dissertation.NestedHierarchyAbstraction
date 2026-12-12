@@ -1,6 +1,6 @@
 # Citation verification status
 
-**Last updated:** 2026-12-03 (self-similarity chapter, DNHA-T54; previously the hardware chapter, DNHA-T50, and the ledger pass, DNHA-T22).
+**Last updated:** 2026-12-11 (writing-standard pass, ledger Section A.9: 17 sources added, 19 DOIs added and all 33 confirmed, locators added; the open items before submission are listed at the end of Section A.9). Previously 2026-12-03 (self-similarity chapter, DNHA-T54), the hardware chapter (DNHA-T50) and the ledger pass (DNHA-T22).
 
 Every work cited in the manuscript is located in a research pass, and its verification level is recorded in the verification ledger appendix (`chapters/90-appendix-verification-ledger.md`):
 
