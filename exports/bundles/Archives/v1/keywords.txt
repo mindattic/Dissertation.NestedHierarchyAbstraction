@@ -1,0 +1,18 @@
+large language models
+LLM agents
+multi-agent software development
+software process
+plan-driven development
+agile development
+hybrid development approaches
+work breakdown structure
+hierarchical decomposition
+self-similarity
+stepwise refinement
+abstraction
+technical debt
+dependency graphs
+human-in-the-loop
+pre-registration
+case study
+design science
