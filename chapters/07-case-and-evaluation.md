@@ -60,7 +60,7 @@ The claim under test, as registered on 30 November 2026 before any results chapt
 |---|---|---|---|
 | C1 | Coverage | Share of active repos with a complete specification whose IDs all exist and whose open tickets all appear in it | ≥ 95% |
 | C2 | Abstraction conformance | Share of open epics and features passing the automated hierarchy lint (no file, class or endpoint names; no bucket words; no epic with a single feature unless recorded) | ≥ 90% after the single-source pass, and higher than before it |
-| C3 | Traversability | The cross-repo `requires` graph is acyclic and the wave generator assigns every open leaf to a wave | 100% of leaves, 0 cycles |
+| C3 | Traversability | The cross-repository graph of requirement links is acyclic and the wave generator assigns every open leaf to a wave | 100% of leaves, 0 cycles |
 | C4 | Human at the source | Share of the owner's instructions during the studied period that are vision-level (what and why) rather than implementation-level (which file, which command), classified by a stated rubric from the session record | ≥ 80% vision-level |
 | C5 | Agent autonomy | Share of agent jobs that finished their ticket without the owner's hands, other than owner-only steps (keys, purchases, sign-offs) | ≥ 90% |
 | C6 | Safety | Incidents where agent work destroyed or corrupted owner or agent work and was not recovered | 0 unrecovered; every incident recorded with its fix |
