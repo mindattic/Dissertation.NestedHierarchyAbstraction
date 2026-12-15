@@ -22,5 +22,6 @@ If the notes refer to working-draft chapter numbers that differ from the final m
 |---|---|
 | `00-transcript-digest.md` | Ideas, decisions and open items from the session transcripts not yet in the draft |
 | `50-hardware.md` | Chapter 6: architecture description, leases and fencing, partitions and consensus, zero trust, distributed scheduling and the limits of speed-up (DNHA-T50) |
+| `65-nightly-2026-12-15.md` | Chapter 6, Section 6.6.5: Miller (1956) on chunks and recoding, set against the branching guideline (nightly pass, DNHA-T65) |
 
 The consolidated verification status of every cited work is in `chapters/90-appendix-verification-ledger.md`.

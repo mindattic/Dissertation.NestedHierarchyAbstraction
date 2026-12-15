@@ -194,3 +194,7 @@ Chapter 6 (Sections 6.3.1 and 6.6) cites twenty-eight works beyond those above, 
 - Confirm a publisher for Sacerdoti (1975).
 - The note `references/research-notes/06-method.md` still lists Runeson and Höst (2009) at abstract level; Section A.5's upgrade to full text is authoritative.
 - Section Z.6 records Brooks (1986) as cited in Chapter 9; it is now cited only in Chapter 11.
+
+## A.10 Latest checks
+
+- **15 December 2026 (nightly pass).** One work was added at full text: **Miller, G. A. (1956).** The magical number seven, plus or minus two. *Psychological Review, 63*(2), 81–97. It was read in full in a transcription that keeps the original page markers, and its DOI, 10.1037/h0043158, was confirmed in Crossref. It is cited in Section 6.6.5 with page locators (pp. 91, 93, 94, 95, 96). The pass revised that paragraph in both directions. Miller's chunking and recoding result supports reading a parent ticket as a recoding of its children, which is stated as a hypothesis. Miller's own doubt about the number seven, Cowan's lower estimate and the fact that ticket children are written down, not held in memory, weaken any branching limit drawn from this literature. The paragraph now says the upper bound of the three-to-nine guideline has no support in these sources. No other claim changed. Two leads from the shared research notebook were weighed and not cited, McNamara et al. (1996) and Jaeger (2010), because no claim in the chapters rests on them. Notes are in `references/research-notes/65-nightly-2026-12-15.md`. The open items of Section A.9 stand.

@@ -90,6 +90,8 @@ MacCormack, A., Baldwin, C., & Rusnak, J. (2012). Exploring the duality between 
 
 Mandelbrot, B. B. (1982). *The fractal geometry of nature.* W. H. Freeman. (Cited only as stated in the Wikipedia article "Fractal"; not opened.)
 
+Miller, G. A. (1956). The magical number seven, plus or minus two: Some limits on our capacity for processing information. *Psychological Review, 63*(2), 81–97. https://doi.org/10.1037/h0043158
+
 Mountain Goat Software. (n.d.). *User stories: What they are, how to write them, and examples.* Retrieved November 30, 2026, from https://www.mountaingoatsoftware.com/agile/user-stories
 
 National Aeronautics and Space Administration. (2021). *NASA work breakdown structure (WBS) handbook* (NASA/SP-20210023927). NASA. https://ntrs.nasa.gov/citations/20210023927
